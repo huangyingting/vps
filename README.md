@@ -1,6 +1,6 @@
-# XBuding VPS — Next.js Static Export Clone
+# VPSRadar — Global VPS Deals & Network Probe Hub
 
-A full static-exported clone of [vps.xbuding.com](https://vps.xbuding.com) built with **Next.js 16** (App Router, `output: 'export'`) and deployed to GitHub Pages.
+A static-exported global VPS aggregator, 3-network probe monitor, and proxy/client directory built with **Next.js 16** (App Router, `output: 'export'`) and deployed to GitHub Pages.
 
 ## Features
 

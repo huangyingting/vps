@@ -11,17 +11,20 @@ export function BrandMark({ size = 28 }: { size?: number }) {
         <defs>
           <linearGradient id={gradId} x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
             <stop offset="0%" stopColor="var(--brand-bg-start, #1c6650)" />
-            <stop offset="100%" stopColor="var(--brand-bg-end, #124234)" />
+            <stop offset="100%" stopColor="var(--brand-bg-end, #0f3d2f)" />
           </linearGradient>
         </defs>
         <rect width="36" height="36" rx="9" fill={`url(#${gradId})`} />
+        <circle cx="18" cy="18" r="10.5" stroke="#a7f3d0" strokeOpacity="0.38" strokeWidth="1.6" />
+        <circle cx="18" cy="18" r="6" stroke="#e2f8ef" strokeOpacity="0.7" strokeWidth="1.6" />
         <path
-          d="M11.5 11.5L24.5 24.5M24.5 11.5L11.5 24.5"
+          d="M18 18L26.2 10.8"
           stroke="var(--brand-stroke, #f8fafc)"
-          strokeWidth="3.2"
+          strokeWidth="2.4"
           strokeLinecap="round"
         />
-        <circle cx="25.5" cy="10.5" r="2.4" fill="var(--brand-sun, #f3c16b)" />
+        <circle cx="18" cy="18" r="2.6" fill="var(--brand-stroke, #f8fafc)" />
+        <circle cx="26.2" cy="10.8" r="2.3" fill="var(--brand-sun, #f3c16b)" />
       </svg>
     </span>
   );

@@ -8,7 +8,7 @@ import { useApp } from './AppContext';
 const PLATFORMS = [
   { id: 'all', zh: '全部平台', en: 'All Platforms' },
   { id: 'windows', zh: 'Windows', en: 'Windows' },
-  { id: 'macos', zh: 'macOS', en: 'macOS' },
+  { id: 'mac', zh: 'macOS', en: 'macOS' },
   { id: 'ios', zh: 'iOS', en: 'iOS' },
   { id: 'android', zh: 'Android', en: 'Android' },
   { id: 'openwrt', zh: 'OpenWrt 软路由', en: 'OpenWrt' },

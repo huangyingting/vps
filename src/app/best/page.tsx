@@ -6,7 +6,7 @@ import { SiteFooter } from '@/components/SiteFooter';
 import { bestGuides } from '@/lib/data';
 
 export const metadata: Metadata = {
-  title: '2026 海外 VPS 场景选机专题与实测对比合集 (6 大精选榜单) | XBuding VPS',
+  title: '2026 海外 VPS 场景选机专题与实测对比合集 (6 大精选榜单) | VPSRadar',
   description:
     '按真实使用场景整理 2026 年最值得买的海外 VPS 对比专题：涵盖 CN2 GIA / 9929 / CMIN2 三网精品线、美国真家宽双 ISP、百元便宜年付、香港/日本低延迟与 AI 专用 VPS。',
 };

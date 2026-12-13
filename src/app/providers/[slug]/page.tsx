@@ -28,11 +28,11 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const prov = getProviderBySlug(slug);
-  if (!prov) return { title: '商家档案 | XBuding VPS' };
+  if (!prov) return { title: '商家档案 | VPSRadar' };
   const provDeals = getDealsByProvider(slug);
   const profile = providerProfiles[slug];
   return {
-    title: `${prov.name} 怎么样？商家背景、社区口碑与套餐评测 (${provDeals.length}款套餐) | XBuding VPS`,
+    title: `${prov.name} 怎么样？商家背景、社区口碑与套餐评测 (${provDeals.length}款套餐) | VPSRadar`,
     description: profile?.tagline || `${prov.name} 海外 VPS 服务商背景、支付方式、优惠套餐与社区口碑评测。`,
   };
 }

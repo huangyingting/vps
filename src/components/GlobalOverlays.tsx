@@ -142,7 +142,7 @@ export function GlobalOverlays() {
   const [messages, setMessages] = useState<AdvisorMessage[]>([
     {
       role: 'assistant',
-      text: '你好！我是 XBuding AI 选机顾问。告诉我你的宽带运营商（电信/联通/移动）、目标用途（AI/TikTok/建站/大盘/直连）与预算，我立刻从 373 款实时套餐中为你匹配最佳方案。',
+      text: '你好！我是 VPSRadar AI 选机顾问。告诉我你的宽带运营商（电信/联通/移动）、目标用途（AI/TikTok/建站/大盘/直连）与预算，我立刻从 373 款实时套餐中为你匹配最佳方案。',
     },
   ]);
 
@@ -416,7 +416,7 @@ export function GlobalOverlays() {
               <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
                 <Bot size={18} style={{ color: 'var(--accent)' }} />
                 <div>
-                  <div style={{ fontWeight: 800, fontSize: 15 }}>{isEn ? 'XBuding AI VPS Advisor' : 'XBuding AI 选机顾问'}</div>
+                  <div style={{ fontWeight: 800, fontSize: 15 }}>{isEn ? 'VPSRadar AI VPS Advisor' : 'VPSRadar AI 选机顾问'}</div>
                   <div style={{ fontSize: 11.5, color: 'var(--muted)' }}>
                     {isEn ? 'Instant matching across 373 live VPS deals' : '基于 373 款收录套餐与三网探针实时匹配'}
                   </div>
@@ -574,7 +574,7 @@ export function GlobalOverlays() {
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 12 }}>
               <h3 style={{ fontSize: 16, fontWeight: 800, display: 'flex', alignItems: 'center', gap: 8 }}>
                 <Send size={17} style={{ color: '#0ea5e9' }} />
-                {isEn ? 'Telegram Real-Time VPS Alerts' : '电报实时性能小鸡播报与机器人'}
+                {isEn ? 'VPSRadar Real-Time Deal Alerts' : 'VPSRadar 实时好价追踪与反馈'}
               </h3>
               <button type="button" className="stayhere-pref-btn" onClick={() => setTgModalOpen(false)}>
                 <X size={15} />
@@ -582,8 +582,8 @@ export function GlobalOverlays() {
             </div>
             <p style={{ fontSize: 13, lineHeight: 1.65, color: 'var(--ink-2)', marginBottom: 14 }}>
               {isEn
-                ? '24/7 automated alerts for high-value VPS flash sales, CN2 GIA / 9929 / CMIN2 routes, and rare residential IP restocks.'
-                : '24 小时自动捕捉最新性能小鸡、CN2 GIA / 9929 精品线路与热门稀缺补货，评分 ≥ 60 的高性价比套餐第一时间推送到电报群。'}
+                ? 'Track high-value VPS flash sales, CN2 GIA / 9929 / CMIN2 routes, and rare residential IP restocks on VPSRadar.'
+                : '追踪最新高性价比小鸡、CN2 GIA / 9929 精品线路与热门稀缺补货，欢迎 Star 仓库或在 Issue 提交新套餐线索。'}
             </p>
             <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
               <a
@@ -594,7 +594,7 @@ export function GlobalOverlays() {
                 style={{ flex: 1, justifyContent: 'center' }}
               >
                 <Send size={14} />
-                <span>{isEn ? 'Join TG Channel' : '加入电报推送群'}</span>
+                <span>{isEn ? 'Follow on GitHub' : '关注 GitHub 仓库'}</span>
               </a>
               <a
                 href={siteConfig.telegramPortal.botUrl}
@@ -603,7 +603,7 @@ export function GlobalOverlays() {
                 className="stayhere-pref-btn"
                 style={{ flex: 1, justifyContent: 'center', height: 36 }}
               >
-                <span>{isEn ? 'Open Alert Bot' : '打开捕鸡机器人'}</span>
+                <span>{isEn ? 'Submit Deal / Issue' : '提交新鸡线索'}</span>
                 <ExternalLink size={13} />
               </a>
             </div>

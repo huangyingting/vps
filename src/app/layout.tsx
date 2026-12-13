@@ -9,9 +9,9 @@ import { GlobalOverlays } from '@/components/GlobalOverlays';
 import { withBasePath } from '@/lib/data';
 
 export const metadata: Metadata = {
-  title: 'VPS 精选与高性价比云服务器聚合 · 373+ 款实时特惠 | XBuding',
+  title: 'VPSRadar · 全球高性价比海外 VPS 精选与三网探针实测雷达 (373+ 套餐)',
   description:
-    '汇聚全球高性价比海外 VPS、每日稀缺真家宽补货、CN2 GIA / AS9929 / CMIN2 优质回国线路、精选专线机场/VPN、全平台代理客户端与独立三网探针实测榜。',
+    'VPSRadar 汇聚全球高性价比海外 VPS、每日稀缺真家宽补货、CN2 GIA / AS9929 / CMIN2 优质回国线路、精选专线机场/VPN、全平台代理客户端与独立三网探针实测榜。',
   icons: {
     icon: withBasePath('/favicon.svg'),
   },

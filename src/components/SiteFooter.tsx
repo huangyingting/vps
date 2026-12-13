@@ -19,7 +19,7 @@ export function SiteFooter() {
             <BrandMark size={22} />
             <span className="brand-wordmark" style={{ fontSize: '14.5px' }}>
               <span>
-                <b>X</b>Buding
+                <b>VPS</b>Radar
               </span>
             </span>
           </span>
@@ -91,34 +91,25 @@ export function SiteFooter() {
               type="button"
               className="footer-social-pill is-tg"
               onClick={() => setTgModalOpen(true)}
-              title="电报机器人实时捕捉最新小鸡与补货推送"
+              title="实时捕捉最新小鸡与补货推送"
             >
               <Send size={12} />
-              <span className="hide-sm">{isEn ? 'TG Alerts' : '新鸡实时推送'}</span>
-              <span className="show-sm-inline">{isEn ? 'TG' : '推送群'}</span>
+              <span className="hide-sm">{isEn ? 'Deal Alerts' : '新鸡实时推送'}</span>
+              <span className="show-sm-inline">{isEn ? 'Alerts' : '推送'}</span>
             </button>
             <a
-              href="https://t.me/lengziyu"
+              href="https://github.com/huangyingting/vps"
               target="_blank"
               rel="noopener noreferrer"
-              className="footer-social-pill is-tg"
-              title="电报联系：@lengziyu"
+              className="footer-social-pill"
+              title="GitHub Repository"
             >
-              <span className="mono">@lengziyu</span>
-            </a>
-            <a
-              href="https://x.com/lengs4189"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="footer-social-pill is-x"
-              title="X 账号：@lengs4189"
-            >
-              <span className="mono">@lengs4189</span>
+              <span className="mono">GitHub</span>
             </a>
           </div>
 
           <span className="site-footer-copy tabular" style={{ userSelect: 'none', cursor: 'default' }}>
-            © 2026 XBuding
+            © 2026 VPSRadar
           </span>
         </div>
       </div>

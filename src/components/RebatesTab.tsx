@@ -8,9 +8,9 @@ import { useApp } from './AppContext';
 const CATEGORIES = [
   { id: 'all', zh: '全部福利', en: 'All' },
   { id: 'exchange', zh: '头部交易所返佣', en: 'Exchanges' },
-  { id: 'ucard', zh: '虚拟卡 / 加密 U 卡', en: 'Crypto U-Cards' },
-  { id: 'bank', zh: '港卡 / 海外银行', en: 'HK Banks' },
-  { id: 'broker', zh: '港美股券商', en: 'Brokers' },
+  { id: 'u-card', zh: '虚拟卡 / 加密 U 卡', en: 'Crypto U-Cards' },
+  { id: 'hk-card', zh: '港卡 / 海外银行', en: 'HK Banks' },
+  { id: 'other', zh: '券商与跨境工具', en: 'Brokers & More' },
 ];
 
 export function RebatesTab() {
@@ -58,8 +58,8 @@ export function RebatesTab() {
               onClick={() => setCat(c.id)}
             >
               {c.id === 'exchange' && <TrendingUp size={13} />}
-              {c.id === 'ucard' && <CreditCard size={13} />}
-              {(c.id === 'bank' || c.id === 'broker') && <Landmark size={13} />}
+              {c.id === 'u-card' && <CreditCard size={13} />}
+              {(c.id === 'hk-card' || c.id === 'other') && <Landmark size={13} />}
               <span>{isEn ? c.en : c.zh}</span>
               <span className="seg-inline-cnt tabular">{counts[c.id] || 0}</span>
             </button>

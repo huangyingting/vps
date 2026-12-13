@@ -1,7 +1,7 @@
 [
   {
     "slug": "cn2-gia",
-    "title": "2026 CN2 GIA / AS9929 / CMIN2 三网精品回国 VPS 推荐与实测对比 (18款现货) | XBuding VPS",
+    "title": "2026 CN2 GIA / AS9929 / CMIN2 三网精品回国 VPS 推荐与实测对比 (18款现货) | VPSRadar",
     "h1": "2026 高性价比三网精品 CN2 GIA / AS9929 / CMIN2 VPS 推荐与避坑指南",
     "description": "实测严选 2026 年支持电信 CN2 GIA、联通 AS9929/CUII 与移动 CMIN2 的高性价比美西、香港、日本 VPS，附晚高峰延迟、真实回程路线与买前避坑提醒。",
     "intro": "如果追求晚高峰国内三网稳定低延迟，优先认准「电信 CN2 GIA + 联通 AS9929 + 移动 CMIN2」回程；预算在 $40–$60/年 可重点看 QQG.NET、DediOne、NoslaCloud 或 RakSmart 年付精品档，预算充足求一线大厂稳定性可直接看搬瓦工与 DMIT。",
@@ -41,13 +41,13 @@
       },
       {
         "q": "购买前如何验证是否真的是 CN2 GIA / 9929 回程？",
-        "a": "可直接查看 XBuding 实测榜（/benchmarks）的实时探针延迟与丢包率，或用商家官方 Looking Glass / 测试 IP 配合 NextTrace 检查回程是否经过 59.43（CN2 GIA）、9929（联通精品）或 58807（移动 CMIN2）。"
+        "a": "可直接查看 VPSRadar 实测榜（/benchmarks）的实时探针延迟与丢包率，或用商家官方 Looking Glass / 测试 IP 配合 NextTrace 检查回程是否经过 59.43（CN2 GIA）、9929（联通精品）或 58807（移动 CMIN2）。"
       }
     ]
   },
   {
     "slug": "us-residential-ip",
-    "title": "2026 美国双 ISP 与真家宽静态住宅 IP VPS 推荐（TikTok / 跨境 / ChatGPT 解锁） (18款现货) | XBuding VPS",
+    "title": "2026 美国双 ISP 与真家宽静态住宅 IP VPS 推荐（TikTok / 跨境 / ChatGPT 解锁） (18款现货) | VPSRadar",
     "h1": "2026 美国双 ISP 与真实家庭宽带静态住宅 IP VPS 推荐（TikTok / 社媒 / AI 解锁）",
     "description": "汇总 2026 年支持美国原生双 ISP 与加州真实家庭宽带静态住宅 IP 的 VPS（ATTVPS、丽萨主机、WePC、ACEBGP、荫云、RakSmart），对比 IP 属性、线路与避坑条款。",
     "intro": "做 TikTok 起号直播、美区跨境电商或严格风控 AI 业务时，须先分清「机房双 ISP」与「真实公寓家庭宽带」：轻量试水与多区矩阵可选 WePC、ACEBGP 或荫云（$6/月起），追求加州本土真实家宽独享静态 IP 可看 ATTVPS（$28.88/月起），需要兼顾 9929 回国直连可看丽萨主机或 ACEBGP 9929 双 ISP。",
@@ -93,7 +93,7 @@
   },
   {
     "slug": "cheap-yearly-vps",
-    "title": "2026 便宜年付 VPS 推荐（$10–$30/年美国/香港/多区高性价比现货） (18款现货) | XBuding VPS",
+    "title": "2026 便宜年付 VPS 推荐（$10–$30/年美国/香港/多区高性价比现货） (18款现货) | VPSRadar",
     "h1": "2026 便宜年付海外 VPS 推荐（$10–$30/年高性价比现货与避坑汇总）",
     "description": "整理 2026 年真实在售的 $10–$30/年 低价海外 VPS（DediRock、RackNerd、QQG.NET BGP、ColoCrossing、Lightlayer 等），含工单免费翻倍流量攻略与电信/联通/移动避坑提醒。",
     "intro": "预算 $10–$30/年 用来建个人博客、Docker 轻量服务、Linux 练手或做备用节点，性价比最高的几款现货是 DediRock $12.88/年（1C2G/30G SSD，工单翻倍至 4TB + IPv6）、QQG.NET 洛杉矶 BGP $19.99/年（1C2G/2TB @ 2Gbps）、ColoCrossing $19.91/年（20TB 大流量）与 RackNerd $21.99/年。",
@@ -135,7 +135,7 @@
   },
   {
     "slug": "hk-vps",
-    "title": "2026 中国香港 VPS 推荐：CN2 GIA、移动 CMIN2 与高性价比大口 BGP 实测对比 (18款现货) | XBuding VPS",
+    "title": "2026 中国香港 VPS 推荐：CN2 GIA、移动 CMIN2 与高性价比大口 BGP 实测对比 (18款现货) | VPSRadar",
     "h1": "2026 中国香港 VPS 推荐与实测对比（CN2 GIA · 移动 CMIN2 · 大口国际 BGP）",
     "description": "对比 2026 年热门中国香港 VPS（v6vps HKCOLO CMIN2、六六云、当云、DMIT HKG、ZgoCloud、RakSmart、ACEBGP），明确区分回国优化与纯国际 BGP，附延迟实测与避坑指南。",
     "intro": "买香港 VPS 最容易踩的坑是把「纯国际 BGP」当成「国内直连」：移动宽带追求极致低延迟（华南 13ms）可看 v6vps IPv6 CMIN2（$2/月起）；三网均衡建站可看六六云回程优化、当云 Ceph 高可用或 ZgoCloud；出海/亚太互联或配专线落地则选 DMIT HKG AS3 Tier 1 或 RakSmart 1Gbps 国际 BGP。",
@@ -177,7 +177,7 @@
   },
   {
     "slug": "jp-vps",
-    "title": "2026 日本东京 / 大阪 VPS 推荐：软银、IIJ、CN2 GIA 与日本住宅双 ISP 对比 (18款现货) | XBuding VPS",
+    "title": "2026 日本东京 / 大阪 VPS 推荐：软银、IIJ、CN2 GIA 与日本住宅双 ISP 对比 (18款现货) | VPSRadar",
     "h1": "2026 日本 VPS 推荐（软银 · IIJ · CN2 GIA · 本土住宅双 ISP 实测对比）",
     "description": "严选 2026 年日本东京与大阪高性价比 VPS 及物理独服（云悠、搬瓦工大阪、ACEBGP、RakSmart、华纳云、Jtti），详解电信/联通/移动三网线路差异与流媒体解锁。",
     "intro": "日本节点到华东/华北延迟仅 35–65ms，带宽比香港更充裕：联通用户优先软银（SoftBank）或 IIJ；移动用户可看 CMI/CMIN2 优化（如 Jtti 日本移动快乐机）；电信预算足选大阪/东京双向 CN2 GIA；日本游戏/DMM/TikTok 本土业务则选日本原生住宅双 ISP。",
@@ -218,7 +218,7 @@
   },
   {
     "slug": "ai-vps",
-    "title": "2026 部署 OpenClaw / n8n / Ollama 与解锁 ChatGPT / Claude 的海外 VPS 推荐 (18款现货) | XBuding VPS",
+    "title": "2026 部署 OpenClaw / n8n / Ollama 与解锁 ChatGPT / Claude 的海外 VPS 推荐 (18款现货) | VPSRadar",
     "h1": "2026 适合部署 ChatGPT / Claude / OpenClaw / n8n 的海外 VPS 推荐与配置门槛",
     "description": "整理 2026 年适合自托管 OpenClaw、n8n、Coolify、AnythingLLM 及解锁 ChatGPT / Claude / Codex 的海外 VPS，附官方内存门槛对照与 IP 纯净度避坑。",
     "intro": "自托管 AI Agent 与自动化工作流重点看两件事：**内存容量**与 **IP 所在地区（避开香港等受限地区）**。跑 n8n / Coolify 至少 2GB 内存（如 RackNerd AI VPS $35.99/年 一键部署）；跑 AnythingLLM / LibreChat 建议 4GB（$59.99/年）；跑 OpenClaw 建议 8GB 档位；需要调用或直连 OpenAI / Anthropic / Gemini 务必优先美西、日本或新加坡干净 IP。",

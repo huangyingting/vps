@@ -28,7 +28,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const guide = bestGuides.find((g) => g.slug === slug);
-  if (!guide) return { title: '选机专题 | XBuding VPS' };
+  if (!guide) return { title: '选机专题 | VPSRadar' };
   return {
     title: guide.title,
     description: guide.description,

@@ -141,7 +141,7 @@ export interface Airport {
   deviceLimit: string;
   lineType: string;
   lineBadge: string;
-  protocols: string[];
+  protocols: string | string[];
   paymentMethods: string[];
   tags: string[];
   promoCode?: string;

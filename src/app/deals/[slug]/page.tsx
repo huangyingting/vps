@@ -33,9 +33,9 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const deal = getDealBySlug(slug);
-  if (!deal) return { title: 'VPS 套餐详情 | XBuding VPS' };
+  if (!deal) return { title: 'VPS 套餐详情 | VPSRadar' };
   return {
-    title: `${deal.providerName} ${deal.title} (${formatPrice(deal.price, deal.currency)}${formatCycle(deal.billingCycle)}) · 线路评测与测试IP | XBuding VPS`,
+    title: `${deal.providerName} ${deal.title} (${formatPrice(deal.price, deal.currency)}${formatCycle(deal.billingCycle)}) · 线路评测与测试IP | VPSRadar`,
     description: deal.editorNote || `${deal.providerName} ${deal.location} ${deal.routeType} VPS 套餐配置与优惠码详情。`,
   };
 }

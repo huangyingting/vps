@@ -6,6 +6,21 @@ import { airports, formatCycle, formatPrice } from '@/lib/data';
 import { VpnLogo } from './BrandMark';
 import { useApp } from './AppContext';
 
+const LINE_TYPE_LABELS: Record<string, { zh: string; en: string }> = {
+  all: { zh: '全部线路', en: 'All Lines' },
+  iepl: { zh: 'IEPL / IPLC 专线', en: 'IEPL / IPLC' },
+  bgp: { zh: 'BGP 中转', en: 'BGP Relay' },
+  payg: { zh: '按量不限时', en: 'Pay-As-You-Go' },
+  vpn: { zh: '国际老牌 VPN', en: 'Global VPN' },
+  direct: { zh: '海外直连', en: 'Direct' },
+};
+
+function formatProtocols(protocols?: string | string[]): string {
+  if (!protocols) return '-';
+  if (Array.isArray(protocols)) return protocols.slice(0, 2).join(' / ') || '-';
+  return protocols;
+}
+
 export function AirportsTab() {
   const { isEn, copyText } = useApp();
   const [query, setQuery] = useState('');
@@ -26,7 +41,8 @@ export function AirportsTab() {
       .filter((a) => {
         if (lineFilter !== 'all' && a.lineType !== lineFilter) return false;
         if (!q) return true;
-        return [a.name, a.lineBadge, a.lineType, a.description, ...(a.tags || []), ...(a.protocols || [])]
+        const protoText = Array.isArray(a.protocols) ? a.protocols.join(' ') : a.protocols || '';
+        return [a.name, a.lineBadge, a.lineType, a.description, protoText, ...(a.tags || [])]
           .join(' ')
           .toLowerCase()
           .includes(q);
@@ -95,16 +111,20 @@ export function AirportsTab() {
       </div>
 
       <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap', marginBottom: 16 }}>
-        {lineTypes.map((lt) => (
-          <button
-            key={lt}
-            type="button"
-            className={`side-route-chip ${lineFilter === lt ? 'is-active' : ''}`}
-            onClick={() => setLineFilter(lt)}
-          >
-            {lt === 'all' ? (isEn ? 'All Lines' : '全部线路') : lt}
-          </button>
-        ))}
+        {lineTypes.map((lt) => {
+          const meta = LINE_TYPE_LABELS[lt];
+          const label = meta ? (isEn ? meta.en : meta.zh) : lt;
+          return (
+            <button
+              key={lt}
+              type="button"
+              className={`side-route-chip ${lineFilter === lt ? 'is-active' : ''}`}
+              onClick={() => setLineFilter(lt)}
+            >
+              {label}
+            </button>
+          );
+        })}
       </div>
 
       <div className="vps-bento-grid">
@@ -153,7 +173,9 @@ export function AirportsTab() {
                   <span className="bento-spec-label">{isEn ? 'Devices' : '设备数'}</span>
                 </div>
                 <div className="bento-spec-pill">
-                  <strong className="bento-spec-val">{(a.protocols || []).slice(0, 2).join('/')}</strong>
+                  <strong className="bento-spec-val" title={formatProtocols(a.protocols)}>
+                    {formatProtocols(a.protocols)}
+                  </strong>
                   <span className="bento-spec-label">{isEn ? 'Protocols' : '支持协议'}</span>
                 </div>
               </div>

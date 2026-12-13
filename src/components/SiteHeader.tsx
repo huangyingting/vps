@@ -7,7 +7,6 @@ import {
   BookOpen,
   Compass,
   Download,
-  ExternalLink,
   Flame,
   Gift,
   Globe,
@@ -43,7 +42,7 @@ export function SiteHeader({
   activeTab: ActiveNavKey;
   onSelectTab?: (tab: ActiveNavKey) => void;
 }) {
-  const { theme, toggleTheme, isEn, toggleLang, uiMode, toggleUiMode, setTgModalOpen } = useApp();
+  const { theme, toggleTheme, isEn, toggleLang, uiMode, toggleUiMode, setTgModalOpen, setAdvisorOpen } = useApp();
   const counts = siteConfig.navCounts;
 
   const navItems: Array<{
@@ -151,9 +150,9 @@ export function SiteHeader({
           <BrandMark size={28} />
           <span className="brand-wordmark" style={{ fontSize: '16.5px' }}>
             <span>
-              <b>X</b>Buding
+              <b>VPS</b>Radar
             </span>
-            <small>VPS</small>
+            <small>HUB</small>
           </span>
         </Link>
 
@@ -172,7 +171,7 @@ export function SiteHeader({
             );
             if (onSelectTab && !item.isRoute) {
               return (
-                <a
+                <Link
                   key={item.key}
                   href={item.href}
                   className={cls}
@@ -183,7 +182,7 @@ export function SiteHeader({
                   }}
                 >
                   {inner}
-                </a>
+                </Link>
               );
             }
             return (
@@ -201,32 +200,30 @@ export function SiteHeader({
             onClick={() => setTgModalOpen(true)}
             title={
               isEn
-                ? 'Telegram real-time performance VPS deal & restock bot'
-                : '电报机器人实时捕捉最新性能小鸡与热门补货，第一时间推送到群'
+                ? 'Real-time performance VPS deal & restock alerts'
+                : '实时捕捉最新性能小鸡与热门补货，第一时间推送'
             }
           >
             <Send size={12.5} />
-            <span className="hide-sm">{isEn ? 'TG Alerts' : '新鸡实时推送'}</span>
-            <span className="show-sm-inline">{isEn ? 'TG' : '推送'}</span>
+            <span className="hide-sm">{isEn ? 'Alerts' : '新鸡实时推送'}</span>
+            <span className="show-sm-inline">{isEn ? 'Alerts' : '推送'}</span>
             <span className="header-tg-bot-dot" aria-hidden="true" />
           </button>
 
-          <a
-            href="https://xbuding.com"
-            target="_blank"
-            rel="noopener noreferrer"
+          <button
+            type="button"
             className="header-ai-topup-pill"
+            onClick={() => setAdvisorOpen(true)}
             title={
               isEn
-                ? 'XBuding AI Subscription Top-up (ChatGPT / Claude / Cursor)'
-                : '前往 XBuding 订阅商城：ChatGPT / Claude / Cursor 等 AI 会员正规代充'
+                ? 'VPSRadar AI Advisor — instant recommendation across 373 deals'
+                : '打开 VPSRadar AI 选机助手：按宽带运营商与预算实时匹配方案'
             }
           >
             <Sparkles size={12.5} />
-            <span className="hide-sm">{isEn ? 'AI Top-up' : 'AI 代充'}</span>
-            <span className="show-sm-inline">{isEn ? 'AI' : 'AI代充'}</span>
-            <ExternalLink size={11} />
-          </a>
+            <span className="hide-sm">{isEn ? 'AI Advisor' : 'AI 选机'}</span>
+            <span className="show-sm-inline">{isEn ? 'AI' : 'AI选机'}</span>
+          </button>
 
           <button
             type="button"
