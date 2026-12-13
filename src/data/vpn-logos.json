@@ -1,0 +1,98 @@
+{
+  "vpn07": {
+    "url": "/vpn-logos/vpn07.png",
+    "style": "circle"
+  },
+  "xiaomingcloud": {
+    "url": "/vpn-logos/xiaomingcloud.webp",
+    "style": "cover"
+  },
+  "pandacloud": {
+    "url": "/vpn-logos/pandacloud.webp",
+    "style": "cover"
+  },
+  "xinghuayun": {
+    "url": "/vpn-logos/xinghuayun.webp",
+    "style": "cover"
+  },
+  "baoyun": {
+    "url": "/vpn-logos/baoyun.webp",
+    "style": "cover"
+  },
+  "andycloud": {
+    "url": "/vpn-logos/andycloud.webp",
+    "style": "cover"
+  },
+  "jiuyun": {
+    "url": "/vpn-logos/jiuyun.webp",
+    "style": "cover"
+  },
+  "cainiaovpn": {
+    "url": "/vpn-logos/cainiaovpn.webp",
+    "style": "cover"
+  },
+  "liangxinyun": {
+    "url": "/vpn-logos/liangxinyun.webp",
+    "style": "cover"
+  },
+  "mojie": {
+    "url": "/vpn-logos/mojie.webp",
+    "style": "padded"
+  },
+  "letsvpn": {
+    "url": "/vpn-logos/letsvpn.png",
+    "style": "cover"
+  },
+  "surfshark": {
+    "url": "/vpn-logos/surfshark.png",
+    "style": "cover"
+  },
+  "nordvpn": {
+    "url": "/vpn-logos/nordvpn.png",
+    "style": "cover"
+  },
+  "expressvpn": {
+    "url": "/vpn-logos/expressvpn.png",
+    "style": "cover"
+  },
+  "protonvpn": {
+    "url": "/vpn-logos/protonvpn.png",
+    "style": "cover"
+  },
+  "mullvad": {
+    "url": "/vpn-logos/mullvad.png",
+    "style": "cover"
+  },
+  "pia": {
+    "url": "/vpn-logos/pia.png",
+    "style": "cover"
+  },
+  "cyberghost": {
+    "url": "/vpn-logos/cyberghost.png",
+    "style": "cover"
+  },
+  "windscribe": {
+    "url": "/vpn-logos/windscribe.png",
+    "style": "cover"
+  },
+  "adguardvpn": {
+    "url": "/vpn-logos/adguardvpn.png",
+    "style": "cover"
+  },
+  "astrill": {
+    "url": "/vpn-logos/astrill.png",
+    "style": "cover"
+  },
+  "ivpn": {
+    "url": "/vpn-logos/ivpn.png",
+    "style": "cover"
+  },
+  "hideme": {
+    "url": "/vpn-logos/hideme.png",
+    "style": "cover"
+  },
+  "tunnelbear": {
+    "url": "/vpn-logos/tunnelbear.png",
+    "style": "cover"
+  }
+}

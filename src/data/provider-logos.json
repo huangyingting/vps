@@ -1,0 +1,315 @@
+{
+  "aaitr": {
+    "url": "/provider-logos/aaitr.webp"
+  },
+  "advinservers": {
+    "url": "/provider-logos/advinservers.webp"
+  },
+  "airnode": {
+    "url": "/provider-logos/airnode.webp"
+  },
+  "akilecloud": {
+    "url": "/provider-logos/akilecloud.webp"
+  },
+  "alexhost": {
+    "url": "/provider-logos/alexhost.webp"
+  },
+  "alphavps": {
+    "url": "/provider-logos/alphavps.webp"
+  },
+  "avahosting": {
+    "url": "/provider-logos/avahosting.webp"
+  },
+  "bagevm": {
+    "url": "/provider-logos/bagevm.webp"
+  },
+  "berohost": {
+    "url": "/provider-logos/berohost.webp"
+  },
+  "bitsflowcloud": {
+    "url": "/provider-logos/bitsflowcloud.svg"
+  },
+  "bytevirt": {
+    "url": "/provider-logos/bytevirt.webp"
+  },
+  "cheapwindowsvps": {
+    "url": "/provider-logos/cheapwindowsvps.webp"
+  },
+  "cloudcone": {
+    "url": "/provider-logos/cloudcone.webp",
+    "style": "cover"
+  },
+  "clouds666": {
+    "url": "/provider-logos/clouds666.webp"
+  },
+  "clouvider": {
+    "url": "/provider-logos/clouvider.webp"
+  },
+  "colocrossing": {
+    "url": "/provider-logos/colocrossing.webp"
+  },
+  "cometvps": {
+    "url": "/provider-logos/cometvps.webp"
+  },
+  "contabo": {
+    "url": "/provider-logos/contabo.webp"
+  },
+  "crowncloud": {
+    "url": "/provider-logos/crowncloud.webp",
+    "style": "cover"
+  },
+  "cstserver": {
+    "url": "/provider-logos/cstserver.svg"
+  },
+  "databasemart": {
+    "url": "/provider-logos/databasemart.webp"
+  },
+  "datawave": {
+    "url": "/provider-logos/datawave.webp"
+  },
+  "dedirock": {
+    "url": "/provider-logos/dedirock.webp"
+  },
+  "deluxhost": {
+    "url": "/provider-logos/deluxhost.webp"
+  },
+  "digitalocean": {
+    "url": "/provider-logos/digitalocean.webp"
+  },
+  "digitalvirt": {
+    "url": "/provider-logos/digitalvirt.webp"
+  },
+  "dmit": {
+    "url": "/provider-logos/dmit.webp"
+  },
+  "dogyun": {
+    "url": "/provider-logos/dogyun.webp"
+  },
+  "edgenat": {
+    "url": "/provider-logos/edgenat.webp"
+  },
+  "enderhost": {
+    "url": "/provider-logos/enderhost.webp",
+    "style": "cover"
+  },
+  "ethernetservers": {
+    "url": "/provider-logos/ethernetservers.webp"
+  },
+  "evoxt": {
+    "url": "/provider-logos/evoxt.webp"
+  },
+  "fiberstate": {
+    "url": "/provider-logos/fiberstate.webp"
+  },
+  "ganbeicloud": {
+    "url": "/provider-logos/ganbeicloud.webp",
+    "style": "cover"
+  },
+  "gcore": {
+    "url": "/provider-logos/gcore.webp"
+  },
+  "genixnode": {
+    "url": "/provider-logos/genixnode.webp"
+  },
+  "greencloud": {
+    "url": "/provider-logos/greencloud.webp"
+  },
+  "gullo": {
+    "url": "/provider-logos/gullo.webp"
+  },
+  "hetzner": {
+    "url": "/provider-logos/hetzner.webp",
+    "style": "cover"
+  },
+  "hostdare": {
+    "url": "/provider-logos/hostdare.webp"
+  },
+  "hosteons": {
+    "url": "/provider-logos/hosteons.webp"
+  },
+  "hosthatch": {
+    "url": "/provider-logos/hosthatch.svg"
+  },
+  "hostodo": {
+    "url": "/provider-logos/hostodo.webp"
+  },
+  "hostsailor": {
+    "url": "/provider-logos/hostsailor.webp"
+  },
+  "hostus": {
+    "url": "/provider-logos/hostus.webp"
+  },
+  "hostyun": {
+    "url": "/provider-logos/hostyun.webp"
+  },
+  "ikoula": {
+    "url": "/provider-logos/ikoula.svg"
+  },
+  "interserver": {
+    "url": "/provider-logos/interserver.webp",
+    "style": "cover"
+  },
+  "jtti": {
+    "url": "/provider-logos/jtti.webp"
+  },
+  "justhost": {
+    "url": "/provider-logos/justhost.webp"
+  },
+  "kamatera": {
+    "url": "/provider-logos/kamatera.webp"
+  },
+  "layerone": {
+    "url": "/provider-logos/layerone.webp"
+  },
+  "lightlayer": {
+    "url": "/provider-logos/lightlayer.webp"
+  },
+  "lightnode": {
+    "url": "/provider-logos/lightnode.webp"
+  },
+  "linode": {
+    "url": "/provider-logos/linode.webp"
+  },
+  "lisahost": {
+    "url": "/provider-logos/lisahost.webp"
+  },
+  "liteserver": {
+    "url": "/provider-logos/liteserver.webp"
+  },
+  "luxvps": {
+    "url": "/provider-logos/luxvps.webp"
+  },
+  "misaka": {
+    "url": "/provider-logos/misaka.webp"
+  },
+  "netcup": {
+    "url": "/provider-logos/netcup.webp"
+  },
+  "netdynamics": {
+    "url": "/provider-logos/netdynamics.webp"
+  },
+  "noez": {
+    "url": "/provider-logos/noez.webp"
+  },
+  "noslacloud": {
+    "url": "/provider-logos/noslacloud.webp"
+  },
+  "novixlink": {
+    "url": "/provider-logos/novixlink.webp"
+  },
+  "orangevps": {
+    "url": "/provider-logos/orangevps.webp"
+  },
+  "ovhcloud": {
+    "url": "/provider-logos/ovhcloud.webp",
+    "style": "cover"
+  },
+  "packetsdecreaser": {
+    "url": "/provider-logos/packetsdecreaser.webp"
+  },
+  "panstar": {
+    "url": "/provider-logos/panstar.webp"
+  },
+  "pqhosting": {
+    "url": "/provider-logos/pqhosting.svg"
+  },
+  "prepaidhost": {
+    "url": "/provider-logos/prepaidhost.webp"
+  },
+  "purevoltage": {
+    "url": "/provider-logos/purevoltage.webp"
+  },
+  "qqgnet": {
+    "url": "/provider-logos/qqgnet.svg"
+  },
+  "racknerd": {
+    "url": "/provider-logos/racknerd.webp",
+    "style": "cover"
+  },
+  "raksmart": {
+    "url": "/provider-logos/raksmart.webp"
+  },
+  "rarecloud": {
+    "url": "/provider-logos/rarecloud.webp"
+  },
+  "servarica": {
+    "url": "/provider-logos/servarica.webp"
+  },
+  "serverhost": {
+    "url": "/provider-logos/serverhost.webp"
+  },
+  "servitro": {
+    "url": "/provider-logos/servitro.webp"
+  },
+  "sharktech": {
+    "url": "/provider-logos/sharktech.webp"
+  },
+  "skrime": {
+    "url": "/provider-logos/skrime.webp"
+  },
+  "smarthost": {
+    "url": "/provider-logos/smarthost.webp"
+  },
+  "smokyhosts": {
+    "url": "/provider-logos/smokyhosts.webp",
+    "style": "cover"
+  },
+  "spartan-host": {
+    "url": "/provider-logos/spartanhost.webp"
+  },
+  "surfercloud": {
+    "url": "/provider-logos/surfercloud.webp",
+    "style": "dark"
+  },
+  "tudcloud": {
+    "url": "/provider-logos/tudcloud.webp"
+  },
+  "uuuvps": {
+    "url": "/provider-logos/uuuvps.webp"
+  },
+  "vm6networks": {
+    "url": "/provider-logos/vm6networks.webp"
+  },
+  "vmiss": {
+    "url": "/provider-logos/vmiss.webp"
+  },
+  "vmrack": {
+    "url": "/provider-logos/vmrack.webp"
+  },
+  "vpsdime": {
+    "url": "/provider-logos/vpsdime.webp"
+  },
+  "vultr": {
+    "url": "/provider-logos/vultr.webp"
+  },
+  "wapac": {
+    "url": "/provider-logos/wapac.webp"
+  },
+  "wepc": {
+    "url": "/provider-logos/wepc.webp"
+  },
+  "xtom-vps": {
+    "url": "/provider-logos/xtom-vps.webp"
+  },
+  "yecaoyun": {
+    "url": "/provider-logos/yecaoyun.webp"
+  },
+  "yinnet": {
+    "url": "/provider-logos/yinnet.webp"
+  },
+  "ytnet": {
+    "url": "/provider-logos/ytnet.webp"
+  },
+  "yunyoo": {
+    "url": "/provider-logos/yunyoo.webp"
+  },
+  "zenlayer": {
+    "url": "/provider-logos/zenlayer.webp"
+  },
+  "zgocloud": {
+    "url": "/provider-logos/zgocloud.webp"
+  },
+  "zorocloud": {
+    "url": "/provider-logos/zorocloud.webp"
+  }
+}

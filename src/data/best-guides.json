@@ -1,0 +1,261 @@
+[
+  {
+    "slug": "cn2-gia",
+    "title": "2026 CN2 GIA / AS9929 / CMIN2 三网精品回国 VPS 推荐与实测对比 (18款现货) | XBuding VPS",
+    "h1": "2026 高性价比三网精品 CN2 GIA / AS9929 / CMIN2 VPS 推荐与避坑指南",
+    "description": "实测严选 2026 年支持电信 CN2 GIA、联通 AS9929/CUII 与移动 CMIN2 的高性价比美西、香港、日本 VPS，附晚高峰延迟、真实回程路线与买前避坑提醒。",
+    "intro": "如果追求晚高峰国内三网稳定低延迟，优先认准「电信 CN2 GIA + 联通 AS9929 + 移动 CMIN2」回程；预算在 $40–$60/年 可重点看 QQG.NET、DediOne、NoslaCloud 或 RakSmart 年付精品档，预算充足求一线大厂稳定性可直接看搬瓦工与 DMIT。",
+    "dealSlugs": [
+      "qqg-la-cn2gia-epyc7763",
+      "dmit-dec2026-lax-an5-premium",
+      "dmit-dec2026-hkg-an5-pro",
+      "lisahost-dec2026-us-9929-new-a-isp",
+      "qqg-la-epyc7j13-9929-2599yr",
+      "novixlink-dec2026-la-ntt-9929-isp",
+      "vmiss-2026-xmas-30off-all",
+      "bwh-dec2026-1212-in-stock",
+      "qqg-dec2026-la-bgp-1999yr",
+      "henghost-2026-1212-cn2gia-cloud",
+      "v6vps-dec2026-hk-ipv6-cmin2",
+      "panstar-dec2026-la-dc2-premium",
+      "cstonecloud-dec2026-double12-isp",
+      "dedione-dec2026-la-10m-unm-3999",
+      "ganbeicloud-dec2026-la-cn2gia-70",
+      "ganbeicloud-dec2026-att-biz-200m",
+      "akkocloud-dec2026-uk-cn2gia-499yr",
+      "zgocloud-dec2026-la-7950x-ddr5"
+    ],
+    "pitfalls": [
+      "区分「单程优化」与「双向/三网回程优化」：部分特价机仅回程走 CN2/9929 或去程走普通 163，下载体验主要看回程，但对延迟敏感的互动业务需留意去程。",
+      "警惕「非大陆优化国际线」：例如 DMIT 香港 AS3 Tier 1 或普通 Global BGP 仅优化海外互联，切勿误当 CN2 GIA 购买。",
+      "留意限速与切线阈值：部分高性价比精品线在短时入向大流量（如持续跑满 150–200Mbps）会临时切普通线路，严禁拿来压测或多人拼车。"
+    ],
+    "faqs": [
+      {
+        "q": "CN2 GIA、AS9929 和 CMIN2 分别适合哪家宽带？",
+        "a": "CN2 GIA（AS4809）是电信最高等级精品国际线；AS9929（CUII）是联通精品网；CMIN2（AS58807）是移动高端回国线。目前主流三网精品 VPS 通常组合「电信 CN2 GIA + 联通 9929 + 移动 CMIN2」以兼顾三网晚高峰不丢包。"
+      },
+      {
+        "q": "2026 年买美西 CN2 GIA VPS 大概什么价位合理？",
+        "a": "年付入门级三网优化（如 1C1G、200–500Mbps、500GB 双向流量）合理区间在 $40–$65/年（约 ¥290–¥470/年）；一线老牌大厂（搬瓦工、DMIT 等）通常在 $89/季 或 $100+/年。低于 $20/年 的美西小鸡绝大多数为普通国际 BGP，不要按精品线预期购买。"
+      },
+      {
+        "q": "购买前如何验证是否真的是 CN2 GIA / 9929 回程？",
+        "a": "可直接查看 XBuding 实测榜（/benchmarks）的实时探针延迟与丢包率，或用商家官方 Looking Glass / 测试 IP 配合 NextTrace 检查回程是否经过 59.43（CN2 GIA）、9929（联通精品）或 58807（移动 CMIN2）。"
+      }
+    ]
+  },
+  {
+    "slug": "us-residential-ip",
+    "title": "2026 美国双 ISP 与真家宽静态住宅 IP VPS 推荐（TikTok / 跨境 / ChatGPT 解锁） (18款现货) | XBuding VPS",
+    "h1": "2026 美国双 ISP 与真实家庭宽带静态住宅 IP VPS 推荐（TikTok / 社媒 / AI 解锁）",
+    "description": "汇总 2026 年支持美国原生双 ISP 与加州真实家庭宽带静态住宅 IP 的 VPS（ATTVPS、丽萨主机、WePC、ACEBGP、荫云、RakSmart），对比 IP 属性、线路与避坑条款。",
+    "intro": "做 TikTok 起号直播、美区跨境电商或严格风控 AI 业务时，须先分清「机房双 ISP」与「真实公寓家庭宽带」：轻量试水与多区矩阵可选 WePC、ACEBGP 或荫云（$6/月起），追求加州本土真实家宽独享静态 IP 可看 ATTVPS（$28.88/月起），需要兼顾 9929 回国直连可看丽萨主机或 ACEBGP 9929 双 ISP。",
+    "dealSlugs": [
+      "dedirock-dec2026-la-ny-2g-4tb-1288",
+      "lisahost-dec2026-global-annual-21",
+      "ganbeicloud-dec2026-us-att-isp-138",
+      "lisahost-dec2026-us-9929-new-a-isp",
+      "qqg-la-epyc7j13-9929-2599yr",
+      "novixlink-dec2026-la-ntt-9929-isp",
+      "qqg-dec2026-la-bgp-1999yr",
+      "v6vps-dec2026-hk-ipv6-cmin2",
+      "cstonecloud-dec2026-double12-isp",
+      "lisahost-dec2026-kr-dual-isp",
+      "zgocloud-dec2026-de9929-hkbgp-update",
+      "raksmart-dec2026-dual-isp-dedi",
+      "raksmart-dec2026-yearend-4990yr",
+      "attvps-dec2026-us-home-broadband",
+      "aaitr-dec2026-jp-softbank-nat-149",
+      "lisahost-dec2026-vn-dual-isp",
+      "wepc-dec2026-tiktok-global-isp",
+      "yinnet-dec2026-kr-dual-isp"
+    ],
+    "pitfalls": [
+      "机房托管双 ISP ≠ 物理真家宽：部分低价双 ISP IP 仍托管在数据中心，若邻居滥用可能触发平台地理定位偏差（甚至误判至中国大陆），且多数商家明确不因 IP 归属偏差退款。",
+      "住宅 IP 通常不含大陆优化线路：不少纯住宅 IP 走普通国际线，国内直连延迟高，直播或大流量场景建议搭配香港/日本前置中转。",
+      "下单前先核对系统与端口限制：低配 512M–1G 档位普遍仅支持 Linux，需要挂 Windows 远程桌面或指纹浏览器建议至少选 2C4G 以上。"
+    ],
+    "faqs": [
+      {
+        "q": "双 ISP IP 和真实家庭宽带住宅 IP 有什么区别？",
+        "a": "双 ISP 是指 IP 在数据库中的 ASN 与公司属性同时标记为 ISP（非 Hosting），性价比高但仍托管在机房；真实家庭宽带（如美国加州公寓宽带接入）由当地宽带运营商原生分配，IP 欺诈风险更低，但单价更高且带宽通常为 50–100Mbps。"
+      },
+      {
+        "q": "做 TikTok 直播需要多大内存和线路？",
+        "a": "仅作代理落地节点 1C512M–1G Linux 即可，关键看 IP 纯净度与到目标国家的链路稳定性；如需在 VPS 内直接运行 OBS 或指纹浏览器，建议 2C4G 或 4C8G 支持 Windows 的套餐。"
+      },
+      {
+        "q": "买了双 ISP IP 发现被目标平台风控能免费换吗？",
+        "a": "各家政策差异较大：例如 WePC 刚开机即有问题可免费换、日常换 IP 每次收 ¥20；ZgoCloud 等特价年付明确不因 IP 识别问题退款。建议先月付小额试水，确认业务可用再长期续费。"
+      }
+    ]
+  },
+  {
+    "slug": "cheap-yearly-vps",
+    "title": "2026 便宜年付 VPS 推荐（$10–$30/年美国/香港/多区高性价比现货） (18款现货) | XBuding VPS",
+    "h1": "2026 便宜年付海外 VPS 推荐（$10–$30/年高性价比现货与避坑汇总）",
+    "description": "整理 2026 年真实在售的 $10–$30/年 低价海外 VPS（DediRock、RackNerd、QQG.NET BGP、ColoCrossing、Lightlayer 等），含工单免费翻倍流量攻略与电信/联通/移动避坑提醒。",
+    "intro": "预算 $10–$30/年 用来建个人博客、Docker 轻量服务、Linux 练手或做备用节点，性价比最高的几款现货是 DediRock $12.88/年（1C2G/30G SSD，工单翻倍至 4TB + IPv6）、QQG.NET 洛杉矶 BGP $19.99/年（1C2G/2TB @ 2Gbps）、ColoCrossing $19.91/年（20TB 大流量）与 RackNerd $21.99/年。",
+    "dealSlugs": [
+      "xtom-vps-nano-995yr-eu",
+      "racknerd-2026-xmas-giveaway-promo",
+      "databasemart-dec2026-lite-099mo",
+      "servitro-2026-xmas-fra-epyc12",
+      "dedirock-dec2026-la-ny-2g-4tb-1288",
+      "rarecloud-bf2026-12dc-nvme-1250yr",
+      "cloudcone-2026-xmas-ssd-1359",
+      "tencentcloud-dec2026-lighthouse-99yr",
+      "yecaoyun-dec2026-hk-lite-99yr",
+      "vmiss-hk-bgp-bf26",
+      "colocrossing-dec2026-bf-20tb-4tiers",
+      "hostdare-2026-xmas-dec-promo",
+      "qqg-dec2026-la-bgp-1999yr",
+      "dedione-dec2026-la-mo-specials",
+      "racknerd-dec2026-ai-ctrl-5tiers",
+      "cloudcone-cm2026-dc4-3tiers",
+      "surfercloud-2026-vpsoffer-24yr",
+      "lisahost-dec2026-global-annual-21"
+    ],
+    "pitfalls": [
+      "这个价位几乎全部是「普通国际 BGP 线」，不是 CN2 GIA！电信、联通日常建站尚可，移动宽带（尤其广东移动）在部分美西普通线上容易绕欧洲且晚高峰丢包，移动用户慎买。",
+      "警惕付款周期倒挂：个别商家两年付比三年付还贵（如 DatabaseMart Lite 两年 $38.40 贵于三年 $35.64），结账前务必算一遍年化总价与续费价。",
+      "别漏领免费福利：DediRock、RackNerd 等特价款下单后通过发工单或 LET 论坛回帖可免费翻倍流量或申请 IPv6，对应详情页已附好英文模板。"
+    ],
+    "faqs": [
+      {
+        "q": "年付 $10–$20 美元的美国 VPS 靠谱吗？会跑路吗？",
+        "a": "选运营多年且有自有 ASN 或老牌上游背书的商家（如 RackNerd、ColoCrossing、DediRock、CloudCone）跑路风险低，但低价机型普遍存在 CPU 共享与普通国际线晚高峰波动，务必做好异地数据备份。"
+      },
+      {
+        "q": "便宜年付 VPS 续费会涨价吗？",
+        "a": "本榜单重点收录标注「续费同价（Recurring）」的特惠款；部分活动机仅首年特价，我们在每张卡片和详情页都会明确标出是否续费同价。"
+      }
+    ]
+  },
+  {
+    "slug": "hk-vps",
+    "title": "2026 中国香港 VPS 推荐：CN2 GIA、移动 CMIN2 与高性价比大口 BGP 实测对比 (18款现货) | XBuding VPS",
+    "h1": "2026 中国香港 VPS 推荐与实测对比（CN2 GIA · 移动 CMIN2 · 大口国际 BGP）",
+    "description": "对比 2026 年热门中国香港 VPS（v6vps HKCOLO CMIN2、六六云、当云、DMIT HKG、ZgoCloud、RakSmart、ACEBGP），明确区分回国优化与纯国际 BGP，附延迟实测与避坑指南。",
+    "intro": "买香港 VPS 最容易踩的坑是把「纯国际 BGP」当成「国内直连」：移动宽带追求极致低延迟（华南 13ms）可看 v6vps IPv6 CMIN2（$2/月起）；三网均衡建站可看六六云回程优化、当云 Ceph 高可用或 ZgoCloud；出海/亚太互联或配专线落地则选 DMIT HKG AS3 Tier 1 或 RakSmart 1Gbps 国际 BGP。",
+    "dealSlugs": [
+      "raksmart-dec2026-flash-399mo",
+      "lisahost-dec2026-global-annual-21",
+      "dmit-dec2026-hkg-an5-pro",
+      "vmiss-hk-bgp-bf26",
+      "vmiss-2026-xmas-30off-all",
+      "henghost-2026-1212-cn2gia-cloud",
+      "v6vps-dec2026-hk-ipv6-cmin2",
+      "cstonecloud-dec2026-double12-isp",
+      "hncloud-dec2026-hk-jp-200m-light",
+      "zgocloud-dec2026-de9929-hkbgp-update",
+      "raksmart-dec2026-dual-isp-dedi",
+      "raksmart-dec2026-yearend-4990yr",
+      "hengtian-2026-1212-cn2-cloud",
+      "yecaoyun-dec2026-hk-lite-99yr",
+      "dogyun-dec2026-elastic70-classic80",
+      "dmit-dec2026-hkg-as3-tier1",
+      "ytnet-dec2026-hk-tko-opt",
+      "qqg-dec2026-hk-cf-ddos-25port"
+    ],
+    "pitfalls": [
+      "香港国际线（Tier 1 / Global BGP）直连内地晚高峰极易绕美绕欧或严重丢包，仅适合面向海外访客、亚太中转或搭配国内前置专线。",
+      "极低价香港 IPv6-only 小鸡（如 $1.2–$3/月）需要你本地网络具备 IPv6 环境，且部分共享 IPv4 出口走国际绕路。",
+      "香港带宽成本极高：遇到「$3/月 + 1Gbps + CN2 GIA 无限流量」基本都是虚假宣传或极度超售，正常 CN2 GIA 小口独享（5–15Mbps）或限流量大口才是常态。"
+    ],
+    "faqs": [
+      {
+        "q": "香港 VPS 建站需要备案吗？",
+        "a": "不需要 ICP 备案，买完解析域名即可直接上线，且物理距离近（华南直连优化线普遍 15–35ms），是中文个人博客与企业官网免备案首选。"
+      },
+      {
+        "q": "移动宽带选哪款香港 VPS 体验最好？",
+        "a": "优先选回程走移动 CMIN2（AS58807）或 CMI 直连的香港机房（例如 v6vps HKCOLO IPv6 CMIN2、六六云香港三网回程优化、当云香港精品线），实测晚高峰延迟低且丢包极少。"
+      }
+    ]
+  },
+  {
+    "slug": "jp-vps",
+    "title": "2026 日本东京 / 大阪 VPS 推荐：软银、IIJ、CN2 GIA 与日本住宅双 ISP 对比 (18款现货) | XBuding VPS",
+    "h1": "2026 日本 VPS 推荐（软银 · IIJ · CN2 GIA · 本土住宅双 ISP 实测对比）",
+    "description": "严选 2026 年日本东京与大阪高性价比 VPS 及物理独服（云悠、搬瓦工大阪、ACEBGP、RakSmart、华纳云、Jtti），详解电信/联通/移动三网线路差异与流媒体解锁。",
+    "intro": "日本节点到华东/华北延迟仅 35–65ms，带宽比香港更充裕：联通用户优先软银（SoftBank）或 IIJ；移动用户可看 CMI/CMIN2 优化（如 Jtti 日本移动快乐机）；电信预算足选大阪/东京双向 CN2 GIA；日本游戏/DMM/TikTok 本土业务则选日本原生住宅双 ISP。",
+    "dealSlugs": [
+      "raksmart-dec2026-flash-399mo",
+      "lisahost-dec2026-global-annual-21",
+      "rarecloud-bf2026-12dc-nvme-1250yr",
+      "vmiss-2026-xmas-30off-all",
+      "bwh-dec2026-1212-in-stock",
+      "henghost-2026-1212-cn2gia-cloud",
+      "hncloud-dec2026-hk-jp-200m-light",
+      "evoxt-dec2026-jp-osaka-softbank",
+      "raksmart-dec2026-dual-isp-dedi",
+      "raksmart-dec2026-yearend-4990yr",
+      "hostdare-2026-xmas-dec-promo",
+      "hengtian-2026-1212-cn2-cloud",
+      "panstar-dec2026-jp-native-1gbps",
+      "aaitr-dec2026-jp-softbank-nat-149",
+      "wepc-dec2026-tiktok-global-isp",
+      "dogyun-dec2026-elastic70-classic80",
+      "yunyoo-dec2026-jp-tokyo-lite",
+      "yinnet-dec2026-jp-dual-isp"
+    ],
+    "pitfalls": [
+      "日本普通国际 BGP（如 $3.99/月 1Gbps 款）电信去回程常绕美国西海岸，延迟飙升至 180ms+，仅适合落地或中转，不要当直连机买。",
+      "部分日本小鸡标注原生 IP 但仅支持解锁部分日区流媒体（如 Abema/DMM 对机房段风控极严），刚需务必选本土家宽双 ISP 或先看实测解锁记录。"
+    ],
+    "faqs": [
+      {
+        "q": "日本 VPS 选东京还是大阪机房更好？",
+        "a": "东京机房生态最全、国际出口大、选择最多；大阪机房到中国华东海底光缆距离略短且常有精品 CN2 GIA / 软银专线，两者体感差距主要取决于具体回国线路而非城市本身。"
+      },
+      {
+        "q": "日本物理独立服务器适合什么场景？",
+        "a": "高并发跨境站群、游戏服或需要独享 30M–1Gbps 大陆优化带宽的企业业务，可优先选支持「先测速后下单」的物理独服（如华纳云日本优化独服），避免虚拟化邻居争抢资源。"
+      }
+    ]
+  },
+  {
+    "slug": "ai-vps",
+    "title": "2026 部署 OpenClaw / n8n / Ollama 与解锁 ChatGPT / Claude 的海外 VPS 推荐 (18款现货) | XBuding VPS",
+    "h1": "2026 适合部署 ChatGPT / Claude / OpenClaw / n8n 的海外 VPS 推荐与配置门槛",
+    "description": "整理 2026 年适合自托管 OpenClaw、n8n、Coolify、AnythingLLM 及解锁 ChatGPT / Claude / Codex 的海外 VPS，附官方内存门槛对照与 IP 纯净度避坑。",
+    "intro": "自托管 AI Agent 与自动化工作流重点看两件事：**内存容量**与 **IP 所在地区（避开香港等受限地区）**。跑 n8n / Coolify 至少 2GB 内存（如 RackNerd AI VPS $35.99/年 一键部署）；跑 AnythingLLM / LibreChat 建议 4GB（$59.99/年）；跑 OpenClaw 建议 8GB 档位；需要调用或直连 OpenAI / Anthropic / Gemini 务必优先美西、日本或新加坡干净 IP。",
+    "dealSlugs": [
+      "qqg-la-cn2gia-epyc7763",
+      "dedirock-dec2026-la-ny-2g-4tb-1288",
+      "dmit-dec2026-lax-an5-premium",
+      "lisahost-dec2026-us-9929-new-a-isp",
+      "rarecloud-bf2026-12dc-nvme-1250yr",
+      "qqg-la-epyc7j13-9929-2599yr",
+      "novixlink-dec2026-la-ntt-9929-isp",
+      "servitro-2026-xmas-fra-epyc12",
+      "qqg-dec2026-la-bgp-1999yr",
+      "panstar-dec2026-la-dc2-premium",
+      "racknerd-dec2026-ai-ctrl-5tiers",
+      "yunyoo-dec2026-la-cpre-cvm",
+      "acebgp-dec2026-us-cn2gia-epyc",
+      "attvps-dec2026-us-home-broadband",
+      "yunyoo-dec2026-la-clite-4837",
+      "panstar-dec2026-jp-native-1gbps",
+      "gomami-dec2026-lax-pulse-3isp",
+      "vmrack-dec2026-epyc-cn2gia-ufl6up85"
+    ],
+    "pitfalls": [
+      "千万别买中国香港 IP 直接请求 OpenAI / Anthropic / Gemini：香港地区被主流 AI 厂商明确限制，调用 API 或访问网页会直接报区域不支持，必须选美国、日本、新加坡或欧洲节点。",
+      "不要用 512M–1G 小内存硬跑 Docker + n8n + Agent，极易 OOM 死机；内存预算有限可看 DediRock 8GB 大内存或 RackNerd 4G/8G 档。",
+      "廉价老款亮机 GPU（如 GT730/K620 2GB 显存）只能做桌面渲染或轻量化推流，完全无法跑主流大语言模型推理。"
+    ],
+    "faqs": [
+      {
+        "q": "为什么香港 VPS 不适合用来访问或中转 ChatGPT / Claude？",
+        "a": "OpenAI、Anthropic（Claude）与 Google Gemini 均将香港列为非支持区域，即使香港线路延迟再低也会触发地区封锁。建议首选美国西海岸（洛杉矶/圣何塞）、日本或新加坡纯净 IP。"
+      },
+      {
+        "q": "部署 n8n、Coolify 或 OpenClaw 分别需要多大内存的 VPS？",
+        "a": "根据实测与官方建议：n8n / Coolify / Portainer 建议 2GB 内存起步；AnythingLLM / LibreChat / 轻量化 Agent 建议 4GB 起步；OpenClaw 等多插件 AI 助手建议 4GB–8GB 内存并搭配 NVMe SSD。"
+      }
+    ]
+  }
+]

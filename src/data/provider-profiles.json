@@ -1,0 +1,3726 @@
+{
+  "qqgnet": {
+    "foundedYear": 2021,
+    "headquarters": "美国注册 · 专注中美精品专线团队",
+    "vendorType": "cn_optimized",
+    "riskLevel": "tier_s",
+    "reputationScore": 4.9,
+    "asnOrInfra": "美西洛杉矶 CN2 GIA / 9929 + 香港 Cloudflare Magic Transit 高防",
+    "refundPolicy": "按官网服务条款支持新购工单售后处理，特惠促销款请买前用测试 IP 核验延迟",
+    "supportStyle": "中英双语工单响应快，针对国内三网路由调优积极",
+    "tagline": "主打美西双程/回程 CN2 GIA、AS9929 与香港 CF 企业级高防回国优化的高口碑专线商。",
+    "background": "QQG.NET 深耕北美洛杉矶与香港至中国大陆的高质量精品网络，硬件端大量采用 AMD EPYC 7763 / 7J13 高频宿主机与企业级 NVMe 阵列，网络端直签电信 CN2 GIA、联通 AS9929 及香港 Cloudflare 5600G Anycast DDoS 清洗，兼顾晚高峰低丢包与抗攻击能力。",
+    "blackHistory": [
+      "暂无跑路或恶性清退记录；主要注意事项在于入门年付特惠款流量配额相对紧凑（200GB~500GB/月），超量前需留意后台流量统计，大吞吐跑满万兆口需选高配月付档。",
+      "部分原生 IP 段主要面向建站与跨境办公优化，流媒体原生解锁策略不作硬性 SLA 承诺，重度奈飞党建议搭配解锁 DNS。"
+    ],
+    "pros": [
+      "洛杉矶 CN2 GIA 与 9929 晚高峰三网回程延迟稳、抖动极小",
+      "宿主机舍得给 AMD EPYC 7763 / 7J13，磁盘 IO 与单核性能远超老旧 E5",
+      "香港系列接入 Cloudflare Magic Transit 高防，建站不怕同行 CC/DDoS 勒索",
+      "原生支持支付宝、微信与 USDT，国内用户入手门槛零障碍"
+    ],
+    "cons": [
+      "精品 CN2 GIA 带宽成本高，百元级年付入门档月流量偏精打细算",
+      "不适合拿来跑 PT 刷流或 24 小时占满端口的发包业务"
+    ],
+    "communityQuotes": [
+      {
+        "source": "NodeSeek",
+        "sentiment": "positive",
+        "authorTag": "美西建站老鸟",
+        "comment": "晚高峰电信 ping 稳在 135ms 左右一条直线，EPYC 7763 跑宝塔和 Docker 比同价位 E5 丝滑太多。"
+      },
+      {
+        "source": "实测反馈",
+        "sentiment": "positive",
+        "authorTag": "外贸独立站长",
+        "comment": "香港 CF 高防款拿来放外贸询盘站很省心，以前常被同行打死机，迁过来半年没掉过线。"
+      }
+    ],
+    "bestFor": "追求晚高峰三网丝滑稳定的个人主力代理、外贸独立站、跨境远程办公与高防建站用户。",
+    "avoidIf": "追求几十 TB 月流量刷 PT 或寻找超低价玩具 NAT 探针机的极客。"
+  },
+  "racknerd": {
+    "foundedYear": 2019,
+    "headquarters": "美国 · 加州安大略 (Inc. 5000 连续六届上榜企业)",
+    "vendorType": "western_veteran",
+    "riskLevel": "tier_s",
+    "reputationScore": 4.8,
+    "asnOrInfra": "租用 ColoCrossing / Multacom / Zenlayer 等全球近 20 机房 + 自研 ctrl 面板",
+    "refundPolicy": "年付特价促销款原则上不支持退款，但若开出被墙 IP 刚开通时可发工单尝试沟通或付费 $3 换 IP",
+    "supportStyle": "7×24 英文工单极快（平均 10~20 分钟内必回），LET 社区互动极度活跃",
+    "tagline": "全球年付 $10~$20 档廉价 VPS 销量之王，连续六年入选美国 Inc. 5000 增长最快企业。",
+    "background": "RackNerd 由北美主机圈知名人物 Dustin Cisneros 于 2019 年创立。在内存与硬件成本暴涨的背景下依然常年维持 $10~$28/年 的极致低价，并在 2026 年全面上线自研「ctrl」现代控制面板（内置一键部署 Docker/n8n/Ollama 与网络防火墙），是国内外新手买第一台海外年付小鸡的国民级默认选项。",
+    "blackHistory": [
+      "【早年创始人历史争议】创始人 Dustin 早年曾任已倒闭低价商 AlphaRacks 高管，2019 年刚创立 RackNerd 时在 LET 与 HostLoc 曾遭老玩家质疑“会不会重蹈覆辙”；但随后 7 年间 RackNerd 靠极快工单与零跑路记录彻底逆转口碑。",
+      "【IP 纯净度与机房槽点】主力低价机大量托管在 ColoCrossing 机房（洛杉矶 DC02、圣何塞、纽约等），由于用户基数极其庞大，部分 IPv4 段在 IPPure / Scamalytics 欺诈分偏高，访问 Google 偶发弹人机验证。",
+      "【线路定位】全系均为普通国际 BGP（无 CN2 GIA 优化），电信用户晚高峰直连洛杉矶会有明显丢包降速，圣何塞/DC02 对联通和移动相对更友好。"
+    ],
+    "pros": [
+      "$10~$27/年 终身续费同价，且在 LET 晒订单号几乎必送双倍月流量",
+      "工单响应速度堪称低价商家天花板，十来分钟就有真人客服处理",
+      "2026 新版 ctrl 面板颜值高，支持多机房挑选、免费网络防火墙与一键应用",
+      "支持支付宝、微信、PayPal、银联等几乎所有国内外支付方式"
+    ],
+    "cons": [
+      "普通 163/国际 BGP 线路，电信晚高峰直连表现一般（建议套 CF 或做落地）",
+      "ColoCrossing 机房 IP 比较“万人骑”，原生流媒体解锁随缘",
+      "年付特价机基本不退钱，下单前需选准机房（美西优先选 DC02 或圣何塞）"
+    ],
+    "communityQuotes": [
+      {
+        "source": "HostLoc",
+        "sentiment": "positive",
+        "authorTag": "MJJ 传家宝党",
+        "comment": "当年骂 RN 灵车的人现在手里人手三台 RN，十刀一年还要啥自行车，稳定开机六年没宕过。"
+      },
+      {
+        "source": "LET",
+        "sentiment": "positive",
+        "authorTag": "Community Member",
+        "comment": "Dustin and his team answer tickets in 8 minutes even on Black Friday night. Insane value for budget KVM."
+      },
+      {
+        "source": "NodeSeek",
+        "sentiment": "neutral",
+        "authorTag": "电信宽带用户",
+        "comment": "拿来跑探针、反代建站套 Cloudflare 或者当链式代理解锁落地无敌，但别指望十刀机器晚高峰直连跑 4K。"
+      }
+    ],
+    "bestFor": "预算百元内想买一台稳健不跑路的年付备用机、Docker 练手机、英文建站（套 CF）或中转落地机的用户。",
+    "avoidIf": "追求三网直连超低延迟（请加钱上 CN2 GIA/9929）或需要纯净住宅家宽 IP 做 TikTok 运营的用户。"
+  },
+  "bwh": {
+    "foundedYear": 2004,
+    "headquarters": "加拿大 · 不列颠哥伦比亚省 (母公司 IT7 Networks Inc.)",
+    "vendorType": "western_veteran",
+    "riskLevel": "tier_s",
+    "reputationScore": 4.9,
+    "asnOrInfra": "AS25820 自营全球多机房网络 + 自研 KiwiVM 秒级迁机房面板",
+    "refundPolicy": "新注册账号首个订单支持 30 天内无理由全额退款（需满足流量未超标等基础条件）",
+    "supportStyle": "技术实力极强但工单偏高冷简洁，基础系统运维需用户自理",
+    "tagline": "加拿大 IT7 旗下 22 年封神老厂，高端美西/香港/日本 CN2 GIA 与一键切机房标杆。",
+    "background": "BandwagonHost（国内俗称“搬瓦工”）隶属于 2004 年成立的加拿大老牌网络巨头 IT7 Networks。早年凭借 $3.99/年 OpenVZ 横扫中国市场，2018 年后彻底转型高端精品专线，独创 KiwiVM 面板支持在洛杉矶 DC6/DC9 CN2 GIA、日本软银、荷兰三网回程 CN2 GIA、加拿大等十几个机房之间一键无损迁移 IP 与数据。",
+    "blackHistory": [
+      "【低价传家宝绝版史】2017~2021 年间陆续下架 OpenVZ 与 $19.99 / $29.99 入门款，最低门槛涨至 $49.99~$89+/年，被老玩家调侃“高攀不起的贵族瓦工”。",
+      "【限量款饥饿营销】THE PLAN、BIGGERBOX 等高性价比神车常年处于秒空缺货状态，黄牛溢价倒卖严重。",
+      "【IP 被封政策变化】早期曾提供每 10 周免费换被墙 IP，后来收紧为付费更换（约 $8.79/次，仅部分时期有免费检测工具），敏感时期需珍惜使用。"
+    ],
+    "pros": [
+      "母公司 IT7 运营超 20 年，稳定性、SLA 与跑路风险几乎为零",
+      "洛杉矶 DC6 / DC9 CN2 GIA-E 是业内公认的回国线路教科书级标杆",
+      "KiwiVM 面板独步天下：一键快照、自动备份、17+ 机房自由切换无缝换区",
+      "支持 30 天退款保障与支付宝付款，常年可用约 6.77% 循环优惠码"
+    ],
+    "cons": [
+      "价格昂贵，正价 CN2 GIA-E 年付普遍在 $150+，特价款极难抢到现货",
+      "月流量给得相对克制，超流量直接暂停直到下月重置",
+      "非原生住宅 IP，主要是机房广播段"
+    ],
+    "communityQuotes": [
+      {
+        "source": "HostLoc",
+        "sentiment": "positive",
+        "authorTag": "十年老 MJJ",
+        "comment": "折腾一圈几十家灵车花了几千块，最后发现还不如一步到位买台瓦工 GIA 省心三年。"
+      },
+      {
+        "source": "NodeSeek",
+        "sentiment": "neutral",
+        "authorTag": "专线对比党",
+        "comment": "KiwiVM 切机房确实无人能敌，就是特价款太难蹲，没货的时候看 DMIT 更实在。"
+      }
+    ],
+    "bestFor": "预算充足、追求“买完忘掉运维、三年不掉线”的高端回国专线用户与企业远程办公团队。",
+    "avoidIf": "预算在 $30/年 以内，或需要大带宽不限流量跑下载/视频切片的用户。"
+  },
+  "dmit": {
+    "foundedYear": 2018,
+    "headquarters": "美国注册 · 顶级跨国骨干网工程团队",
+    "vendorType": "cn_optimized",
+    "riskLevel": "tier_s",
+    "reputationScore": 4.9,
+    "asnOrInfra": "AS54574 / AS906 自营全球高防精品网络（多国顶级上游上游地位）",
+    "refundPolicy": "新开实例 3 天内且流量使用极少可申请退回账户余额或原路（特价 Wee 款通常不支持原路退款）",
+    "supportStyle": "工单专业度极高，网络故障通告透明，对滥用发包零容忍",
+    "tagline": "美西/香港/东京高端回国线路“上游之王”，Pro 系列 CN2 GIA 与 EB 系列 CMIN2 口碑封神。",
+    "background": "DMIT 成立于 2018 年，不仅自己卖零售 VPS，更是众多二道贩子/国人主机商在洛杉矶、香港和东京的直接网络上游（AS906 / AS54574）。产品线划分极其清晰：Pro 系列主打顶级电信双程 CN2 GIA，EB（Eyeball）系列主打联通 9929 + 移动 CMIN2 大带宽，Tier-1 系列主打国际大流量落地。",
+    "blackHistory": [
+      "【从不搞黑五全场骨折】DMIT 几乎不参与传统黑五全场五折大促，神车款（如 LAX.Pro.WEE $36.9/年、EB.WEE $39.9/年）常年断货，二手市场常年带溢价交易。",
+      "【2023~2024 香港/日本上游调路由争议】早期部分香港/日本轻量档因成本上涨微调过路由策略，不过官方均提前发公告并给了用户切换方案。",
+      "【风控与合规严】对版权投诉（DMCA/BT下载）和发包扫描封禁非常果断，绝不能裸跑 BT。"
+    ],
+    "pros": [
+      "真正的源头一手大庄家，网络调度能力、DDoS 清洗与硬件冗余拉满",
+      "Pro / EB 系列开启高配或满足周期条件后支持免费更换被封 IP，极其良心",
+      "AMD EPYC 高性能宿主机，超售率极低，晚高峰带宽能跑满",
+      "保值率奇高，哪怕不用了在论坛剩余价值秒出甚至溢价出"
+    ],
+    "cons": [
+      "入门神车 WEE / MALIBU 常年缺货，日常在售常规款起步价偏高（$49~$100+/季或年）",
+      "严禁 BT/PT 未加密种子下载，收到版权信会暂停机器"
+    ],
+    "communityQuotes": [
+      {
+        "source": "NodeSeek",
+        "sentiment": "positive",
+        "authorTag": "美西双雄持有者",
+        "comment": "瓦工和大妈（DMIT）就是美西 GIA 的两座大山，大妈的免费换 IP 政策比瓦工还要香！"
+      },
+      {
+        "source": "HostLoc",
+        "sentiment": "positive",
+        "authorTag": "移动宽带玩家",
+        "comment": "EB 系列的移动 CMIN2 晚高峰单线程直接拉爆千兆家宽，一点都不卡。"
+      }
+    ],
+    "bestFor": "追求极致三网回国体验、看重免费换 IP 保障与高保值率的主力自用及高端建站玩家。",
+    "avoidIf": "想跑 BT 下载、抗版权投诉内容，或只想花十几刀买个备用机的用户。"
+  },
+  "dedirock": {
+    "foundedYear": 2021,
+    "headquarters": "美国 · 纽约州 / 佛罗里达团队",
+    "vendorType": "western_veteran",
+    "riskLevel": "steady",
+    "reputationScore": 4.6,
+    "asnOrInfra": "美东纽约水牛城 (Buffalo) & 美西洛杉矶 ColoCrossing 机房自管母鸡",
+    "refundPolicy": "促销年付特价款一般无退款保证，硬件故障可提工单迁移宿主机",
+    "supportStyle": "LET 社区活跃度极高（每年举办千刀现金解谜赛），英文工单响应良好",
+    "tagline": "北美新晋“价格屠夫”，以 $10/年 KVM、$21/年 8GB 超大内存与 i9 DDR5 高频款爆红 LET。",
+    "background": "DediRock 是近年在 LowEndTalk 与 LowEndBox 迅速蹿红的美国性价比主机商，机房集中在纽约水牛城（Buffalo）和美西洛杉矶。主打把大内存（8G/16G/32G）、大硬盘存储以及 Intel Core i9-14900K DDR5 高频 KVM 压到不可思议的年付白菜价。",
+    "blackHistory": [
+      "【2025 年面板升级与补货延迟插曲】曾经历过一次账单门户升级维护以及黑五爆单后 High-RAM 系列延迟 3~5 天手动上架的情况，但最终均履约交付并补偿了老用户。",
+      "【HDD 款磁盘 IO 预期管理】他家 $21~$24/年 的 8GB High-RAM 套餐明确采用机械硬盘（HDD），如果拿去跑高并发数据库会明显卡 IO，官方也在详情里写明仅适合吃内存不吃磁盘的场景。"
+    ],
+    "pros": [
+      "内存与硬盘给得极其慷慨：8G 内存年付二十出头、2G 洛杉矶仅 $12.88/年",
+      "提供 i9-14900K + DDR5 + NVMe 与 4K Write 纯固态等细分性能线，丰俭由人",
+      "终身循环续费不涨价，PayPal 付款稳妥"
+    ],
+    "cons": [
+      "水牛城与洛杉矶均为普通国际 BGP（托管于 CC 机房），国内直连晚高峰一般",
+      "爆款闪购期偶尔需要等补货上架，且无支付宝直付（需用 PayPal 或信用卡）"
+    ],
+    "communityQuotes": [
+      {
+        "source": "LET",
+        "sentiment": "positive",
+        "authorTag": "Docker HomeLab User",
+        "comment": "8GB RAM for ~$21/yr in 2026 RAMageddon is wild. Runs my Redis + Java bots effortlessly."
+      },
+      {
+        "source": "NodeSeek",
+        "sentiment": "neutral",
+        "authorTag": "编译党",
+        "comment": "买他家记得看清是 SSD/NVMe 款还是 HDD 大内存款，i9 DDR5 那款跑编译单核分数猛得很。"
+      }
+    ],
+    "bestFor": "需要低成本跑大内存 Docker 容器、Java 后端、挂机程序或美西/美东廉价落地机的开发者。",
+    "avoidIf": "没有 PayPal/外币卡，或者拿 HDD 机械盘套餐去跑高 IO 数据库的用户。"
+  },
+  "cloudcone": {
+    "foundedYear": 2017,
+    "headquarters": "美国 · 怀俄明州注册 (Edge Centres / Multacom 合作深度绑定)",
+    "vendorType": "western_veteran",
+    "riskLevel": "steady",
+    "reputationScore": 4.5,
+    "asnOrInfra": "美西洛杉矶 Multacom (MC) 机房 + 圣路易斯 / 雷斯顿节点 + 自研按小时云面板",
+    "refundPolicy": "采用预充值余额制，销毁机器立即停止扣费（未用完账户余额 7 天内首单可申请退回）",
+    "supportStyle": "自研面板内置在线客服与工单，常规响应较快，大促期间略慢",
+    "tagline": "洛杉矶 MC 机房老牌常客，支持支付宝预充值与随删随开的年付/按时特价 VPS。",
+    "background": "CloudCone 创立于 2017 年，早年以洛杉矶 Multacom（MC）机房的电信联通友好度在国内积累了大批粉丝。采用自研预付费云管理面板（先充值余额再开机），黑五、万圣节、复活节常年放送 $10~$18/年 的 SSD/HDD 大盘小鸡。",
+    "blackHistory": [
+      "【2020 & 2023 洛杉矶母鸡故障争议】历史上洛杉矶 MC 机房曾发生过个别存储母鸡阵列损坏导致部分特价用户数据丢失及数日离线，因此重要生产数据务必开启异地备份。",
+      "【预充值与自动续费机制坑】新用户最容易踩的坑：CloudCone 需要先往钱包充值再点购买；如果机器不用了必须点「Destroy（销毁）」而不是仅关机（Shut Down），否则到期只要余额有钱会自动扣费。",
+      "【促销分纯 SSD 与 SSD Cached HDD】便宜款很多是 SSD 缓存机械盘，磁盘读写不如纯 NVMe。"
+    ],
+    "pros": [
+      "洛杉矶 MC 机房在普通国际线路里对国内相对友好，且支持付费一键换被封 IP（$2/次）",
+      "预充值机制灵活，支持支付宝直接充值美元余额",
+      "常年有 $12~$16/年 的入门特价与大盘缓存鸡，适合练手折腾"
+    ],
+    "cons": [
+      "历史上有过单节点母鸡阵列故障黑历史，不能完全依赖其本地盘存孤本数据",
+      "部分老 IP 段同样被刷得比较熟，流媒体原生解锁能力一般"
+    ],
+    "communityQuotes": [
+      {
+        "source": "HostLoc",
+        "sentiment": "neutral",
+        "authorTag": "MC机房老用户",
+        "comment": "CC 家胜在支付宝方便、换 IP 只要 2 刀，拿来当备用梯或者跑小网站套 CF 挺省心，记得定期备份就行。"
+      }
+    ],
+    "bestFor": "喜欢支付宝充值、需要随时付费低价换 IP 的美西入门及建站练手玩家。",
+    "avoidIf": "对单机高可用零故障要求极严且不做自动备份的生产数据库业务。"
+  },
+  "colocrossing": {
+    "foundedYear": 2003,
+    "headquarters": "美国 · 纽约水牛城 (母公司 HostPapa 集团旗下机房巨头)",
+    "vendorType": "western_veteran",
+    "riskLevel": "steady",
+    "reputationScore": 4.4,
+    "asnOrInfra": "AS36352 全美 8~10 大自营数据中心（水牛城/洛杉矶/芝加哥/达拉斯/纽约等）",
+    "refundPolicy": "特价年付 VPS 与 $20~$25 黑五物理独服均不支持无理由退款",
+    "supportStyle": "源头机房标准英文工单，硬件更换直接进机房处理，软件层面完全无管理（Unmanaged）",
+    "tagline": "半个北美廉价 VPS 圈的源头母机房本尊，黑五 $11/年 VPS 与 $20~$25/月 物理独服亲自下场。",
+    "background": "ColoCrossing（简称 CC）成立于 2003 年，现隶属加拿大主机巨头 HostPapa 集团。它原本是 RackNerd、DediRock、 VirMach（早期）等数十家低价商家的上游托管机房；自 2023 年黑五起亲自开通 `cloud.colocrossing.com` 下场直营超低价 KVM VPS 与 $20~$25/月 的 E3 物理独立服务器，月流量动辄给到 20TB~40TB。",
+    "blackHistory": [
+      "【IP 信誉“万人骑”与垃圾邮件黑历史】由于过去十几年批发给大量超低价主机商甚至早期发信客，AS36352 部分网段曾被 Spamhaus 等反垃圾邮件组织重点关照，IP 欺诈分普遍偏高，访问严苛网站易跳 Cloudflare 盾。",
+      "【大促人工风控误杀】使用代理 IP 下单或账单地址乱填极易触发 MaxMind Fraud 欺诈拦截（钱扣了但订单 Pending/Cancelled，需发工单解锁或退回）。"
+    ],
+    "pros": [
+      "真正的源头机房亲儿子，没有任何二道贩子跑路风险（背后是 HostPapa 大集团）",
+      "带宽流量给得极猛：十几刀一年给 20TB 月流量、$20~$25/月 给整台 32G+1TB SSD 物理独服",
+      "硬件坏盘机房驻场工程师直接换，物理独服性价比在北美几乎无敌手"
+    ],
+    "cons": [
+      "IP 段纯净度差（俗称机房广播烂大街段），不适合跑发信邮局或风控敏感注册业务",
+      "纯国际普通线路，国内直连晚高峰丢包明显",
+      "下单防欺诈审核严，必须关梯子用真实国家地址付款"
+    ],
+    "communityQuotes": [
+      {
+        "source": "LET",
+        "sentiment": "positive",
+        "authorTag": "Bare Metal Buyer",
+        "comment": "$20-$25/mo for a 32GB 1TB SSD E3 dedicated server straight from the datacenter is unbeatable."
+      },
+      {
+        "source": "NodeSeek",
+        "sentiment": "warning",
+        "authorTag": "买机避坑提示",
+        "comment": "千万别挂着梯子去 CC 下单，秒判欺诈卡单！关了代理老老实实填拼音地址过 PayPal 秒开。"
+      }
+    ],
+    "bestFor": "需要极致低价北美物理独服（$20~$25/月）、20TB 大流量跑离线下载/编译/Docker 集群的玩家。",
+    "avoidIf": "追求干净原生家宽 IP、自建企业邮局（25端口信誉差）或国内三网直连低延迟的用户。"
+  },
+  "raksmart": {
+    "foundedYear": 2012,
+    "headquarters": "美国 · 加州圣何塞 (美籍华人创立自建机房老牌)",
+    "vendorType": "cn_optimized",
+    "riskLevel": "steady",
+    "reputationScore": 4.7,
+    "asnOrInfra": "圣何塞 / 洛杉矶自营机房 + 香港 / 东京 / 首尔 / 法兰克福多线（含大陆优化 CN2 与双 ISP 住宅段）",
+    "refundPolicy": "常规产品支持工单沟通，秒杀特价机与物理独服原则上开通后不支持无理由退款",
+    "supportStyle": "24 小时全中文客服与工单，官网已升级新一代 EC 商城配置器",
+    "tagline": "硅谷自建机房 14 年华人老牌，兼具 $3.17 双 ISP 真家宽小鸡与高性价比大陆优化物理独服。",
+    "background": "RakSmart 由美籍华人团队于 2012 年在美国硅谷圣何塞创立，拥有圣何塞自营核心机房及亚太（香港/日本/韩国/台湾）节点。产品跨度极广，从 $1.81~$3.17/月 的双 ISP 住宅属性云服务器到 $29~$59/月 的精品 CN2 独立物理服务器一应俱全。",
+    "blackHistory": [
+      "【新旧商城迁移链接空白插曲】2025~2026 年间官方将旧版 WHMCS 产品组逐步迁移至新版 Next.js `/ec/price` 商城，导致互联网上大量老评测贴里的 `/whmcs/index.php?rp=/store/...` 旧链接打开空白（本站已全部修复直通新版 EC 页面）。",
+      "【线路档位易混淆】下单时同一款机器往往细分为「国际 BGP」「大陆优化」「精品网（CN2）」「CN2 Only」四种带宽，新手如果不小心选成最便宜的国际 BGP 会发现回国绕路或晚高峰慢。"
+    ],
+    "pros": [
+      "14 年实体机房老牌，绝对稳健不跑路，全中文界面 + 支付宝/微信丝滑付款",
+      "新开硅谷/洛杉矶双 ISP 四库识别真家宽段仅 $3.17/月 起，跨境 TikTok / AI 解锁性价比极高",
+      "物理独服常年做黑五/秒杀大促，$30~$50 档就能拿下带大陆优化带宽的独立服务器"
+    ],
+    "cons": [
+      "官网促销活动页设计偏传统繁杂，优惠券、秒杀与续费价规则需要看清说明",
+      "低配入门云默认给的固定带宽较小（如 5M~10M 精品网），大带宽需加配"
+    ],
+    "communityQuotes": [
+      {
+        "source": "NodeSeek",
+        "sentiment": "positive",
+        "authorTag": "跨境电商卖家",
+        "comment": "他家硅谷新开的双 ISP 段用 7 折券才三刀出头，四库全绿住宅属性，拿来养美区号比十几刀的家宽香多了。"
+      },
+      {
+        "source": "HostLoc",
+        "sentiment": "neutral",
+        "authorTag": "独服老用户",
+        "comment": "老牌稳是真稳，就是官网活动太多看得眼花，认准精品网 CN2 和双 ISP 这两个拳头系列买准没错。"
+      }
+    ],
+    "bestFor": "需要低价美国双 ISP 静态住宅 IP（跨境/AI 解锁）或百元级大陆优化独立物理服务器的用户。",
+    "avoidIf": "不喜欢研究领券规则、追求极简极客面板交互的强迫症玩家。"
+  },
+  "lisahost": {
+    "foundedYear": 2017,
+    "headquarters": "中国香港注册 · 专注原生住宅家宽与双 ISP 主机商",
+    "vendorType": "cn_optimized",
+    "riskLevel": "steady",
+    "reputationScore": 4.8,
+    "asnOrInfra": "美西双 ISP 家宽 + 9929/CN2 GIA 回程 · 台湾 HiNet · 日本/英国/新加坡/韩国 ISP 原生段",
+    "refundPolicy": "支持 48 小时内无理由退款（需满足流量使用未超标且未违规封禁），对新手试错极其友好",
+    "supportStyle": "全中文工单响应快，官网直观标注流媒体/TikTok 解锁定位",
+    "tagline": "国内“双 ISP 美国家宽 + 三网优化回程”赛道头号热门，兼顾纯净住宅 IP 与直连网速。",
+    "background": "丽萨主机（LisaHost）成立于 2017 年，早年低调做企业托管，近三年精准切中「海外 TikTok 直播电商 + ChatGPT/Claude 风控降智 + Netflix 全解锁」痛点而全面出圈。其最大杀手锏是将 AT&T / Frontier / Cogent 等美国双 ISP 住宅原生 IP 直接嫁接在联通 AS9929 或电信 CN2 GIA 六网回程线路上，省去了再买一台中转机的麻烦。",
+    "blackHistory": [
+      "【部分热门段被刷多后风控波动】由于名气太大、买来做跨境和 AI 的人集中，个别早期热销年付特价段（如早期部分 4837 段）偶尔出现欺诈分小幅上升，不过官方一直在持续引入全新冷门双 ISP 段并提供 48h 退款兜底。",
+      "【动态 IP / 家宽维护提醒】台湾动态/商宽及部分美国家宽上游偶尔会有路由维护切换，不适合做高 SLA 金融接口。"
+    ],
+    "pros": [
+      "把「真双 ISP 住宅纯净 IP」和「AS9929 / CN2 GIA 丝滑直连」合二为一，一台顶两台",
+      "支持 48 小时无理由退款保障，开出来测 IP 不满意可退，不玩文字游戏",
+      "隐藏年付特价款（¥269~¥366/年）性价比在同类家宽机里非常能打",
+      "支付宝/微信秒付，后台一键重装支持 Windows 系统（大内存款非常适合远程挂店）"
+    ],
+    "cons": [
+      "特价年付入门款月流量不算太大，不适合大流量爬虫或跑满带宽下载",
+      "住宅 IP 租赁成本高，正价月付单价比普通机房广播 IP 贵一截（记得用 9 折码）"
+    ],
+    "communityQuotes": [
+      {
+        "source": "NodeSeek",
+        "sentiment": "positive",
+        "authorTag": "TikTok 美区店群",
+        "comment": "丽萨的 9929 双 ISP 是真省事，不用搭链式代理就能直连跑满美区短视频，48 小时能退这点吊打一众盲盒家宽。"
+      },
+      {
+        "source": "实测反馈",
+        "sentiment": "positive",
+        "authorTag": "Claude 重度用户",
+        "comment": "换了双 ISP 段之后 Claude 和 ChatGPT 再也没弹过降智和风控封号。"
+      }
+    ],
+    "bestFor": "TikTok 美区/英区/日区/台湾运营、亚马逊跨境防关联、ChatGPT/Claude 防降智及全流媒体原生解锁用户。",
+    "avoidIf": "对 IP 纯净度毫无要求、只想花 $10/年 买普通机房段简单翻墙查资料的用户。"
+  },
+  "vmiss": {
+    "foundedYear": 2022,
+    "headquarters": "加拿大 · 多伦多注册华人技术团队",
+    "vendorType": "cn_optimized",
+    "riskLevel": "tier_s",
+    "reputationScore": 4.8,
+    "asnOrInfra": "自营 AS 号接入香港 BGP / 东京 IIJ&BGP / 首尔 CN2 / 洛杉矶 CN2 GIA & 9929 & CMIN2 / 伦敦 9929",
+    "refundPolicy": "新购 24~72 小时内且流量使用极少支持按官网条款申请退款（加元 CAD 计价汇率超划算）",
+    "supportStyle": "中英文双语工单严谨专业，母鸡负载控制克制",
+    "tagline": "加拿大正规华人精品线路商，以“加元 CAD 结算变相打 7 折 + 全球 9929/GIA/IIJ 稳健直连”著称。",
+    "background": "VMISS 总部位于加拿大多伦多，由资深网络工程师团队运营。全站以加元（CAD，1 CAD ≈ ¥5.1~5.2，比美元便宜近 30%！）计价，叠加常驻 8 折循环码 `20%OFF` 后，仅需百余元人民币/年即可拿下洛杉矶 CN2 GIA / 9929 / CMIN2、香港三网直连、日本东京 IIJ、韩国首尔 CN2 或英国伦敦 AS9929 精品线路。",
+    "blackHistory": [
+      "【老 7 折码过期提醒】早年黑五曾发过限时 7 折码，过期后不少旧博客未更新导致读者结账报错；目前全站长期有效的是 8 折循环码 `20%OFF`（本站已全部校准）。",
+      "【单机流量与端口偏实用主义】入门款（约 $11~$15 USD/年 折算）通常给 500G~1TB 流量与 100M~200M 端口，主打细水长流稳健自用，不适合测速党天天跑 Speedtest 刷榜。"
+    ],
+    "pros": [
+      "加元计价 + 8 折终身循环，是正规稳定商家中入手香港/日韩/美西三网精品门槛最低的一档",
+      "线路覆盖极其全面：甚至连稀缺的「英国伦敦 AS9929 回国优化」和「韩国 CN2」都有现货",
+      "运营四年来零幺蛾子、零清退丑闻，支持支付宝、微信、信用卡付款"
+    ],
+    "cons": [
+      "入门档内存（1G）和月流量（500G~800G）偏紧凑，多人合租建议选 Mid/Pro 档",
+      "IP 多为常规机房段（伦敦/韩国部分段解锁不错，但非主打双 ISP 住宅家宽）"
+    ],
+    "communityQuotes": [
+      {
+        "source": "NodeSeek",
+        "sentiment": "positive",
+        "authorTag": "百元专线党",
+        "comment": "预算一百多块钱想买香港直连或者美西 9929 又怕国人新灵车跑路，闭眼选 VMISS 基本不会错，加元结算太香了。"
+      }
+    ],
+    "bestFor": "预算 ¥100~¥200/年、想要香港/日本/韩国/美西/英国三网直连优化线路且看重正规稳定性的个人用户。",
+    "avoidIf": "需要 10Gbps 超大端口爆发测速或海量 TB 级下载流量的用户。"
+  },
+  "zgocloud": {
+    "foundedYear": 2023,
+    "headquarters": "美国注册 · 专注高性能 AMD 硬件与精品线路团队",
+    "vendorType": "cn_optimized",
+    "riskLevel": "steady",
+    "reputationScore": 4.8,
+    "asnOrInfra": "洛杉矶三网精品 (CN2 GIA / 9929 / CMIN2) + 日本大阪 IIJ + 欧洲 Ryzen 9 7950X/9950X 节点",
+    "refundPolicy": "支持新购未超额情况下的工单售后与硬件保障，特价年付促销款买前请确认线路分类（Global vs Optimized）",
+    "supportStyle": "HostBill 专业面板，工单响应及时，补货通知透明",
+    "tagline": "硬件堆料狂魔：清一色 AMD Ryzen 9 7950X/9950X + DDR5 + PCIe 4.0 NVMe 搭配美日三网优化。",
+    "background": "ZgoCloud（ZgoVPS）以“拒绝洋垃圾 E5、全线顶级新硬件”迅速在国内外主机圈站稳脚跟。宿主机大规模部署 AMD Ryzen 9 7950X / 9950X 与 EPYC Genoa/Bergamo 处理器、DDR5 ECC 内存及企业级 PCIe 4.0 NVMe RAID，性能跑分常年霸榜同价位第一梯队。",
+    "blackHistory": [
+      "【国际线与优化线买错乌龙】ZgoCloud 同时售卖 `$12~$25/年` 的国际 BGP 款（Global/Intl，无大陆优化）和 `$35~$58/年` 的三网优化款（CN2 GIA/9929/CMIN2），曾有不少小白贪便宜买了标注 Global Non-China Optimized 的特价款后抱怨回国慢（官方商品页其实红字写明了不含中国优化）。"
+    ],
+    "pros": [
+      "硬件性能堪称同价位天花板，GB6 单核跑分与 NVMe 4K 随机读写碾压传统主机商",
+      "洛杉矶三网精品款（NetLab / DMIT / Kurun 等优质上游）晚高峰直连体验极佳，且部分批次带原生美区 IP",
+      "支持支付宝、PayPal 与加密货币，面板自带完善流量与监控图表"
+    ],
+    "cons": [
+      "特价三网精品年付款抢手易断货，且一定要看清标题是否含 9929/CN2/CMIN2 字样再付款"
+    ],
+    "communityQuotes": [
+      {
+        "source": "NodeSeek",
+        "sentiment": "positive",
+        "authorTag": "YABS 跑分党",
+        "comment": "ZGO 的小鸡跑一次 YABS 就回不去老 E5 了，7950X 搭 PCIe 4.0 固态装啥软件都是秒完，美西精品线也很稳。"
+      }
+    ],
+    "bestFor": "既看重美西/日本回国优化线路，又对 CPU 单核高频与磁盘 IO 有高要求（建站/Docker/开发）的玩家。",
+    "avoidIf": "不看套餐说明盲目买最便宜国际线却期待三网直连的新手。"
+  },
+  "greencloud": {
+    "foundedYear": 2013,
+    "headquarters": "美国特拉华州注册 · 越南资深技术团队运营 13 年老牌",
+    "vendorType": "western_veteran",
+    "riskLevel": "tier_s",
+    "reputationScore": 4.7,
+    "asnOrInfra": "全球 30+ 数据中心（日本东京/大阪软银&IIJ、香港、新加坡、美西、欧洲）自有硬件托管",
+    "refundPolicy": "常规套餐支持 7 天退款保证，但「Birthday Sale / Black Friday Flash 特价闪购款」明确标注不支持退款",
+    "supportStyle": "7×24 英文工单专业极其迅速（平均 15 分钟内回复），风控与 TOS 执行严格",
+    "tagline": "运营 13 年的全球 30+ 机房“绿云”，以日本软银/IIJ 传家宝、10Gbps 大口与 Ryzen 大内存闻名。",
+    "background": "GreenCloud（国内俗称“绿云”）成立于 2013 年，是 LowEndTalk 殿堂级老牌商家之一。全球铺设超过 30 个机房节点，自有服务器产权比例极高。每年周年庆（10月）与黑五放出的日本东京/大阪（SoftBank / IIJ 10Gbps）、新加坡、香港及美西大内存年付闪购总是引发全球玩家熬夜疯抢。",
+    "blackHistory": [
+      "【严苛的 CPU / 带宽合理使用条款 (AUP)】绿云对邻居干扰管得极严：如果长时间 100% 占满 CPU（如挖矿、7×24 视频转码）会被系统自动限频甚至停机警告，俗称“绿云铁拳”。",
+      "【防欺诈拦截严】下单时若开代理或邮箱/国家不一致，极易触发 FraudRecord / MaxMind 自动拒单，必须填写真实居住国信息。",
+      "【日本软银晚高峰季节性波动】日本软银线路对国内联通极爽，但部分省份电信晚高峰偶有国际出口拥堵。"
+    ],
+    "pros": [
+      "13 年老字号信誉坚挺，硬件规格高（大量 EPYC / Ryzen NVMe + 10Gbps 万兆端口）",
+      "亚太机房密度极高（东京/大阪/新加坡/香港全齐），三年付往往有骨折价",
+      "原生支持支付宝、微信、PayPal、加密货币付款，工单处理效率一流"
+    ],
+    "cons": [
+      "黑五/店庆特价款明确 No Refund（不退不换），买前务必测好当地宽带到对应机房的延迟",
+      "CPU 长时间高负载限制较严，不适合持续重度计算任务"
+    ],
+    "communityQuotes": [
+      {
+        "source": "HostLoc",
+        "sentiment": "positive",
+        "authorTag": "联通软银党",
+        "comment": "北方联通拉绿云日本软银 10G 口直接起飞，25 刀一年的传家宝续了四年稳得一批。"
+      },
+      {
+        "source": "LET",
+        "sentiment": "neutral",
+        "authorTag": "Veteran Member",
+        "comment": "Rock solid uptime since 2013, just read their CPU fair-use rules so you dont get throttled."
+      }
+    ],
+    "bestFor": "北方联通/移动拉日本/新加坡 10Gbps 大口用户，以及需要稳定亚太/欧美多节点老牌 VPS 的玩家。",
+    "avoidIf": "需要 24 小时满载跑 CPU 计算任务，或习惯先买来测不满意就退款的特价闪购党。"
+  },
+  "hostdare": {
+    "foundedYear": 2015,
+    "headquarters": "保加利亚 / 印度创始团队运营 11 年老牌",
+    "vendorType": "western_veteran",
+    "riskLevel": "steady",
+    "reputationScore": 4.6,
+    "asnOrInfra": "美西洛杉矶 (CN2 GIA+9929+CMIN2 / 普通NVMe) + 日本大阪 JPC + 保加利亚抗投诉节点",
+    "refundPolicy": "常规年付首单通常支持 3~7 天内沟通处理（具体视活动条款），续费价格长期锁定",
+    "supportStyle": "英文工单态度温和客气，常年在 LET 给回帖用户手动翻倍流量和升级端口",
+    "tagline": "深耕中国市场 11 年的老朋友，$20~$35/年 就能上车美西 CN2 GIA/9929 与日本直连优化。",
+    "background": "HostDare 自 2015 年成立起就非常重视中国大陆用户体感的调优，是最早一批接入支付宝、微信和银联的海外老牌商家。旗下产品线分明：CAMD/CSSD 系列走美西电信 CN2 GIA + 联通 9929 + 移动 CMIN2 三网精品优化，CKVM/SSD 系列走廉价大流量普通美西，JSSD 系列走日本软银/直连。",
+    "blackHistory": [
+      "【2023 年上游机房迁线风波】早年部分 CN2 GT / Cera 老套餐曾因上游机房涨价撤线被动迁移过一次网段，但老板积极协调将老客户平移到了新优化母鸡，未发生卷款失联。",
+      "【入门端口偏小】最便宜的 $20~$25/年 优化线默认端口有时为 50Mbps~100Mbps（回帖留言后通常可免费升到 100Mbps + 双倍流量）。"
+    ],
+    "pros": [
+      "11 年老店无跑路之忧，$20~$30/年 档少有的真美西 CN2 GIA + 9929 + CMIN2 三网优化",
+      "LET 官方帖留言订单号几乎长期白送「月流量翻倍 + 端口免费升配」双重福利",
+      "支付宝、微信、PayPal 齐全，结账无玄学砍单风控"
+    ],
+    "cons": [
+      "面板为经典复古 WHMCS + Virtualizor，UI 不如新锐云厂商花哨",
+      "入门优化款峰值带宽上限 100M~200M，适合个人稳健科学上网与建站而非跑极限测速"
+    ],
+    "communityQuotes": [
+      {
+        "source": "HostLoc",
+        "sentiment": "positive",
+        "authorTag": "建站小站长",
+        "comment": "HostDare 老板人挺实在，二十几刀一年的 CAMD 回帖直接给翻倍流量加带宽，小博客放上面三年没管过。"
+      }
+    ],
+    "bestFor": "预算 $10~$35/年，想买老牌稳健美西三网优化或日本直连小鸡、看重回帖翻倍福利的新老用户。",
+    "avoidIf": "追求 2.5Gbps~10Gbps 超大峰值端口测速快感的玩家。"
+  },
+  "hetzner": {
+    "foundedYear": 1997,
+    "headquarters": "德国 · 贡岑豪森 (Hetzner Online GmbH · 欧洲自建机房霸主)",
+    "vendorType": "global_cloud",
+    "riskLevel": "tier_s",
+    "reputationScore": 4.8,
+    "asnOrInfra": "AS24940 德国纽伦堡/法尔肯施泰因 · 芬兰赫尔辛基 · 美国阿什本/希尔斯伯勒 · 新加坡自建超大型机房",
+    "refundPolicy": "纯按小时后付费结算（用多少算多少，删机即停，无预付资金锁死风险）",
+    "supportStyle": "德国严谨工程师风格，面板极度丝滑，但风控与合规部门铁面无私",
+    "tagline": "欧洲性价比与硬件稳定性绝对天花板，29 年德国工业级大厂，唯一门槛是“地狱级注册风控”。",
+    "background": "Hetzner Online 创立于 1997 年，是全欧洲口碑最硬的独立服务器与云计算巨头，拥有数十万台自建绿色机房服务器。€3~€4/月 就能给到 20TB 月流量与顶级 EPYC/Ampere 性能，独立服务器拍卖场（Server Auction）更是全球 PT 刷流党与中大型 SaaS 公司的圣地。",
+    "blackHistory": [
+      "【臭名昭著的“注册玄学秒拒”黑历史】国人注册 Hetzner 堪称渡劫：系统自动风控极严，信息稍有瑕疵、挂代理或账单地址存疑就会要求上传护照/信用卡手持认证，甚至认证完直接回一封邮件“We have decided to reject your registration”永封且不解释原因。",
+      "【严格的版权与端口扫描零容忍】收到任何一封德国律所 DMCA 投诉或对外爆破扫描报告，24 小时内不处理立刻封机，绝不能裸跑公网 BT。"
+    ],
+    "pros": [
+      "同价位全球硬件质量、网络吞吐（欧区默认送 20TB 流量！）与在线率天花板",
+      "真按小时计费随开随删，支持免费防火墙、私有内网、浮动 IP 与极速快照",
+      "近两年新增美西俄勒冈（Hillsboro）与新加坡节点，不再局限于欧洲"
+    ],
+    "cons": [
+      "中国用户新注册通过率极低（需真实身份 + PayPal/外币信用卡 + 纯净本地 IP 注册）",
+      "不支持支付宝/微信，且全线无大陆回国优化路由（直连国内需套 Cloudflare 或中转）"
+    ],
+    "communityQuotes": [
+      {
+        "source": "NodeSeek",
+        "sentiment": "positive",
+        "authorTag": "赫兹纳老号持有者",
+        "comment": "只要过了注册那道鬼门关，Hetzner 就是神！4 欧一个月 20T 流量稳如泰山，独服刷 PT 更是无敌。"
+      },
+      {
+        "source": "HostLoc",
+        "sentiment": "warning",
+        "authorTag": "注册被拒三次党",
+        "comment": "新号千万别挂梯子注册，资料一定和护照一致，一旦被拒换邮箱都没用。"
+      }
+    ],
+    "bestFor": "拥有外币卡/PayPal、能通过实名风控，需要极致稳定欧洲/美西建站后端、SaaS 部署或 PT 刷流的进阶开发者。",
+    "avoidIf": "只有支付宝、讨厌身份验证审核，或打算直接裸连回国看视频的新手。"
+  },
+  "netcup": {
+    "foundedYear": 2008,
+    "headquarters": "德国 · 卡尔斯鲁厄 (netcup GmbH · Anexia 集团成员)",
+    "vendorType": "global_cloud",
+    "riskLevel": "tier_s",
+    "reputationScore": 4.8,
+    "asnOrInfra": "AS197540 德国纽伦堡 · 奥地利维也纳 · 荷兰阿姆斯特丹 · 美国马纳萨斯机房",
+    "refundPolicy": "欧盟法规保障但注意「合同期契约精神」：非免绑约款需提前在 SCP 面板提交取消（Cancel contract）",
+    "supportStyle": "德式严谨工单与 SCP（Server Control Panel）独立底层管理面板",
+    "tagline": "与 Hetzner 齐名的德国双子星，以“Root Server 独享物理核 + 2.5Gbps 每日 2~3TB 准无限流量”封神。",
+    "background": "Netcup 成立于 2008 年（2016 年并入奥地利云巨头 Anexia 集团），多次蝉联德国年度最佳主机商金奖。其王牌产品「RS（Root Server）」分配真正的独享物理核心（AMD EPYC 9634/9645）与超大企业级 NVMe，黑五翻倍内存或翻倍硬盘神车以及 €1/月 的 Piko 入门小鸡是全球买机党每年必蹲的重头戏。",
+    "blackHistory": [
+      "【德国合同制自动续约“大坑”】新手头号避坑点！Netcup 不是国内那种到期不付钱就自动销毁的逻辑——部分套餐带有 6~12 个月最低合同期（Minimum Contract Period），若不主动在面板提前点解约，到期会生成正式法律催款账单！买前务必看清账单周期与解约期限。",
+      "【新号免税认证门槛】新用户注册不会立刻扣钱，人工审核通过并认证非欧盟居住地后可免除 19% 德国增值税（VAT），这一步往往需要 1~2 个工作日。"
+    ],
+    "pros": [
+      "RS 系列给的是实打实的独享 EPYC 核心 + 海量 NVMe，性能吊打翻倍价格的同行 VPS",
+      "2.5Gbps 端口流量几乎等于无限（超月度高速阈值后才限速且达标自动恢复）",
+      "免除 19% 欧盟 VAT 后性价比逆天（如 €1/月 免税仅 €0.84/月！）"
+    ],
+    "cons": [
+      "新号人工审核慢 + 免税认证繁琐，黑五秒杀前没提前养好老号很容易赶不上车",
+      "严格的德国契约续期制度，忘点取消会产生正式欠费账单"
+    ],
+    "communityQuotes": [
+      {
+        "source": "NodeSeek",
+        "sentiment": "positive",
+        "authorTag": "RS1000 钉子户",
+        "comment": "Netcup 的 RS 系列买来跑全部自建服务（Nextcloud、Immich、数据库）太爽了，独享核 24 小时满载都没人管你！"
+      },
+      {
+        "source": "HostLoc",
+        "sentiment": "warning",
+        "authorTag": "德鸡老司机",
+        "comment": "上车前一定先注册个老号把免税过了，不想续费记得提前 31 天在面板点取消合同，守规矩用就是神机。"
+      }
+    ],
+    "bestFor": "需要长期重度运行 Docker 全家桶、数据库、私有网盘、编译构建与欧洲 PT 刷流的硬核玩家。",
+    "avoidIf": "习惯“到期扔掉不管不点取消”的随性用户，或急需 5 分钟内秒开机器的新手。"
+  },
+  "contabo": {
+    "foundedYear": 2003,
+    "headquarters": "德国 · 慕尼黑 (Contabo GmbH · 全球 9 大区大规模云主机商)",
+    "vendorType": "global_cloud",
+    "riskLevel": "steady",
+    "reputationScore": 4.2,
+    "asnOrInfra": "AS51167 德国/英国/美西/美东/美中/新加坡/日本/澳洲/印度 9 大区数据中心",
+    "refundPolicy": "新客户首单支持 14 天内工单申请取消退款，注意部分短周期会有一次性初装费",
+    "supportStyle": "纯英文/德文邮件工单，响应偏慢（常需 12~24 小时）",
+    "tagline": "全球有名的“大内存大硬盘容量怪兽”，四五刀给 8G~12G 内存 + 32TB 流量，但磁盘 IO 限速明显。",
+    "background": "Contabo 前身为 2003 年在慕尼黑成立的 Giga-International，2013 年更名为 Contabo 并扩张至全球 9 大地区。它的纸面参数极具视觉冲击力——别人给 1G 内存的价格，它直接给 4C 8G~12G 内存 + 100G~200G NVMe + 32TB 月流量。",
+    "blackHistory": [
+      "【著名的磁盘 IOPS 限速与母鸡超售争议】在 LET 与 Reddit 上 Contabo 长期处于冰火两重天：内存和硬盘容量是真的足，但官方对单机磁盘 IOPS 做了较死板的硬上限节流，偶遇高负载邻居母鸡会出现 CPU Steal 偏高或短暂网络抖动。",
+      "【隐藏地区附加费与初装费】广告标价通常是德国本区月付不含初装费的活动价，一旦在结账页切到日本、新加坡或美国机房，每个月会额外加收地区差价（Location Fee）。"
+    ],
+    "pros": [
+      "纸面内存容量与月流量（32TB！）同价位几乎没对手，跑吃内存不吃 IO 的任务极香",
+      "23 年德国大公司背景，无跑路风险，黑五常免除一次性初装费（Setup Fee）"
+    ],
+    "cons": [
+      "磁盘随机读写被人为限速，CPU 邻居争抢（Steal Time）偶尔偏高",
+      "选亚太/美国机房需额外加收地区费，且国际路由直连国内较慢"
+    ],
+    "communityQuotes": [
+      {
+        "source": "LET",
+        "sentiment": "neutral",
+        "authorTag": "DevOps Tester",
+        "comment": "Cheap RAM monster for staging environments and memory-heavy bots, just dont expect blazing NVMe IOPS."
+      }
+    ],
+    "bestFor": "需要超大内存跑区块链轻节点、Java 测试环境、海量静态存储但对磁盘极限 IOPS 不敏感的用户。",
+    "avoidIf": "对延迟抖动和磁盘毫秒级响应极度敏感的生产环境数据库。"
+  },
+  "ovhcloud": {
+    "foundedYear": 1999,
+    "headquarters": "法国 · 鲁贝 (泛欧交易所上市公司 OVH Groupe · 欧洲第一大云巨头)",
+    "vendorType": "global_cloud",
+    "riskLevel": "tier_s",
+    "reputationScore": 4.7,
+    "asnOrInfra": "AS16276 全球自建超百T级 Anti-DDoS 骨干网（法/德/英/波/加/美/新/澳等）",
+    "refundPolicy": "上市公司规范账单体系，特惠绑约款请留意选无合约（No Commitment）或月付档",
+    "supportStyle": "工单分级制度（免费基础工单偏慢，硬件故障自动化监控极强）",
+    "tagline": "欧洲上市云计算巨无霸，自带全球顶级永久免费高防（VAC）与不限流量带宽。",
+    "background": "OVHcloud 创立于 1999 年，是欧洲规模最大的本土云计算上市公司，在全球拥有 40+ 座自建水冷数据中心。旗下涵盖 Kimsufi / SoYouStart 特价独服血统与高性价比 VPS LE 限量版（几刀一月享不限流量 + 永久自动 DDoS 清洗），亚太新加坡与澳洲节点对移动/联通表现亮眼。",
+    "blackHistory": [
+      "【2021 年法国斯特拉斯堡 SBG2 机房大火事件】云端史上著名灾难：2021 年 3 月 SBG2 机房起火焚毁导致未买异地备份的大量欧洲网站数据永久灭失，此后 OVH 全面重构了消防与跨机房快照体系。",
+      "【各分站账号互不通用 + 新号风控】OVH 分国际站、美站（ovhcloud.com/us）、欧站、亚太站，账号互不相通，新注册经常要求提交身份与地址账单人工审核。"
+    ],
+    "pros": [
+      "真正的百亿级上市大厂，自带业界顶流免费永久 Anti-DDoS 防护，被打不黑洞",
+      "VPS 全系高带宽不限月流量，黑五限量款（VPS LE）年付/两年付折扣极狠"
+    ],
+    "cons": [
+      "控制台 UI 出了名的复杂臃肿，各区域分站割裂，新号审核偶有卡单",
+      "无中国大陆专线优化（新加坡/美西主要适合移动或套 CDN 使用）"
+    ],
+    "communityQuotes": [
+      {
+        "source": "HostLoc",
+        "sentiment": "positive",
+        "authorTag": "高防建站党",
+        "comment": "防 DDoS 这块还得看 OVH 亲爹，几刀的小鸡扛几百 G 攻击眼睛都不眨一下。"
+      }
+    ],
+    "bestFor": "易受攻击的外贸/论坛建站、游戏服后端、大流量不限速业务及长线稳定海外部署。",
+    "avoidIf": "追求三分钟免审秒开且完全不想折腾英文企业级后台的新手。"
+  },
+  "vultr": {
+    "foundedYear": 2014,
+    "headquarters": "美国 · 佛罗里达州 (Constant Company LLC 旗下全球独角兽云厂)",
+    "vendorType": "global_cloud",
+    "riskLevel": "tier_s",
+    "reputationScore": 4.6,
+    "asnOrInfra": "AS20473 全球 32 个数据中心（覆盖六大洲含东京/大阪/首尔/新加坡/欧美全境）",
+    "refundPolicy": "按小时计费（上限封顶月付），销毁实例即停止计费；预充赠金有有效期",
+    "supportStyle": "全天候英文工单 + 标准化 API / Terraform 生态",
+    "tagline": "全球 32 机房按小时随开随删标杆，支持支付宝与新户赠金，开发测试全球拨测神器。",
+    "background": "Vultr 由游戏服务器老厂 Choopa 团队（The Constant Company）于 2014 年孵化，如今估值超数十亿美元。凭借全球 32 座城市的超高覆盖密度、秒级快照克隆、High Frequency 高频 NVMe 实例以及对支付宝/微信的早期支持，成为程序员临时开测试机的首选平台之一。",
+    "blackHistory": [
+      "【国内开出被墙 IP 概率高】由于早年“按小时删机免费换 IP”被羊毛党滥用太狠，如今日本、韩国、洛杉矶等热门机房随机开出国内不通 IP 的概率偏高（不过删掉重开几分钟就能换新 IP，只是要注意频繁开关可能触发风控）。",
+      "【关机仍收费新手坑】和所有国际云大厂一样，在面板点 Stop（关机）由于仍占用磁盘和公网 IP 是照常按小时扣钱的，不用时必须点 Destroy（销毁）！"
+    ],
+    "pros": [
+      "全球 32 座城市随开随删，按小时计费精确到分，测完即毁只需几毛钱",
+      "支持支付宝付款，API、自定义 ISO 挂载、BGP 广播（自带 ASN 播 IP）极其完善"
+    ],
+    "cons": [
+      "长期包月单价偏贵（带 IPv4 最低 $5~$6/月，仅 $2.5 款常为纯 IPv6）",
+      "普通国际路由且热门亚太机房 IP 池被污染比例较高"
+    ],
+    "communityQuotes": [
+      {
+        "source": "NodeSeek",
+        "sentiment": "positive",
+        "authorTag": "全栈开发者",
+        "comment": "临时要个巴西、南非、首尔或者墨西哥 IP 测业务，打开 Vultr 两分钟搞定测完销毁扣一毛钱，不可替代。"
+      }
+    ],
+    "bestFor": "全球 32 国短时按需测试、自带 ASN BGP 广播玩家、海外多区域微服务部署。",
+    "avoidIf": "想长期包年包月省钱，或期待开箱即用三网回国精品线路的用户。"
+  },
+  "digitalocean": {
+    "foundedYear": 2011,
+    "headquarters": "美国 · 纽约 (纽交所上市公司 NYSE: DOCN)",
+    "vendorType": "global_cloud",
+    "riskLevel": "tier_s",
+    "reputationScore": 4.7,
+    "asnOrInfra": "AS14061 纽约 / 旧金山 / 阿姆斯特丹 / 法兰克福 / 伦敦 / 新加坡 / 多伦多 / 悉尼自营云集群",
+    "refundPolicy": "后付费按小时账单结算，销毁 Droplet 立即停费",
+    "supportStyle": "上市公司工单与全球最丰富的官方 Linux 技术教程库",
+    "tagline": "美股上市开发者云鼻祖（Droplet），文档生态与旧金山/新加坡稳定性一流。",
+    "background": "DigitalOcean（简称 DO）成立于 2011 年并已在纽交所上市，定义了现代极简开发者云主机（Droplet）的产品形态。新用户常年享有 $200 60 天免费试用额度，托管数据库、App Platform 与 S3 对象存储开箱即用。",
+    "blackHistory": [
+      "【GitHub 学生包与白嫖号连坐封号潮】因为早年大量黑产拿虚拟卡撸 DO 的 $200 试用金挖矿发包，DO 的风控算法非常敏感，虚拟预付卡绑定极易秒封账号（正规实体双币信用卡或有消费记录的 PayPal 则很稳）。"
+    ],
+    "pros": [
+      "纽交所上市公司 SLA 极稳，API 生态被几乎所有开源软件原生内置支持",
+      "新加坡与旧金山节点国际互联极其优秀，新户 $200 赠金足够免费体验两个月高配"
+    ],
+    "cons": [
+      "不支持支付宝，绑卡风控较严（拒绝大多数野鸡虚拟卡），长期月付价格不便宜"
+    ],
+    "communityQuotes": [
+      {
+        "source": "LET",
+        "sentiment": "positive",
+        "authorTag": "Indie Hacker",
+        "comment": "DO Droplets + Managed Postgres just work without AWS billing surprises."
+      }
+    ],
+    "bestFor": "出海独立开发者、海外 SaaS 初创项目及需要免费 $200 赠金测试集群的工程师。",
+    "avoidIf": "没有正规外币信用卡/PayPal，或只想找年付十几刀廉价代理机的用户。"
+  },
+  "linode": {
+    "foundedYear": 2003,
+    "headquarters": "美国 · 费城 (2022 年被全球 CDN 霸主 Akamai 以 9 亿美元全资收购)",
+    "vendorType": "global_cloud",
+    "riskLevel": "tier_s",
+    "reputationScore": 4.7,
+    "asnOrInfra": "AS63949 接入母公司 Akamai 全球顶级边缘骨干网（东京/大阪/新加坡/欧美 20+ 区域）",
+    "refundPolicy": "按小时计费随开随删，7 天内对新账号支持友好账单沟通",
+    "supportStyle": "24/7 真人电话与工单客服，传承 23 年极客口碑",
+    "tagline": "2003 年创立的 VPS 界活化石，并入 CDN 巨头 Akamai 后全球骨干互联更上一层楼。",
+    "background": "Linode 创立于 2003 年（比 AWS EC2 还早三年！），曾是无数互联网老兵人生第一台日本东京 VPS 的启蒙之地。2022 年被全球最大 CDN 巨头之一 Akamai 全资收购升级为 Akamai Connected Cloud，共享顶级全球骨干带宽。",
+    "blackHistory": [
+      "【绑卡风控严苛 + 仅支持信用卡首次激活】新账号注册激活通常强制要求验证实体 Visa/MasterCard 信用卡（注册通过后才能用 PayPal 充值），风控拦截率仅次于 Hetzner。",
+      "【早年日本东京机房被刷爆历史】十年前 Linode Tokyo 1 曾是国内电信神机，后来用的人太多导致普通直连光环褪去，如今更适合海外业务与专线中转落地。"
+    ],
+    "pros": [
+      "Akamai 上市巨头背书，网络 SLA、硬件可靠性与安全合规无可挑剔",
+      "$5/月 Nanode 起步，内网互联与跨国 CDN 回源速度极快"
+    ],
+    "cons": [
+      "不支持支付宝，新户信用卡预授权风控严，无大陆回国优化专线"
+    ],
+    "communityQuotes": [
+      {
+        "source": "HostLoc",
+        "sentiment": "positive",
+        "authorTag": "十五年老站长",
+        "comment": "当年月付 20 刀买 Linode 的时代过来的，虽然现在不拿它直连了，但放正经海外业务依然稳如老狗。"
+      }
+    ],
+    "bestFor": "正统海外生产业务、API 节点、Akamai CDN 源站及跨国企业基础设施。",
+    "avoidIf": "没有实体双币信用卡或寻找低价回国直连梯子的用户。"
+  },
+  "servarica": {
+    "foundedYear": 2010,
+    "headquarters": "加拿大 · 魁北克省蒙特利尔 (自营机房与 Ceph 存储集群)",
+    "vendorType": "western_veteran",
+    "riskLevel": "tier_s",
+    "reputationScore": 4.8,
+    "asnOrInfra": "加拿大蒙特利尔自有硬件与 Ceph 4+2 纠删码 / ZFS RAIDZ2 企业级防丢盘阵列",
+    "refundPolicy": "常规支持新购早期工单沟通，承诺自 2010 年成立以来从未对任何老客户涨过一分钱续费价",
+    "supportStyle": "老板亲和力极高，工单实在，支持定制配置",
+    "tagline": "北美大盘存储鸡 16 年不倒翁，独创“NVMe 系统盘 + TB 级 HDD 数据盘”双盘混闪与每日自动涨容量。",
+    "background": "ServaRICA 自 2010 年扎根加拿大蒙特利尔，十六年来专注做一件事：把高可靠大容量存储 VPS 做到极致便宜且不丢数据。2026 年黑五将底层全面升级为跨宿主机 Ceph 4+2 集群（允许同时坏两台服务器零丢数据），并推出双盘分离的 Pegasus 混闪与每天自动免费涨 1~5GB 硬盘的 Shrimp 系列。",
+    "blackHistory": [
+      "【早年 Xen 架构老旧与单线程慢】前些年老款大盘鸡采用 Xen 虚拟化且纯 HDD 跑系统装软件偏慢，不过近年已全面切换至 KVM + EPYC + 独立 NVMe 系统盘，补齐了最大短板。",
+      "【物理距离远】机房仅在加拿大东岸蒙特利尔，国内直连延迟约 220ms+，拉大文件建议套 Cloudflare 或走美西中转。"
+    ],
+    "pros": [
+      "16 年零涨价、零丢盘事故口碑，Ceph 4+2 双盘混闪 $49/年 拿 20G NVMe + 1TB HDD 无敌实用",
+      "独创 Shrimp 每日自动扩容玩法（在网越久硬盘免费越长越大）",
+      "罕见原生支持支付宝（Alipay）、PayPal、信用卡与加密货币"
+    ],
+    "cons": [
+      "仅加拿大蒙特利尔单一区域，物理距离决定了不适合做亚洲低延迟游戏服"
+    ],
+    "communityQuotes": [
+      {
+        "source": "LET",
+        "sentiment": "positive",
+        "authorTag": "Storage Hoarder",
+        "comment": "Been with ServaRica for 7 years for my offsite Borg backups. Zero data loss, same $36-$48 renewal forever."
+      },
+      {
+        "source": "NodeSeek",
+        "sentiment": "positive",
+        "authorTag": "图床网盘党",
+        "comment": "今年新款把系统盘单独给了一块 NVMe 太懂痛点了，以前纯机械盘装个 Docker 等半天，现在飞快！"
+      }
+    ],
+    "bestFor": "异地冷备归档、自建私有网盘/图床、影视库挂载（Emby/Plex 套 CF）与长线传家大盘用户。",
+    "avoidIf": "追求亚太/美西 130ms 内直连低延迟的实时交互业务。"
+  },
+  "buyvm": {
+    "foundedYear": 2010,
+    "headquarters": "加拿大 · 维多利亚 (母公司 FranTech Solutions · Francisco 团队)",
+    "vendorType": "western_veteran",
+    "riskLevel": "tier_s",
+    "reputationScore": 4.9,
+    "asnOrInfra": "AS53667 自营拉斯维加斯 · 纽约 · 迈阿密 · 卢森堡抗投诉机房 + 自研 Stallion 面板",
+    "refundPolicy": "按自然月对齐账单，信誉极高，正规用途极少纠纷",
+    "supportStyle": "Discord 社区老板 Francisco 几乎天天在线秒回，技术硬核程度拉满",
+    "tagline": "卢森堡抗投诉 + 1Gbps 真正无限流量 + $1.25/256G 存储块（Slabs）封神 16 年的传家老厂。",
+    "background": "BuyVM（母公司 FranTech）成立于 2010 年，是全球极客圈公认最良心的老牌主机商之一。全系采用 AMD Ryzen 9 高频处理器、1Gbps 真正不限月流量（可 24 小时跑满合理共享带宽），最著名的是卢森堡无视 DMCA 抗投诉节点以及可随时挂载的 `$1.25/月 每 256GB` Block Storage Slabs 存储块。",
+    "blackHistory": [
+      "【热门存储块长期缺货 + 极严注册防黄牛审核】唯一槽点就是“卢森堡存储块太难抢”，且为了打击黑产和黄牛，注册时账单地址、IP 所在地、PayPal 邮箱所在地三者必须严格一致，不一致直接人工驳回。"
+    ],
+    "pros": [
+      "16 年零黑点顶级口碑，AMD Ryzen + 1Gbps 真不限流量仅 $2~$3.5/月",
+      "卢森堡机房无视北美 DMCA 版权信，配合廉价大盘块存储堪称 PT 下载与外贸抗投诉圣体",
+      "支持支付宝（需账号先过初审）、PayPal 等，还提供廉价 Voxility 高防 IP 选配"
+    ],
+    "cons": [
+      "卢森堡大盘存储块（Slabs）经常断货需要蹲补货监控",
+      "注册审核严格要求真实一致的本地 IP 与资料"
+    ],
+    "communityQuotes": [
+      {
+        "source": "HostLoc",
+        "sentiment": "positive",
+        "authorTag": "卢森堡老船长",
+        "comment": "BuyVM 卢森堡小鸡挂块 1TB Slab 跑 PT 和抗投诉图床五年了，2 刀多不限流量还要啥自行车，真正的业界良心。"
+      }
+    ],
+    "bestFor": "需要卢森堡无视 DMCA 抗投诉建站、24 小时不限流量 PT 保种、挂载廉价弹性大盘的进阶玩家。",
+    "avoidIf": "喜欢挂代理随便填假地址秒注册的用户（必被拒单）。"
+  },
+  "spartan-host": {
+    "foundedYear": 2013,
+    "headquarters": "英国注册 · 13 年高防神厂「斯巴达」 (Spartan Host Ltd · spartanhost.org)",
+    "vendorType": "western_veteran",
+    "riskLevel": "tier_s",
+    "reputationScore": 4.8,
+    "asnOrInfra": "美国西雅图 (CNServers / Cera 高防 + AS4837/9929) 与达拉斯 / 阿什本 (AMD Ryzen 9950X + DDR5 ECC + 1Tbps CosmicGuard 高防 + 10Gbps)",
+    "refundPolicy": "13 年英国注册正规公司（Company #09725992），新订单按官方 TOS 享规范售后与极高二手溢价保值率",
+    "supportStyle": "WHMCS + VirtFusion 现代化面板，英国技术团队工单专业度极高，支持支付宝、PayPal 与信用卡",
+    "tagline": "主机圈大名鼎鼎的「斯巴达」！Ryzen 9950X 万兆口 + 1Tbps 顶级高防常驻 8 折码 kvm20 低至 $4.80/月！",
+    "background": "SpartanHost（国内玩家昵称“斯巴达”，`spartanhost.org`）自 2013 年稳健运营至今已超 13 年，是中文建站圈认知度最高的高防硬通货老厂之一。西雅图机房因兼顾美西直连与免费高防而常年一机难求；达拉斯与阿什本节点则全面换装顶配 AMD Ryzen 9 9950X、DDR5 ECC 内存、企业级 RAID10 NVMe 与高达 1Tbps+ CosmicGuard 抗攻击清洗，配合常驻循环 8 折码 `kvm20` 仅 `$4.80/月` 起。",
+    "blackHistory": [
+      "【MaxMind 防欺诈风控极严】斯巴达账单后台对代理 IP 与虚假资料零容忍！注册下单时务必关闭梯子使用真实本地网络 IP、国家地址与支付地区保持一致，否则秒触发 Fraud 欺诈拦截砍单。",
+      "【西雅图热门低配常年缺货】西雅图 Cera 高防 4837 / 9929 低配版经常断货，急用高性能抗揍建站推荐直接选现货充足的达拉斯/阿什本 Ryzen 9950X 10Gbps 套 Cloudflare。"
+    ],
+    "pros": [
+      "2013 年成立的 13 年殿堂级高防老厂，机器稳如磐石且二手市场流通性极佳",
+      "达拉斯/阿什本升级最新旗舰 Ryzen 9950X + DDR5 ECC + RAID10 NVMe + 10Gbps 万兆口 + 1Tbps CosmicGuard 高防，用码 `kvm20` 终身 8 折仅 `$4.80/月` 起",
+      "支持支付宝、PayPal 与国际信用卡付款，流量耗尽后降速 5Mbps 不断网"
+    ],
+    "cons": [
+      "下单防欺诈审核非常严格，挂代理乱填地址必被判 Fraud",
+      "达拉斯/阿什本走纯国际高防路由，面向国内访客建站建议搭配 CDN"
+    ],
+    "communityQuotes": [
+      {
+        "source": "HostLoc",
+        "sentiment": "positive",
+        "authorTag": "高防建站老站长",
+        "comment": "斯巴达抗 D 真的是传家宝级别，同行怎么打都稳得一批，9950X 单核跑 WordPress 和论坛飞快。"
+      },
+      {
+        "source": "NodeSeek",
+        "sentiment": "neutral",
+        "authorTag": "MJJ 避坑提醒",
+        "comment": "买斯巴达千万别开着全局代理填假地址，老老实实本地宽带直连用支付宝付就秒过了。"
+      }
+    ],
+    "bestFor": "容易遭遇同行 DDoS 攻击的个人站长、论坛/API 托管，以及追求 Ryzen 9950X 顶级单核性能与 13 年老厂背书的玩家。",
+    "avoidIf": "习惯全程挂全局代理胡乱填写注册资料的用户。"
+  },
+  "xtom-vps": {
+    "foundedYear": 2012,
+    "headquarters": "爱沙尼亚 / 香港跨国基础设施集团 (母公司 xTom GmbH)",
+    "vendorType": "cn_optimized",
+    "riskLevel": "tier_s",
+    "reputationScore": 4.8,
+    "asnOrInfra": "AS3214 等多个自有跨洲骨干 AS 号（东京软银/IIJ、香港 CMI、圣何塞 GIA/9929、法兰克福 9929、悉尼 9929）",
+    "refundPolicy": "常规正价款支持短时工单沟通，黑五/限量特惠款一般无退款",
+    "supportStyle": "大厂级基础设施团队，网络路由与 Peering 功底深厚",
+    "tagline": "上游机房巨头 xTom 亲儿子零售品牌 V.PS，手握欧洲/澳洲/日本稀缺 AS9929 与软银一手带宽。",
+    "background": "V.PS 是知名全球网络基础设施与机房托管巨头 xTom（成立于 2012 年）旗下的官方云计算零售品牌。因为母公司本身就是跨国带宽批发商，V.PS 能拿出市面上极其稀缺的「德国法兰克福 AS9929」「荷兰阿姆斯特丹 AS9929」「英国伦敦 AS9929」「澳洲悉尼 AS9929」以及日本东京/大阪软银一手精品带宽。",
+    "blackHistory": [
+      "【早年子品牌整合历史】xTom 早期曾先后孵化或合并过多个子品牌线并调整过入门价格体系，老款 €9.95/年 绝版后现主打 €30~€60/年 中高端精品线。",
+      "【特价款流量偏克制】部分黑五特价精品线月流量在 500G~1TB 左右，且对滥用发包管理严格。"
+    ],
+    "pros": [
+      "真正的国际一线机房与带宽上游亲儿子，欧洲/澳洲/日本 9929 回国路由极其稀缺且极稳",
+      "硬件与网络冗余全部企业级标准，支持支付宝、PayPal、Apple Pay 等"
+    ],
+    "cons": [
+      "日常正价偏贵（建议趁黑五或店庆循环折扣入手），特价机不退不换"
+    ],
+    "communityQuotes": [
+      {
+        "source": "NodeSeek",
+        "sentiment": "positive",
+        "authorTag": "欧线爱好者",
+        "comment": "想找德国、英国或者澳洲三网回程 9929 的正规大厂，xTom 家的 V.PS 基本是独一档的存在。"
+      }
+    ],
+    "bestFor": "需要欧洲（德/荷/英）、澳洲悉尼或日本东京高质量回国优化专线的高要求用户。",
+    "avoidIf": "追求超大盘超低价粗放刷流量的用户。"
+  },
+  "bagevm": {
+    "foundedYear": 2023,
+    "headquarters": "中国香港注册团队 (Bage Network Limited)",
+    "vendorType": "cn_optimized",
+    "riskLevel": "steady",
+    "reputationScore": 4.7,
+    "asnOrInfra": "香港 / 日本 / 新加坡 / 台湾 / 英国 / 德国 / 美西盐湖城&洛杉矶 原生流媒体解锁 BGP",
+    "refundPolicy": "新购 24 小时内满足低流量未使用条件可按 TOS 申请工单退回，规则清晰",
+    "supportStyle": "中文工单响应积极，TG 频道补货与维护公告及时",
+    "tagline": "主打 AMD EPYC/Ryzen 高性能硬件 + 亚太欧美“真原生 IP 全流媒体解锁”的口碑国际落地商。",
+    "background": "BageVM（八哥云）近年在 NodeSeek 等极客社区口碑极佳，核心定位是「高品质国际大带宽流媒体解锁落地机」。在香港、日本、新加坡、台湾、英国、德国和美西均精心挑选了高纯净度原生 IPv4 段，Netflix、Disney+、YouTube Premium、TikTok 与 ChatGPT 解锁绿得发亮，且宿主机清一色高频 AMD 处理器。",
+    "blackHistory": [
+      "【定位为国际路由非回国专线】BageVM 绝大多数高性价比套餐（如 HK Lite / JP Standard / DE / SLC $2.59~$3.99/月）走的是国际优秀 BGP（适合香港/广深移动直连，或给专线/机场当后置解锁落地），电信北方用户若拿国际款直接裸连晚高峰会慢——认清定位买就不会踩坑。"
+    ],
+    "pros": [
+      "IP 纯净度与原生流媒体/AI 解锁率在同价位（$2~$4/月）里属于第一梯队",
+      "AMD Ryzen 9 7950X/9950X 与 EPYC 宿主机给料扎实，大带宽吞吐生猛",
+      "支持支付宝付款，月付门槛低试错毫无压力"
+    ],
+    "cons": [
+      "主力 Lite/Standard 系列不含电信 CN2 GIA 回国专线（电信用户建议配合中转拉它）"
+    ],
+    "communityQuotes": [
+      {
+        "source": "NodeSeek",
+        "sentiment": "positive",
+        "authorTag": "解锁落地玩家",
+        "comment": "拿专线拉 BageVM 的日本、台湾和英国原生落地简直绝配，奈飞迪士尼 GPT 全绿而且单线程飞快！"
+      }
+    ],
+    "bestFor": "专线/中转用户的完美后置流媒体与 AI 原生解锁落地机，以及广深移动/海外华人群体。",
+    "avoidIf": "内陆电信宽带不想套中转、指望两三刀国际线晚高峰直连起飞的新手。"
+  },
+  "akilecloud": {
+    "foundedYear": 2023,
+    "headquarters": "海外华人极客团队运营 (Akile.io)",
+    "vendorType": "cn_optimized",
+    "riskLevel": "steady",
+    "reputationScore": 4.5,
+    "asnOrInfra": "日本 / 台湾 / 香港 / 新加坡 / 韩国 / 欧美多线 + 内置自家 DNS 内网流媒体解锁 + 站内自由交易市场",
+    "refundPolicy": "因内置「官方站内二手交易市场（Push/挂牌秒卖）」，特价机通常不支持原路退款但可随时挂市场变现回血",
+    "supportStyle": "自研极简面板 + TG 社群高度活跃",
+    "tagline": "自带“内置二手自由交易市场 + 官方 DNS 流媒体全解锁”的亚太轻量解锁小鸡大本营。",
+    "background": "AkileCloud 是近年亚太便宜解锁机圈子的现象级玩家，开发了一套极具特色的生态：不仅把台湾（HiNet/BGP）、日本、香港、韩国大带宽解锁机压到几块钱~二十几块一月，还在官方控制台里直接内置了「机器自由挂牌买卖交易所（Akile Market）」，不用了点两下就能按剩余价值卖给其他玩家提现或换机。",
+    "blackHistory": [
+      "【部分超低价 Lite 灵车属性与路由变动】由于主打极致白菜价（如几十块钱一年的亚太轻量款），部分低端线路由会随上游成本动态切换（非固定 SLA 商业专线），偶有母鸡维护重启，玩家圈共识是“买来解锁冲浪超香，别放核心生产数据库”。"
+    ],
+    "pros": [
+      "全系自带官方内网 DNS 流媒体解锁（巴哈姆特动画疯、日本 Abema/DMM、奈飞、GPT 开箱即解）",
+      "独创官方内置交易市场，买错了或不想玩了直接站内挂单回血，不怕砸手里",
+      "亚太台湾、日本、香港入门价格极低，支付宝扫码即开"
+    ],
+    "cons": [
+      "超低价款无严格网络路由 SLA 承诺，国际/直连质量随上游波动",
+      "不支持传统无理由原路退现，回血主要靠站内市场挂单转手"
+    ],
+    "communityQuotes": [
+      {
+        "source": "NodeSeek",
+        "sentiment": "positive",
+        "authorTag": "动画疯追番党",
+        "comment": "看台湾动画疯和日本新番买个 Akile 几块钱一月太香了，不想用了挂市场五分钟就被秒走。"
+      }
+    ],
+    "bestFor": "亚太流媒体追番（台湾/日本/香港解锁）、AI 解锁落地与喜欢尝鲜随时站内买卖换机的玩家。",
+    "avoidIf": "要求 99.99% 商业级 SLA 与固定不变电信精品专线的企业生产环境。"
+  },
+  "clawcloud": {
+    "foundedYear": 2024,
+    "headquarters": "新加坡注册主体 (ClawCloud · 早期依托阿里云基础设施生态起家)",
+    "vendorType": "cn_optimized",
+    "riskLevel": "caution",
+    "reputationScore": 4,
+    "asnOrInfra": "香港 / 新加坡 / 日本东京 / 法兰克福 / 美西美东云计算节点",
+    "refundPolicy": "正价款有基础退订规则，但历史特价促销款已大批下架或调整策略",
+    "supportStyle": "纯英文工单体系，大促后处理策略较强硬",
+    "tagline": "2024 年曾凭“小阿里云优化线路 $4/季”封神一时，后因老款限速风波口碑两极分化的争议云厂。",
+    "background": "ClawCloud 在 2024 年横空出世时，因底层复用顶级大厂同源宿主机与香港/日本/新加坡优质直连路由且价格仅 $1~$4/月 引发全网抢购潮，一度被称为“年度神车”。但随后主业重心转向容器云（ClawCloud Run）与常规国际线路。",
+    "blackHistory": [
+      "【著名的香港/亚太特价款“长期跑流量限速”争议黑历史】2024 年底至 2025 年，大量购买早期香港直连特价款的用户反馈在持续高占用后遭遇后台动态限速（QoS 压至几 Mbps~几十 Mbps），在 NodeSeek 与 HostLoc 引发大规模吐槽与维权讨论，也成为近年买机圈最经典的“大厂马甲车背刺”案例之一。",
+      "【高性价比神车款已基本绝版】早期直连神车现已基本停售下架（本站已将停售款标注结束），目前在售常规云性价比与线路已不如从前惊艳。"
+    ],
+    "pros": [
+      "底层宿主机虚拟化稳定性与硬件底子本身不差，容器云平台体验现代",
+      "不长期占满带宽的轻度建站/轻量用途依然可用"
+    ],
+    "cons": [
+      "有过严厉的后台静默 QoS 限速黑历史，社区信任度受损明显",
+      "早期神仙优化线路套餐已停售，常规款溢价不再划算"
+    ],
+    "communityQuotes": [
+      {
+        "source": "NodeSeek",
+        "sentiment": "warning",
+        "authorTag": "早期上车老哥",
+        "comment": "刚开出来香港三网直连跑满千兆真以为遇到大善人了，结果几个月后一触发阈值直接限成小水管，吃一堑长一智。"
+      }
+    ],
+    "bestFor": "轻度低流量容器部署或免费额度尝鲜开发者。",
+    "avoidIf": "对持续高带宽吞吐有刚需、介意后台动态 QoS 限速策略的用户（建议改选 DMIT / VMISS / BitsFlow）。"
+  },
+  "bitsflowcloud": {
+    "foundedYear": 2024,
+    "headquarters": "海外注册华人团队 (BitsFlowCloud · 圈内昵称“家人云”)",
+    "vendorType": "cn_optimized",
+    "riskLevel": "caution",
+    "reputationScore": 3.1,
+    "asnOrInfra": "香港 / 美西洛杉矶 / 德国法兰克福多机房 NVMe（高风险提示：协议裁决严苛）",
+    "refundPolicy": "⚠️ 风险提示：TOS 条款含较多单方面裁决暗坑，社区多起反馈限流/限速/封号且维权困难",
+    "supportStyle": "Blesta 面板；社区反馈售后争议时商家单方面裁决比例高",
+    "tagline": "⚠️【重要警告】家人云系（与 NoSLA 同系）：协议暗坑多、单方面裁决，社区多人反馈限流限速封号，慎买！",
+    "background": "BitsFlowCloud（社区常称“家人云”，与 NoSLA Cloud 属同系关联品牌）主打低价年付大流量/大内存方案。但经进一步收集社区真实长期使用案例，发现并非个案：其服务条款（TOS）存在较多模糊与单方面裁决暗坑，多位用户反馈正常使用中遭遇限流、限速甚至直接封号。本站已下调其曝光频率并全系标注重要风险警告。",
+    "blackHistory": [
+      "【⚠️ TOS 协议暗坑与单方面裁决争议】协议中包含较多由商家单方面解释和裁决的限制条款，一旦触发争议用户几乎无申诉空间。",
+      "【⚠️ 多起用户反馈限流 / 限速 / 封号】并非个别案例，社区多名已购用户反映使用期间遭遇非透明限流、限速或直接停机封号，且难以追回剩余费用。",
+      "【本站立场声明】前期整理仅基于产品页与短期实机测评存在盲区，已第一时间下调推广频率并在全系产品强制加挂重要风险警告；切勿用于重要生产环境或存放不可丢失数据。"
+    ],
+    "pros": [
+      "账面价格较低，支持人民币支付宝/微信付款",
+      "覆盖香港、美西与欧洲等多机房节点（但务必先评估下方协议风险）"
+    ],
+    "cons": [
+      "⚠️ 服务协议（TOS）存在较多暗坑，违规与滥用认定完全由商家单方面裁决",
+      "⚠️ 社区多名用户反馈使用过程中遭遇限流、限速、停机或封号风险（非个案）",
+      "成立时间短（2024），长期售后与合规保障明显弱于老牌大厂"
+    ],
+    "communityQuotes": [
+      {
+        "source": "NodeSeek",
+        "sentiment": "warning",
+        "authorTag": "踩坑避雷反馈",
+        "comment": "协议里暗坑太多全靠商家一张嘴单方面裁决，用着用着就被限流限速甚至封号，买前一定三思。"
+      }
+    ],
+    "bestFor": "仅限完全了解 TOS 风险、愿自担封号/限速损失且只买来临时折腾测试的极客玩家。",
+    "avoidIf": "绝大多数普通用户、建站用户、长期稳定业务及反感商家单方面裁决条款的用户（强烈建议改选老牌稳健商家）。"
+  },
+  "zorocloud": {
+    "foundedYear": 2023,
+    "headquarters": "中国香港注册团队 (ZoroCloud)",
+    "vendorType": "cn_optimized",
+    "riskLevel": "steady",
+    "reputationScore": 4.6,
+    "asnOrInfra": "美西洛杉矶 (CN2 GIA/9929/CMIN2 双ISP家宽) · 德国 9929 · 日本 CN2 GIA · 泰国/英国原生 ISP",
+    "refundPolicy": "支持新开 24 小时内无滥用低流量按规则工单退款，先试后定较稳妥",
+    "supportStyle": "中文工单与 TG 客服齐全，支付宝微信友好",
+    "tagline": "深耕“双 ISP 住宅原生 IP + 三网精品回国（CN2 GIA/9929/CMIN2）”的全能型国人专线商。",
+    "background": "ZoroCloud 专注于跨境电商住宅 IP 与三网回国精品线路的结合，节点覆盖非常广：除了主力美西双 ISP 家宽（五网回程 9929 或 CN2 GIA），还提供稀缺的德国法兰克福 AS9929 原生、日本东京 CN2 GIA、香港 CMI 以及东南亚（泰国/越南/马来西亚）本土双 ISP 节点。",
+    "blackHistory": [
+      "【常规国人下游架构特征】属于整合优质上游机房（如 Cera / Kurun / 9929 专线）的渠道型精品品牌，偶尔会随上游机房维护调整子网，总体售后配合度不错。"
+    ],
+    "pros": [
+      "机房与住宅 ISP 国家覆盖极全（连冷门泰国、德国 9929、英国双 ISP 都有现货）",
+      "全线回国三网优化（9929 / CN2 GIA / CMIN2），国内直连即可丝滑跑跨境业务",
+      "常驻月付 83 折 / 年付 68 折循环优惠，支持 24 小时内测试退款"
+    ],
+    "cons": [
+      "东南亚及冷门双 ISP 款月流量配额相对紧凑，主攻精准账号运营而非下载刷流"
+    ],
+    "communityQuotes": [
+      {
+        "source": "NodeSeek",
+        "sentiment": "positive",
+        "authorTag": "多国跨境卖家",
+        "comment": "做东南亚和欧洲 TikTok 小店在 Zoro 一家就能把泰国 ISP 和德国 9929 配齐，不用到处找偏门机房。"
+      }
+    ],
+    "bestFor": "美区/英区/德区/东南亚跨境电商直播养号、流媒体与 AI 原生解锁加直连一站式用户。",
+    "avoidIf": "追求海外自建物理机房源头大厂牌子的基础设施原教旨玩家。"
+  },
+  "edgenat": {
+    "foundedYear": 2019,
+    "headquarters": "国人老牌正规团队运营 7 年 (APNIC 会员单位)",
+    "vendorType": "cn_optimized",
+    "riskLevel": "tier_s",
+    "reputationScore": 4.7,
+    "asnOrInfra": "韩国首尔 SK 直连/原生IP · 香港 HGC 家宽/CN2 直连 · 美西 4837 双ISP · 日本原生直连",
+    "refundPolicy": "业内罕见支持「7 天无理由退款（按使用天数折算，满足 TOS 流量条件）」，诚意极足",
+    "supportStyle": "中文工单沉稳靠谱，硬件全系 RAID10 + BBU 阵列保护",
+    "tagline": "稳健运营 7 年的国人老字号，以“韩国首尔 SK 原生 IP、香港 HGC 与 7 天可退保障”立身。",
+    "background": "edgeNAT 成立于 2019 年，是国人专线主机商里极少数安稳走过 7 个年头、且拥有 APNIC 独立会员资质的实力派老店。不搞几块钱的跑路灵车，专注做高质量韩国首尔 SK 线路（含韩国原生 IP）、香港 HGC 商宽/直连、美西洛杉矶 4837 原生 ISP，大量机型支持安装 Windows 系统。",
+    "blackHistory": [
+      "【几乎零跑路/清退黑历史】7 年来口碑相当扎实；唯一常被提及的是香港/韩国直连建站款为了稳延迟采用小带宽不限流或中低带宽策略（10M~50M），不像国际线那样动辄千兆口。"
+    ],
+    "pros": [
+      "国人商家中极为难得的 7 年稳健老牌 + 7 天无理由退款政策",
+      "韩国首尔 SK 线路与香港 HGC 线路在建站与韩服/港服生态中口碑极稳",
+      "黑五常推全场终身 7 折循环 + 充值满赠叠加，支持 Windows 系统与支付宝"
+    ],
+    "cons": [
+      "韩/港精品直连带宽单价成本高，峰值端口偏建站实用型（非 G 口测速玩具）"
+    ],
+    "communityQuotes": [
+      {
+        "source": "HostLoc",
+        "sentiment": "positive",
+        "authorTag": "外贸与免备案站长",
+        "comment": "国人商家能稳稳当当开七年还敢承诺 7 天退款的凤毛麟角，他家韩国 SK 放网站全国绿油油一片。"
+      }
+    ],
+    "bestFor": "免备案香港/韩国高速建站、需要韩国原生 IP / 香港 HGC 属性及看重 7 天退款兜底的稳健派。",
+    "avoidIf": "追求 1Gbps~10Gbps 国际大水管跑流量吞吐的用户。"
+  },
+  "dogyun": {
+    "foundedYear": 2019,
+    "headquarters": "国人实力技术派老牌 (狗云 DogYun · 自研云面板)",
+    "vendorType": "cn_optimized",
+    "riskLevel": "tier_s",
+    "reputationScore": 4.8,
+    "asnOrInfra": "香港 CMI / KC / MG 国际 · 日本 IIJ / 软银 · 韩国 BGP · 美西 9929 / 4837 · 重庆/镇江独服",
+    "refundPolicy": "动态云支持「按小时计费随删随停」，经典云特价款按活动说明执行",
+    "supportStyle": "全自研高性能中文控制台，社区口碑“稳如老狗”",
+    "tagline": "国内最早做好“自研按小时动态云 + 弹性换 IP”的 7 年技术流老厂，取名“狗云”寓意稳如老狗。",
+    "background": "狗云（DogYun）由国内资深开发与网络团队于 2019 年创立，没有套用烂大街的魔方或 WHMCS，而是从零自研了一整套支持「动态云（按小时计费、流量单独按量包计费、后台自助低价点按钮换 IP）」与「经典云（固定月付/年付特价）」的双轨云系统，节假日与黑五还会开放幸运大转盘抽 5~7 折码。",
+    "blackHistory": [
+      "【动态云被墙换 IP 阶梯收费规则】动态云虽然删机即停费，但如果开出或用封了 IP，后台自助更换新 IP 会收取几块钱手续费（防止羊毛党无限刷废整个香港/日本 IP 池），理解规则后反而保护了邻居 IP 纯净度。"
+    ],
+    "pros": [
+      "7 年技术流老牌，真正实现三网优化线路（香港 CMI / 日本软银 / 美西 9929）也能按小时随开随删！",
+      "每年黑五/周年庆全场折扣码 + 充值送余额 + 幸运抽免单福利丰富",
+      "支付宝/微信秒开，后台监控、防火墙与重装体验极佳"
+    ],
+    "cons": [
+      "动态云采用硬件费与流量包分离计费，跑大流量前记得先算清流量包单价（长期固定用选经典云更便宜）"
+    ],
+    "communityQuotes": [
+      {
+        "source": "HostLoc",
+        "sentiment": "positive",
+        "authorTag": "七年老狗友",
+        "comment": "人如其名稳如老狗，临时要用香港或者日本直连机器开一台动态云，用两天删掉才扣几块钱，国人良心标杆。"
+      }
+    ],
+    "bestFor": "需要按小时灵活开关香港/日本/美西直连机器，或长持经典云年付传家宝的国内用户。",
+    "avoidIf": "不看动态云按量流量计费规则就直接跑几 TB 视频下载的粗心玩家。"
+  },
+  "aaitr": {
+    "foundedYear": 2023,
+    "headquarters": "北美华裔网络工程团队 (AaITR)",
+    "vendorType": "cn_optimized",
+    "riskLevel": "steady",
+    "reputationScore": 4.7,
+    "asnOrInfra": "美国加州当地拉线真实物理家宽（Frontier AS5650 / AT&T / Spectrum 静态独享住宅拉线）",
+    "refundPolicy": "真实当地宽带装机拉线资源稀缺，请按官网条款确认库存与测试信息",
+    "supportStyle": "中文工单专业解答家宽归属与防关联环境配置",
+    "tagline": "真刀真枪在加州当地拉 Frontier (AS5650) 等物理宽带入户的硬核“真家宽”供应商。",
+    "background": "不同于市面上用机房段改 WHOIS 数据库伪装的“假双 ISP”，AaITR 主打在美国加州本地直接采购本土电信运营商（如 Frontier Communications AS5650）的商业/住宅光纤专线切分 KVM 实例，IP 在 IPinfo / MaxMind / Scamalytics / IPPure 四大库均呈现极低风控原生住宅属性。",
+    "blackHistory": [
+      "【真实拉线家宽没有大陆回国优化】真家宽接的是美国本土运营商民用/商用城域网出口（非机房 CN2 专线），国内如果直接裸连延迟与丢包受美国家宽上游波动影响大——正确姿势一定是用一台美西 CN2/9929 机器做前置链式代理拉它！"
+    ],
+    "pros": [
+      "血统纯正的加州本土 AS5650 独享静态住宅 IP，防关联、发卡行风控、美区 TikTok/AI 权重拉满",
+      "相比自己去美国办宽带月租上百美金，合租切分独享静态 IP 性价比极高"
+    ],
+    "cons": [
+      "必须搭配前置代理（链式代理 / 专线机场中转）使用才能发挥最佳体验，不适合单机裸连"
+    ],
+    "communityQuotes": [
+      {
+        "source": "NodeSeek",
+        "sentiment": "positive",
+        "authorTag": "美卡美区玩家",
+        "comment": "过美区银行风控和 PayPal 养号还得是真 AS5650 拉线家宽，机房广播的双 ISP 根本没法比。"
+      }
+    ],
+    "bestFor": "美区银行/券商/PayPal 风控环境、高权重 TikTok 直播带货、海外社媒矩阵与高敏 AI 账号玩家。",
+    "avoidIf": "不会配置链式代理（前置中转+落地）、只想买一台机器直接翻墙看 YouTube 的纯小白。"
+  },
+  "liteserver": {
+    "foundedYear": 2007,
+    "headquarters": "荷兰 · 阿姆斯特丹/德龙滕 (LiteServer B.V. · 荷兰商会正规注册 19 年)",
+    "vendorType": "western_veteran",
+    "riskLevel": "tier_s",
+    "reputationScore": 4.9,
+    "asnOrInfra": "AS60404 荷兰阿姆斯特丹自有网络、自有机柜与企业级 RAID-10 存储阵列",
+    "refundPolicy": "欧盟正规企业信誉保障，账单规范，非欧盟地址认证可免 VAT 增值税",
+    "supportStyle": "荷兰本土工程师工单极其专业礼貌，几乎全年零宕机维护意外",
+    "tagline": "创立于 2007 年的荷兰 19 年零差评殿堂老厂，黑五 Ryzen 9950X 与 2.5G~10G 真不限流量封神。",
+    "background": "LiteServer B.V. 是欧洲主机圈真正意义上的“扫地僧”：自 2007 年成立至今整整 19 年，坚持 100% 自有服务器硬件、自租荷兰阿姆斯特丹顶级机柜并运营独立自治域网络。平时极少打广告，唯有每年黑五放出的 Ryzen 9950X / EPYC NVMe 及大盘存储「最高 10Gbps 真不限流量」年付特惠会被全球老玩家秒锁传家。",
+    "blackHistory": [
+      "【十九年几乎零黑历史的模范生】在挑剔的 LowEndTalk 论坛里很难找到骂 LiteServer 的帖子；唯一需要注意的是特价订单偶尔会触发 24 小时人工防欺诈复核（核实非盗刷后秒通），以及欧洲标准路由直连中国需套 CDN 或中转。"
+    ],
+    "pros": [
+      "19 年荷兰正规 B.V. 实体公司，稳定性与盘阵可靠性媲美一线云巨头",
+      "给的是实打实的 1Gbps / 2.5Gbps / 5Gbps 真不限月流量（Unmetered），PT 辅种与欧陆业务圣体",
+      "Ryzen 9 9950X 与 EPYC Gen4/5 RAID-10 NVMe 硬件健康度极高，终身续费同价"
+    ],
+    "cons": [
+      "不支持支付宝/微信（需使用 PayPal、信用卡或比特币付款）",
+      "阿姆斯特丹国际路由无中国大陆直连优化"
+    ],
+    "communityQuotes": [
+      {
+        "source": "LET",
+        "sentiment": "positive",
+        "authorTag": "10-Year Customer",
+        "comment": "LiteServer is one of the top 3 most reliable hosts on LET. Uptime on my Amsterdam VM is literally 1000+ days."
+      }
+    ],
+    "bestFor": "追求十年不倒传家稳定性、欧洲 2.5G~5G 真不限流量 PT 刷流与跨国生产建站的品质党。",
+    "avoidIf": "没有 PayPal/信用卡，或需要亚洲低延迟直连线路的用户。"
+  },
+  "rarecloud": {
+    "foundedYear": 2023,
+    "headquarters": "欧盟罗马尼亚注册实体运营全球多机房",
+    "vendorType": "western_veteran",
+    "riskLevel": "steady",
+    "reputationScore": 4.5,
+    "asnOrInfra": "全球 11~12 大节点（硅谷/凤凰城/达拉斯/东京/台北/伦敦/法兰克福/荷兰/康斯坦察）",
+    "refundPolicy": "常规新购支持早期工单处理，注意黑五首充赠金（Bonus Credit）部分不支持提现退款",
+    "supportStyle": "全新现代化自研云控制台 console.rarecloud.io + 工单支持",
+    "tagline": "罕见覆盖日本东京/台湾台北等 12 机房的欧洲低价云，黑五“5折循环+首充赠金”叠加低至 €10/年。",
+    "background": "RareCloud 以极高的机房覆盖广度和年付 €10~€22 档的白菜价在 LET 走红。不仅有欧美常规城市，还罕见在低价欧美商家里铺设了日本东京与台湾台北节点，2026 年上线了全新一代秒级部署云控制台并支持一键预装 n8n / OpenClaw。",
+    "blackHistory": [
+      "【亚太节点路由与库存提醒】虽然有日本东京和台湾台北节点，但它们全部是纯国际 BGP 路由（绕美或走国际公网，非直连专线），且热门低价年付时亚太机房库存偶有售罄需切美西硅谷或欧洲。"
+    ],
+    "pros": [
+      "黑五允许“年付终身 5 折”与“首充额外送 50%~100% 余额”双重叠加，首年实掏 €10~€15 极其便宜",
+      "一套账号同时玩转硅谷、伦敦、法兰克福与亚太十几个国家机房，支持支付宝/PayPal/加密货币"
+    ],
+    "cons": [
+      "东京/台北节点并非大陆直连优化线，国内电信直连延迟较高（适合配合中转做解锁落地）"
+    ],
+    "communityQuotes": [
+      {
+        "source": "LET",
+        "sentiment": "positive",
+        "authorTag": "Budget Collector",
+        "comment": "Stacking the 50% recurring BF price with the +50% top-up bonus makes the 2GB NVMe €15 first year. Sweet deal."
+      }
+    ],
+    "bestFor": "想用一顿外卖钱入手多国（美西硅谷/英德荷/亚太国际）全 NVMe 备用机或 n8n 自动化小鸡的玩家。",
+    "avoidIf": "误把 €10/年 的东京/台北国际线当成直连专线购买的用户。"
+  },
+  "clouvider": {
+    "foundedYear": 2013,
+    "headquarters": "英国 · 伦敦 (Clouvider Limited · 英国注册老牌网络运营商)",
+    "vendorType": "western_veteran",
+    "riskLevel": "tier_s",
+    "reputationScore": 4.8,
+    "asnOrInfra": "AS62240 自营欧美跨洋 Tier-1 精品骨干网（伦敦/曼彻斯特/阿姆斯特丹/法兰克福/纽约/洛杉矶等）",
+    "refundPolicy": "英国正规企业规范服务，特价年付促销款买前可用公开测试 IP 充分测速",
+    "supportStyle": "运营商级别 NOC 工程师团队，网络调度水平极高",
+    "tagline": "英国贵族级骨干网运营商 AS62240 本尊，全系 10Gbps 万兆口 + /48 IPv6，黑五首年 5 折送双倍 10TB。",
+    "background": "Clouvider Limited 成立于 2013 年伦敦，在欧美网络工程圈享有极高声誉——许多中高端主机商的欧洲和美东上游就是租用 Clouvider 的 AS62240 带宽与超微独立服务器。平时走中高端企业路线，仅在黑五/网一期间放出 5 折年付/两年付 + 永久翻倍 10TB 流量的亲民福利。",
+    "blackHistory": [
+      "【首期 5 折 vs 终身 9 折规则需看清】几乎零负面黑历史；唯一要注意的是他家黑五 5 折码（`VPS50BF26`）为首期折扣（推荐直接选两年付锁满两年半价！），若想终身续费不恢复原价则应选 9 折循环码（`VPS10BF26`）。"
+    ],
+    "pros": [
+      "AS62240 网络国际互联质量在欧美属于金字塔尖级别，全系标配 10Gbps 万兆端口",
+      "大方附送整段路由 `/48 IPv6` 子网，且 LET 留言送的 10TB 双倍月流量在续费时永久保留",
+      "超微企业级硬件（EPYC / Xeon E），13 年英国老厂稳如磐石"
+    ],
+    "cons": [
+      "默认英镑 GBP 计价，5 折码仅限首期（第 2/3 期恢复标准价，除非用 9 折终身码）",
+      "不支持支付宝，需用 PayPal、信用卡或 Apple Pay / Google Pay"
+    ],
+    "communityQuotes": [
+      {
+        "source": "LET",
+        "sentiment": "positive",
+        "authorTag": "Network Engineer",
+        "comment": "AS62240 routing and peering in Europe/US is phenomenal. Grabbing the 2-year 50% off + 10TB recurring bonus is a no-brainer."
+      }
+    ],
+    "bestFor": "看重欧美顶级万兆国际网络品质、需要 /48 IPv6 子网或超微 NVMe 物理独服的进阶玩家。",
+    "avoidIf": "非终身 5 折不买、或者没有外币/PayPal 支付手段的用户。"
+  },
+  "ph24": {
+    "foundedYear": 2017,
+    "headquarters": "德国 · 法兰克福周边 (ProHosting24 · 德国本土合规注册 9 年)",
+    "vendorType": "western_veteran",
+    "riskLevel": "tier_s",
+    "reputationScore": 4.8,
+    "asnOrInfra": "德国法兰克福 ISO 27001 认证机房 + Ceph 三副本 NVMe 块存储 + 3.2Tbps 高防",
+    "refundPolicy": "按月预付无强制长合同捆绑（不像 Netcup 绑一年合约），不续费不产生恶催账单",
+    "supportStyle": "德国自研现代化云面板 + 公开实时 Smokeping 延迟监控透明展示",
+    "tagline": "德国 9 年口碑宝藏厂 ProHosting24，黑五 €6.70/月 给到 16G 内存 + 200G Ceph NVMe + 3 日备槽。",
+    "background": "ph24（原名 ProHosting24，创立于 2017 年）是一家极重技术底子的德国本土云服务商。不同于普通单盘易暴毙的低价机，ph24 全线采用企业级 Ceph 分布式 NVMe 三副本存储、免费赠送 3 个每日自动备份槽位与高达 3.2Tbps 的自动 DDoS 清洗，并直接把全网 Smokeping 丢包监控挂在公网任人检验。",
+    "blackHistory": [
+      "【德国免税与实名合规】本身无黑历史，属于德系正规军；需留意欧盟外用户填写真实非欧盟账单地址方可免除 19% 德国增值税（享 €6.70 净价），严禁发垃圾邮件与对外扫描。"
+    ],
+    "pros": [
+      "Ceph 高可用分布式 NVMe + 免费 3 个自动备份槽，数据安全性碾压同价位普通 Rootserver",
+      "按月预付无长约陷阱，黑五免费任选升 16G 内存或 300G NVMe 且终身锁价",
+      "支持 PayPal、Apple Pay / Google Pay、信用卡与加密货币"
+    ],
+    "cons": [
+      "仅德国法兰克福单机房，国内直连需套 Cloudflare 或配合中转"
+    ],
+    "communityQuotes": [
+      {
+        "source": "LET",
+        "sentiment": "positive",
+        "authorTag": "EU Self-Hoster",
+        "comment": "4c/16GB/200GB Ceph NVMe + 3 daily backups in Frankfurt for €6.70/mo with no long contract? Easily top 3 EU deal of BF 2026."
+      }
+    ],
+    "bestFor": "想跑高可靠 Docker 生产服务、私有云、数据库且讨厌德国长合同捆绑的月付品质党。",
+    "avoidIf": "只需要 €1/月 挂探针空跑，或要求直连国内三网专线的用户。"
+  },
+  "packetsdecreaser": {
+    "foundedYear": 2023,
+    "headquarters": "德国高防网络工程团队 (Packets-Decreaser.NET)",
+    "vendorType": "western_veteran",
+    "riskLevel": "steady",
+    "reputationScore": 4.6,
+    "asnOrInfra": "德国法兰克福顶级商业机房 Equinix FR7 + 自研 DDoS 流量清洗与 GRE 隧道防护",
+    "refundPolicy": "支持月付 €5 低成本试水，流量跑完仅限速 10Mbps 绝不产生天价超额账单",
+    "supportStyle": "专注高防与 BGP/GRE 技术支持的工程师工单",
+    "tagline": "入驻欧洲心脏“法兰克福 Equinix FR7”的高防专精商，12GB 大内存 + 万兆 25TB 年付仅 €60。",
+    "background": "Packets-Decreaser 原本是专为独立服务器与自有基础设施提供法兰克福高防 GRE 隧道清洗（DDoS Protection）的安全网络团队，机柜直接设在全欧洲互联最昂贵的 Equinix FR7 核心枢纽。下场推出的 KVM VPS 直接共享其万兆高防出口，性价比极具杀伤力。",
+    "blackHistory": [
+      "【严禁长期 100% 跑满共享 CPU】作为高防网络向新锐品牌，官方在 TOS 中明确提醒“Be nice to your neighbors（勿 7×24 小时 100% 满载挖矿压榨共享核）”，默认封禁 25 邮件端口需工单实名申请解封。"
+    ],
+    "pros": [
+      "同价位罕见入驻顶级 Equinix FR7 机房，欧洲与跨洋骨干 Peering 延迟极低",
+      "€5.55/月（年付 €60 折 €5/月）给足 12GB 内存 + 10Gbps 万兆口 + 25TB 巨量流量 + 自带高防",
+      "流量耗尽自动降速至 10Mbit/s 不断网、不扣超额费，安全感十足"
+    ],
+    "cons": [
+      "硬盘容量固定为 50GB SSD（重内存重流量轻磁盘设计），不支持支付宝（支持 Apple/Google Pay 与加密货币）"
+    ],
+    "communityQuotes": [
+      {
+        "source": "LET",
+        "sentiment": "positive",
+        "authorTag": "Frankfurt Node User",
+        "comment": "Equinix FR7 + 12GB RAM + 25TB @ 10Gbit for €60/yr is crazy good value for game proxies and Docker."
+      }
+    ],
+    "bestFor": "需要欧洲顶级机房大内存、万兆 25TB 大流量中转反代、高防游戏后端或 GRE 防护的玩家。",
+    "avoidIf": "需要几百 GB 本地大硬盘存视频，或打算 24 小时满载跑 CPU 算力的用户。"
+  },
+  "alexhost": {
+    "foundedYear": 2013,
+    "headquarters": "摩尔多瓦 · 基希讷乌 (AlexHost SRL · 自建地下防核掩体数据中心)",
+    "vendorType": "niche_offshore",
+    "riskLevel": "steady",
+    "reputationScore": 4.6,
+    "asnOrInfra": "AS200019 摩尔多瓦自建机房 + 荷兰/瑞典/保加利亚/瑞士离岸抗投诉节点",
+    "refundPolicy": "支持早期工单沟通，加密货币匿名支付极度友好",
+    "supportStyle": "东欧技术工单全天候在线，对言论自由与隐私保护尺度极大",
+    "tagline": "东欧摩尔多瓦 13 年自建机房“离岸抗投诉老炮”，无视 DMCA、免实名 KYC、加密货币直付。",
+    "background": "AlexHost SRL 成立于 2013 年，在摩尔多瓦首都基希讷乌拥有自建数据中心与独立 AS200019 网络，近年扩展至荷兰、瑞典、瑞士与保加利亚。因其注册地不受美国 DMCA 版权长臂管辖且无需强制身份 KYC，是外贸擦边、影视资源索引站与高度重视隐私极客的热门大本营。",
+    "blackHistory": [
+      "【无视 DMCA 不等于允许网络犯罪】新手最易误解的一点：AlexHost 无视欧美常规版权投诉信（DMCA），但依然严格封禁儿童色情、钓鱼诈骗、僵尸网络发包与勒索软件。另外摩尔多瓦本地带宽成本高，最便宜入门款多为 100Mbps 共享不限流，大口需选高配或荷兰节点。"
+    ],
+    "pros": [
+      "13 年实体自建机房老厂，抗版权投诉（DMCA Ignored）与隐私保护口碑极稳",
+      "支持 USDT/BTC/XMR 门罗币等加密货币及 PayPal，无需繁琐实名审查"
+    ],
+    "cons": [
+      "摩尔多瓦物理位置偏东欧内陆，国内直连延迟高（约 230~280ms，必须套 Cloudflare 使用）"
+    ],
+    "communityQuotes": [
+      {
+        "source": "LET",
+        "sentiment": "positive",
+        "authorTag": "Offshore Webmaster",
+        "comment": "Own datacenter in Moldova, ignores frivolous DMCA takedowns, accepts XMR. Solid offshore choice."
+      }
+    ],
+    "bestFor": "需要无视 DMCA 抗版权投诉的海外资讯/影视导航建站与高隐私诉求用户。",
+    "avoidIf": "追求直连中国低延迟看视频或低价 G 口狂刷流量的用户。"
+  },
+  "avahosting": {
+    "foundedYear": 2021,
+    "headquarters": "摩尔多瓦注册 (AvaHost SRL · 自营离岸基础设施)",
+    "vendorType": "niche_offshore",
+    "riskLevel": "steady",
+    "reputationScore": 4.5,
+    "asnOrInfra": "AS214943 摩尔多瓦机房 NVMe KVM 与抗投诉物理独服",
+    "refundPolicy": "€11/年 Nano 特价款长期疯抢不支持无理由退换，常规款支持工单处理",
+    "supportStyle": "英文/俄文/罗文多语种工单响应快，LET 社区活跃",
+    "tagline": "摩尔多瓦离岸性价比小钢炮，以 €11/年 VPS Nano 补货即抢空和无视 DMCA 闻名。",
+    "background": "Ava.Hosting 同样扎根东欧离岸胜地摩尔多瓦，凭借每年仅 €11/年（约 $12）的 VPS Nano 传家宝以及全场 8 折黑五促销，把以往昂贵的抗投诉离岸主机拉到了白菜价门槛。",
+    "blackHistory": [
+      "【Nano 款 100Mbps 端口与 512M 内存限制】€11/年 Nano 款配置为 512MB 内存 + 100Mbps 端口且封禁 25 发信端口，适合跑探针、轻量反代站或 TG 机器人，装重型面板容易爆内存（建议开 Swap 或用 Alpine/Debian 精简系统）。"
+    ],
+    "pros": [
+      "离岸抗 DMCA 主机里罕见的 €11/年 超低入门门槛，支持加密货币免 KYC",
+      "全 NVMe 固态硬盘，建站套上 Cloudflare 即可稳健隐藏源站"
+    ],
+    "cons": [
+      "Nano 款内存仅 512M 且端口 100Mbps，国内直连延迟较高"
+    ],
+    "communityQuotes": [
+      {
+        "source": "LET",
+        "sentiment": "positive",
+        "authorTag": "Nano VPS Holder",
+        "comment": "€11/yr for an offshore NVMe box in Moldova is unbeatable for a reverse-proxied small site or bot."
+      }
+    ],
+    "bestFor": "低成本搭建抗投诉隐藏源站（配合 Cloudflare）、TG 机器人与轻量探针用户。",
+    "avoidIf": "想在 512M 内存上硬塞重型宝塔全家桶或要求国内直连低延迟的用户。"
+  },
+  "alphavps": {
+    "foundedYear": 2013,
+    "headquarters": "保加利亚 · 索非亚 (DA International Group Ltd · 13 年欧盟正规老厂)",
+    "vendorType": "western_veteran",
+    "riskLevel": "tier_s",
+    "reputationScore": 4.7,
+    "asnOrInfra": "AS203380 保加利亚索非亚自建旗舰机房 + 德国纽伦堡/英国伦敦/美西洛杉矶/纽约节点",
+    "refundPolicy": "欧盟正规公司账单透明，黑五特价年付款按活动条款执行（无跑路风险）",
+    "supportStyle": "7×24 全天候自雇技术团队，工单平均 15 分钟内专业回复",
+    "tagline": "运营 13 年的保加利亚实力派老厂，纽伦堡 EPYC 与索非亚 RAID6 大盘存储口碑极硬。",
+    "background": "AlphaVPS 隶属于 2013 年在保加利亚首都索非亚成立的 DA International Group，在索非亚 Telepoint 核心机房拥有大规模自有服务器与网络设备，并在德国纽伦堡、英国、洛杉矶和纽约设有分节点。以 €15/年 起的高稳定性 KVM 与超稳大盘存储鸡享誉欧洲。",
+    "blackHistory": [
+      "【名字撞车乌龙澄清】新手千万别把它和早已倒闭的美国臭名昭著跑路商 AlphaRacks 混为一谈！AlphaVPS 是正儿八经稳健运营了 13 年的欧洲保加利亚名厂，风控严格（禁止挂代理注册）。"
+    ],
+    "pros": [
+      "13 年欧盟实体老厂，工单快、母鸡稳、从不玩套路涨价",
+      "德国纽伦堡 AMD EPYC 系列与保加利亚大盘存储鸡性价比与在线率双优"
+    ],
+    "cons": [
+      "不支持支付宝（支持 PayPal、信用卡、Apple Pay 与加密货币），防欺诈审核严禁挂梯下单"
+    ],
+    "communityQuotes": [
+      {
+        "source": "LET",
+        "sentiment": "positive",
+        "authorTag": "Long-term Client",
+        "comment": "Alex and the AlphaVPS team run a tight ship. Zero drama in 6 years of hosting my backups in Sofia."
+      }
+    ],
+    "bestFor": "追求十年老店稳健度、欧洲备份大盘存储或德国 EPYC 建站的务实用户。",
+    "avoidIf": "没有外币/PayPal 支付方式或需要国内三网直连专线的用户。"
+  },
+  "hosthatch": {
+    "foundedYear": 2011,
+    "headquarters": "美国注册 · 全球 14+ 核心城市自有硬件与 AS 网络团队",
+    "vendorType": "western_veteran",
+    "riskLevel": "steady",
+    "reputationScore": 4.3,
+    "asnOrInfra": "AS63473 香港 / 东京 / 新加坡 / 悉尼 / 洛杉矶 / 芝加哥 / 阿姆斯特丹 / 斯德哥尔摩 / 维也纳等 14 城",
+    "refundPolicy": "黑五/促销三年付等特价款不支持退款，常规款按 TOS 执行",
+    "supportStyle": "面板自动化完善，但非紧急工单回复速度慢（圈内著名“佛系工单”梗）",
+    "tagline": "15 年全球 14 城硬件大户，香港/东京 NVMe 与大盘鸡给料极狠，唯一槽点是“工单慢”。",
+    "background": "HostHatch 成立于 2011 年，在全球 14 个一线城市（含寸土寸金的香港、东京、新加坡、悉尼）均部署了全自有 AMD EPYC NVMe 与大盘存储宿主机。两年付/三年付折算下来两三刀一月就能拿到香港/日本大流量 EPYC NVMe 或欧美数 TB 大盘存储。",
+    "blackHistory": [
+      "【圈内尽人皆知的“工单轮回”与新机器上架慢】HostHatch 的硬件和价格没得挑，但如果遇到黑五新批次服务器物流清关延迟，等上架可能要等一两周；且非宕机类普通咨询工单回复可能要等好几天，被称为“只要机器不出问题就是神，需要找客服时得修仙”。"
+    ],
+    "pros": [
+      "15 年老牌大庄家，香港、东京、新加坡等昂贵亚太节点给的 NVMe 和流量配额极其大方",
+      "自研面板简洁好用，支持同区域多机组建免费内网（把计算鸡和大盘存储鸡内网连起来绝配！）"
+    ],
+    "cons": [
+      "普通工单响应慢，黑五预售批次偶尔需等待硬件上架，不支持支付宝（支持 PayPal/信用卡/加密货币）"
+    ],
+    "communityQuotes": [
+      {
+        "source": "HostLoc",
+        "sentiment": "neutral",
+        "authorTag": "三年付香港老户",
+        "comment": "HH 的机器只要开出来了就稳得让你忘记它的存在，香港大流量落地真香，就是千万别轻易动工单哈哈。"
+      }
+    ],
+    "bestFor": "有一定 Linux 自理能力、不需要保姆客服、想低价长持香港/日本/欧美 EPYC 或大盘内网组合的老手。",
+    "avoidIf": "遇到一点小事就需要客服 10 分钟内秒回手把手教的新手。"
+  },
+  "evoxt": {
+    "foundedYear": 2020,
+    "headquarters": "马来西亚华人青年工程师创立 (Evoxt)",
+    "vendorType": "cn_optimized",
+    "riskLevel": "tier_s",
+    "reputationScore": 4.7,
+    "asnOrInfra": "AS149440 马来西亚 / 日本大阪&东京 / 香港 / 美西洛杉矶 / 英国 / 德国 / 印尼 / 波兰等 15+ 机房",
+    "refundPolicy": "支持新开短期内工单沟通，月付仅 $2.99 起（优惠码再打 95 折）试错成本极低",
+    "supportStyle": "中英文工单响应快，自研极简面板附带免费每周自动备份！",
+    "tagline": "月付 $2.99 起的极简高频小钢炮，CPU 跑分狂暴（全系高频 EPYC/Ryzen）且免费送每周自动备份。",
+    "background": "Evoxt 由马来西亚华人技术团队于 2020 年创立，以“所有节点 CPU 主频强制 3.5GHz+ 甚至 4.5GHz+”和“哪怕 $2.99/月 最低配也免费送每周整机自动备份”迅速俘获大批建站与开发玩家。近年新增了马来西亚本土优化、日本大阪 Premium 与香港 Premium 直连线。",
+    "blackHistory": [
+      "【低配月流量偏少（但入站不计费）】$2.99/月 入门款出站月流量为 250GB~500GB（香港/大马优化款更精简），不过入站流量免费且支持自动每周备份，主要定位是高速建站、API 与个人办公而非视频刷流。"
+    ],
+    "pros": [
+      "单核高频性能极强，建站响应速度飞快，且全系免费附送每周自动整机备份",
+      "$2.99/月 按月付款毫无长约负担，支持支付宝、微信、PayPal、加密货币",
+      "少有提供优质马来西亚吉隆坡与印尼雅加达本土节点的口碑商家"
+    ],
+    "cons": [
+      "入门档硬盘（5GB~20GB）与月流量偏小，装 Windows 或存大文件需选高一档配置"
+    ],
+    "communityQuotes": [
+      {
+        "source": "NodeSeek",
+        "sentiment": "positive",
+        "authorTag": "东南亚业务开发",
+        "comment": "三刀不到一个月还白送自动周备份，大马和大阪节点跑 WordPress 后台秒开，非常省心的小而美商家。"
+      }
+    ],
+    "bestFor": "个人博客/小型外贸站、东南亚（大马/印尼）及日本业务部署、喜欢 $2.99 月付灵活试水的用户。",
+    "avoidIf": "需要几 TB 月流量或几百 G 大硬盘的存储下载党。"
+  },
+  "justhost": {
+    "foundedYear": 2006,
+    "headquarters": "俄罗斯起源 · 现由国际主体运营全球 40+ 国家机房 (JustHost.asia)",
+    "vendorType": "western_veteran",
+    "riskLevel": "steady",
+    "reputationScore": 4.5,
+    "asnOrInfra": "全球 40+ 机房（莫斯科/新西伯利亚 CN2/香港/日本/新加坡/欧美）后台无限免费切机房换 IP！",
+    "refundPolicy": "支持按未用天数退回要求（需符合首单条款）",
+    "supportStyle": "支持中文界面与支付宝，后台自动化切机房功能独树一帜",
+    "tagline": "20 年俄系老牌整活王：买一台 VPS 可在后台“免费无限次切换全球 40+ 国家机房并自动换新 IP”！",
+    "background": "JustHost 创立于 2006 年，最大的绝活是后台支持在俄罗斯（莫斯科/新西伯利亚/圣彼得堡）、香港、日本、新加坡、欧洲与北美等 40 多个机房之间**多达 50 次免费一键切换机房并更换全新 IP**！甚至还能自由拖动滑块改成 10Mbps 不限流量小玩具。",
+    "blackHistory": [
+      "【超低价款端口限速与俄线波动】最便宜的一两刀促销款端口往往只有 200Mbps（甚至特价玩具款 10Mbps），且除俄罗斯新西伯利亚/莫斯科部分直连段外，其余欧美亚太节点大多绕路或走普通国际线。另外切机房时若切到高价区会自动按比例折算剩余使用天数！"
+    ],
+    "pros": [
+      "20 年老字号，后台免费切 40+ 国机房 + 免费换 IP 堪称冷门国家测试与防封神器",
+      "俄罗斯新西伯利亚等节点对国内北方部分网络直连延迟极低，支持支付宝/微信"
+    ],
+    "cons": [
+      "从便宜机房切到贵机房（如香港）会缩短剩余到期天数，且低配款磁盘与带宽较小"
+    ],
+    "communityQuotes": [
+      {
+        "source": "HostLoc",
+        "sentiment": "positive",
+        "authorTag": "全球切区玩家",
+        "comment": "拿来测各国冷门 IP 定位没有比 JustHost 更好玩的了，后台点一下五分钟换个国家换个新 IP。"
+      }
+    ],
+    "bestFor": "需要频繁切换全球 40+ 不同国家原生/广播 IP 做测试，或偏爱俄罗斯直连线路的玩家。",
+    "avoidIf": "不看清“切高价机房折算剩余天数”规则就乱点切换的新手。"
+  },
+  "cstonecloud": {
+    "foundedYear": 2023,
+    "headquarters": "中国香港注册团队 (CstoneCloud 石云)",
+    "vendorType": "cn_optimized",
+    "riskLevel": "steady",
+    "reputationScore": 4.6,
+    "asnOrInfra": "英国伦敦双ISP住宅 + 美西洛杉矶 9929 双ISP住宅 + 香港 CN2 优化云",
+    "refundPolicy": "支持新开 24 小时内无滥用低流量工单售后（购买前建议先看测试 IP）",
+    "supportStyle": "全中文工单与优惠活动跟进及时",
+    "tagline": "专攻“英国伦敦双 ISP 住宅 IP + 美西 9929 双 ISP 家宽”的跨境解锁优化主机商。",
+    "background": "CstoneCloud（石云）聚焦于英区与美区跨境电商卖家的痛点，将英国伦敦本土双 ISP 住宅 IP 与美国洛杉矶三网回程 AS9929 双 ISP 住宅 IP 做成月付 ¥24~¥40 档的亲民套餐，全面解锁英美 TikTok、BBC iPlayer、Disney+ 与主流 AI 平台。",
+    "blackHistory": [
+      "【常规渠道商特征】属于租用上游精品专线与双 ISP IP 池切分运营的年轻国人品牌，稳定性依赖上游 Cera/9929 机房，建议跑纯网络代理与账号环境而非重型存储。"
+    ],
+    "pros": [
+      "稀缺的英国伦敦双 ISP 住宅属性低至二十几元一月，英区 TikTok 小店刚需",
+      "美西款自带三网回程 AS9929 精品直连，支付宝付款即开"
+    ],
+    "cons": [
+      "入门款带宽与月流量针对跨境办公设计，不适合大流量影音拖取"
+    ],
+    "communityQuotes": [
+      {
+        "source": "NodeSeek",
+        "sentiment": "positive",
+        "authorTag": "英区TK运营",
+        "comment": "做英区小店找伦敦双 ISP 找了一圈，石云这款折后二十多块钱就能四库双 ISP 全绿，性价比可以。"
+      }
+    ],
+    "bestFor": "英国伦敦 / 美国洛杉矶 TikTok 跨境运营、社媒养号与英美流媒体原生解锁用户。",
+    "avoidIf": "只需要普通廉价大带宽国际 BGP 下载机的用户。"
+  },
+  "wepc": {
+    "foundedYear": 2023,
+    "headquarters": "澳大利亚注册华人团队 (WePC.au · 圈内俗称“车库云”)",
+    "vendorType": "cn_optimized",
+    "riskLevel": "steady",
+    "reputationScore": 4.7,
+    "asnOrInfra": "全球 20+ 国家 TikTok 专属原生/双ISP 节点（澳/美/英/日/韩/台/泰/越/马/印尼/西/法等）",
+    "refundPolicy": "按官网条款支持新开异常排查，TK 圈老熟人品牌",
+    "supportStyle": "TG 社群与中文工单极懂 TikTok 各国直播推流与小店风控痛点",
+    "tagline": "跨境 TikTok 玩家圈人手一台的“车库云”，一网打尽全球 20+ 国家本土 TikTok 直播专线节点。",
+    "background": "WePC（因老板早期在澳洲车库创业拍视频分享而被玩家亲切称为“车库云”）是澳大利亚正规注册企业，也是中文圈最早把「全球各国 TikTok 原生解锁与双 ISP 节点」做成标准化商品的头部商家，从澳洲悉尼 9929、美国家宽到东南亚五国、欧洲小语种国家应有尽有。",
+    "blackHistory": [
+      "【热门国家批次偶有串区修复期】由于各国 TikTok 官方风控库经常更新 IP 归属地识别，个别东南亚或冷门国新开网段刚上线时偶发定位偏移，不过老板通常会在群里收集反馈迅速推 DNS/路由修正。"
+    ],
+    "pros": [
+      "澳洲正规公司背书，全球各国 TikTok 小店/直播节点品类全网最全之一",
+      "澳洲悉尼与美西节点带有 AS9929 / CMIN2 三网回程优化，支持支付宝/PayPal"
+    ],
+    "cons": [
+      "专为跨境电商和流媒体定制，单 GB 流量价格比普通机房大路货贵"
+    ],
+    "communityQuotes": [
+      {
+        "source": "NodeSeek",
+        "sentiment": "positive",
+        "authorTag": "东南亚+澳区卖家",
+        "comment": "车库老板人很实在，做澳洲和东南亚 TK 直播推流基本都在他家开，节点针对性调得很准。"
+      }
+    ],
+    "bestFor": "全球各国 TikTok 直播带货、跨境电商多国店铺防关联及澳洲悉尼 9929 回国用户。",
+    "avoidIf": "不做跨境业务、单纯想买大盘大流量机器刷视频的用户。"
+  },
+  "vmrack": {
+    "foundedYear": 2024,
+    "headquarters": "美国注册 (母公司 EasyLink 旗下云计算品牌 · 洛杉矶 Equinix LA4 自有机柜)",
+    "vendorType": "cn_optimized",
+    "riskLevel": "steady",
+    "reputationScore": 4.7,
+    "asnOrInfra": "美西洛杉矶顶级商业机房 Equinix LA4 自有 AMD EPYC Rome/Milan 硬件 + 三网精品 (CN2 GIA/9929/CMIN2)",
+    "refundPolicy": "支持新开短期合规售后处理，账单与面板规范",
+    "supportStyle": "中文工单专业，自有上游机柜排障响应快",
+    "tagline": "直接扎根洛杉矶顶级 Equinix LA4 机房，三网精品（GIA+9929+CMIN2）与双 ISP 原生兼具的实力派。",
+    "background": "VMRack 背靠北美机房工程公司 EasyLink，不同于租用廉价 CC 机房的小商家，其物理机柜直接设在洛杉矶最核心的 Equinix LA4 金融级数据中心，全线搭载 AMD EPYC 7K62 高性能处理器，清晰划分为三网精品（Platinum）、三网直连（4837/CMI）与国际大流量三大矩阵。",
+    "blackHistory": [
+      "【品牌年轻但底子硬】作为 2024 年才面向散户推零售的新品牌，早期知名度不如瓦工/大妈，但经过一年多实测，其 Equinix LA4 三网精品与美国原生/双 ISP 段口碑持续走高。"
+    ],
+    "pros": [
+      "Equinix LA4 顶级机房物理环境 + AMD EPYC 7K62 纯固态，在线率极稳",
+      "一机融合三网回程 CN2 GIA / 9929 / CMIN2，且活动价经常下探至 $2~$4/月 区间",
+      "支持支付宝、PayPal 与 USDT 结算"
+    ],
+    "cons": [
+      "目前仅深耕美西洛杉矶单一核心枢纽，暂无亚太香港/日本机房"
+    ],
+    "communityQuotes": [
+      {
+        "source": "NodeSeek",
+        "sentiment": "positive",
+        "authorTag": "美西测评党",
+        "comment": "Equinix LA4 机房出来的三网精品底子就是不一样，晚高峰丢包率几乎是 0%，价格比大妈亲民不少。"
+      }
+    ],
+    "bestFor": "想以亲民价格体验洛杉矶 Equinix 顶级机房三网精品回国专线与原生美区解锁的用户。",
+    "avoidIf": "只需要香港/日本亚太低延迟物理距离节点的用户。"
+  },
+  "digitalvirt": {
+    "foundedYear": 2022,
+    "headquarters": "国人专线团队运营 (DigitalVirt)",
+    "vendorType": "cn_optimized",
+    "riskLevel": "steady",
+    "reputationScore": 4.5,
+    "asnOrInfra": "美西洛杉矶 (AS9929 / CMIN2 / CN2 GIA / 4837) + 香港/日本 BGP",
+    "refundPolicy": "按官网 TOS 条款执行（部分常驻款支持折算退回余额）",
+    "supportStyle": "中文工单与 TG 通知群成熟",
+    "tagline": "专注美西三网各自拳头专线（9929 / CMIN2 / CN2 GIA 细分清楚）的四年口碑国人商。",
+    "background": "DigitalVirt 自 2022 年起深耕美西洛杉矶各大主流回国优化上游（NetLab / DMIT / Cera 等），产品页把洛杉矶 AS9929、移动 CMIN2、电信 CN2 GIA、联通 AS4837 分门别类列得清清楚楚，丰俭由人。",
+    "blackHistory": [
+      "【曾经历过个别低价上游清退迁移】早期曾合作过部分低价分销机房，遇到上游涨价调整时做过产品线合并迁移，但主力洛杉矶 9929 / CMIN2 / GIA 三大常驻线一直保持稳定运营。"
+    ],
+    "pros": [
+      "线路分类极细，无论你是电信、联通还是移动宽带都能精准挑到最匹配的回程专线",
+      "支付宝/微信开箱即付，美西精品线价格实惠"
+    ],
+    "cons": [
+      "热门年付特价款库存较少经常断货，常规月付单价中规中矩"
+    ],
+    "communityQuotes": [
+      {
+        "source": "NodeSeek",
+        "sentiment": "positive",
+        "authorTag": "移动 CMIN2 用户",
+        "comment": "他家洛杉矶 CMIN2 和 9929 开了两年多了，当主力备用机一直很稳当。"
+      }
+    ],
+    "bestFor": "明确知道自己宽带运营商适合 9929、CMIN2 还是 CN2 GIA 的精准选线玩家。",
+    "avoidIf": "追求海外原生自建机房源头品牌的玩家。"
+  },
+  "misaka": {
+    "foundedYear": 2021,
+    "headquarters": "海外华人顶级网络极客团队 (Misaka Network, Inc. · 御坂网络)",
+    "vendorType": "cn_optimized",
+    "riskLevel": "tier_s",
+    "reputationScore": 4.8,
+    "asnOrInfra": "AS917 / AS60068 全球 25+ 顶级机房全自营 BGP 路由与自动化高阶云平台",
+    "refundPolicy": "账单规范，高端定位于开发者与企业基础设施",
+    "supportStyle": "高冷技术极客风，面板与路由工程水准业内顶尖",
+    "tagline": "技术力拉满的“贵族御坂云”，全球 25+ 顶级机房自营 BGP，香港/东京/柏林/美西品质一流。",
+    "background": "Misaka Network（御坂网络）由顶尖 BGP 网络工程师团队打造，在全球二十余座核心城市（香港、东京、新加坡、首尔、台北、柏林、阿姆斯特丹、伦敦、圣何塞等）拥有自营路由器与高规格全 NVMe 节点，是许多高端专线机场和跨国技术团队的指定落地与源站。",
+    "blackHistory": [
+      "【贵就是它最大的门槛 + 部分老款直连调整】Misaka 早期曾有过神仙香港/东京直连车，后来全面向国际化高端标准云演进，价格偏贵且不讨好十刀低端羊毛党，圈内戏称“除了贵没毛病”。"
+    ],
+    "pros": [
+      "全球 25+ 节点网络工程品质、BGP 互联与硬件纯度堪称教科书级别",
+      "全自研现代化极速云面板，支持支付宝、Apple Pay 与主流外币卡"
+    ],
+    "cons": [
+      "起步价偏高，不走廉价性价比路线，多数国际节点适合高预算建站或专线后置落地"
+    ],
+    "communityQuotes": [
+      {
+        "source": "NodeSeek",
+        "sentiment": "positive",
+        "authorTag": "专线落地玩家",
+        "comment": "御坂的国际互联和机器稳定性真是艺术品级别，预算够的话闭眼冲。"
+      }
+    ],
+    "bestFor": "预算充裕、对全球多区域 BGP 互联质量与宿主机性能有极致要求的技术极客与团队。",
+    "avoidIf": "预算在百元人民币/年以内的性价比党。"
+  },
+  "rfchost": {
+    "foundedYear": 2016,
+    "headquarters": "老牌华人技术团队运营 10 年 (RFCHOST / 花卷科技)",
+    "vendorType": "cn_optimized",
+    "riskLevel": "tier_s",
+    "reputationScore": 4.8,
+    "asnOrInfra": "香港 Tier-1 / Jinx 精品 · 日本东京 · 美西洛杉矶 CN2 GIA/9929 + 国内前海 IX 内网生态",
+    "refundPolicy": "老牌规范售后，热门限量款在二手市场溢价秒出根本无需退货",
+    "supportStyle": "十年老店口碑极硬，调路由功底深厚",
+    "tagline": "2016 年火到今天的“花卷科技”，十年零翻车的国人精品专线活化石与 IX 前置搭档。",
+    "background": "RFCHOST（俗称“花卷”）创立于 2016 年，在早年伯力 Gcore、安畅 CN2 时代就是一机难求的传奇老店。十年磨一剑，如今其香港 Jinx / CTC 优化线、日本东京精品线以及可与国内广深/上海云主机打通内网（类似准 IEPL 玩法）的 T1ION 系列在进阶玩家圈人气极高。",
+    "blackHistory": [
+      "【神车抢购难度高】十年间无任何跑路或恶评黑历史，唯一被吐槽的就是每次放特价好车瞬间被老玩家抢空，日常多需买常驻款或蹲节假日 75 折券。"
+    ],
+    "pros": [
+      "整整 10 年华人老字号，经历过多轮行业洗牌依然屹立不倒",
+      "香港、日本与美西精品路由调校细腻，且支持高阶内网互联玩法"
+    ],
+    "cons": [
+      "入门低价特惠款内存（如 512M~1G）偏精简，纯为高性能代理转发与网络极客量身打造"
+    ],
+    "communityQuotes": [
+      {
+        "source": "HostLoc",
+        "sentiment": "positive",
+        "authorTag": "十年老 MJJ",
+        "comment": "当年抢花卷伯力和安畅的人孩子都上小学了，花卷居然还这么稳，真正有情怀有技术的老牌。"
+      }
+    ],
+    "bestFor": "追求十年老牌信誉、香港/日本/美西高质量专线或前海 IX 进阶组网的老玩家。",
+    "avoidIf": "需要超大内存大硬盘跑重型单体软件的新手。"
+  },
+  "gigsgigscloud": {
+    "foundedYear": 2015,
+    "headquarters": "马来西亚公司 (Techavenue International · GigsGigsCloud)",
+    "vendorType": "cn_optimized",
+    "riskLevel": "caution",
+    "reputationScore": 4.1,
+    "asnOrInfra": "AS59396 香港 CN2/CMI · 日本东京 CN2/软银 · 马来西亚 · 美西洛杉矶 CN2 GIA",
+    "refundPolicy": "支持新开短期内按严苛 TOS 审核处理，超出小时/流量即不可退",
+    "supportStyle": "中英文工单，但处理周期与路由调整偶发引发玩家争论",
+    "tagline": "马来西亚 11 年老厂（GGC），手握香港/日本/大马稀缺直连带宽，但历史网络波动争议较多。",
+    "background": "GigsGigsCloud（简称 GGC）隶属于马来西亚 Techavenue 公司，自 2015 年起面向华人市场提供香港直连、日本 CN2、马来西亚及美西洛杉矶 Cloudlet V 系列。公司实体正规，绝无跑路风险。",
+    "blackHistory": [
+      "【被封 IP 换 IP 贵 + 历史路由经常调整争议】在 HostLoc 上 GGC 口碑常年有争议：一是早年香港/日本节点曾多次发生未经提前预告的路由调整或被打绕美；二是一旦 IP 被墙更换费用偏贵，且流量双向计费超额即停机。因此老手评价为“公司死不了，但网络脾气大”。"
+    ],
+    "pros": [
+      "11 年东南亚实体老公司经营稳固不跑路，支付宝/PayPal 付款方便",
+      "马来西亚本土、香港 CN2/CMI 与美西洛杉矶 Cloudlet V 系列节点选择多"
+    ],
+    "cons": [
+      "历史上路由频繁变动与挨打绕路记录较多，老玩家评价“网络脾气大”",
+      "IP 被封后付费更换成本较高，且双向流量超额即停机"
+    ],
+    "communityQuotes": [
+      {
+        "source": "HostLoc",
+        "sentiment": "neutral",
+        "authorTag": "老用户客观评",
+        "comment": "GGC 跑路是不可能跑路的，开了十一年了，但买之前做好偶尔抽风调路由的心理准备。"
+      }
+    ],
+    "bestFor": "需要马来西亚直连或习惯 GGC 香港/美西 Cloudlet 体系的老用户。",
+    "avoidIf": "对路由稳定性要求苛刻、零容忍偶发绕路抖动的完美主义者。"
+  },
+  "serverhost": {
+    "foundedYear": 2009,
+    "headquarters": "美国 · 纽约州 (母公司 Velocity Servers Inc. · 17 年老牌)",
+    "vendorType": "western_veteran",
+    "riskLevel": "steady",
+    "reputationScore": 4.6,
+    "asnOrInfra": "纽约水牛城 / 洛杉矶 / 芝加哥 / 达拉斯 / 迈阿密 / 华沙 / 阿姆斯特丹多机房 KVM",
+    "refundPolicy": "支持常规首单沟通，黑五 $7~$18.99/年 阶梯特价款基本锁定不退",
+    "supportStyle": "美国本土团队工单规范，与 CheapWindowsVPS 同属一套成熟账单体系",
+    "tagline": "17 年美国老厂 Velocity Servers 旗下品牌，$7~$18.99/年 就能拿下 1Gbps 真不限流量高频 KVM！",
+    "background": "ServerHost 隶属于 2009 年成立的美国主机商 Velocity Servers（旗下同时拥有知名的 CheapWindowsVPS），运营历史长达 17 年。最大特色是几乎全线 KVM 标配「1Gbps 端口不限月流量（Unmetered）」，且近年上线了基于 AMD Ryzen / Intel Core i9 3.0GHz+ 的高频 NVMe 年付神车（$13.99~$18.99/年）。",
+    "blackHistory": [
+      "【面板复古 + 多域名跳转令人初看迷惑】官网展示在 `serverhost.com`，点下单会跳转到母公司统一账单站 `vpshostingservice.co`，新用户第一次见容易以为跳错了网站，其实完全是官方正规主站。"
+    ],
+    "pros": [
+      "17 年美国老公司底子极稳，十几刀一年给足 Ryzen/i9 + NVMe + 不限月流量",
+      "全美东西中南 + 欧洲波兰/荷兰多机房可选，续费永久锁死活动低价"
+    ],
+    "cons": [
+      "普通国际 BGP 路由（托管于 CC 等北美机房），不支持支付宝（支持 PayPal/信用卡/加密货币）"
+    ],
+    "communityQuotes": [
+      {
+        "source": "LET",
+        "sentiment": "positive",
+        "authorTag": "Unmetered Fan",
+        "comment": "Velocity Servers has been around forever. $18.99/yr for 2GB Ryzen NVMe unmetered is an easy grab."
+      }
+    ],
+    "bestFor": "需要十几刀一年买一台美国老牌 1Gbps 不限流量高频 NVMe 机器跑下载、反代或 Docker 的用户。",
+    "avoidIf": "需要支付宝付款或追求国内三网精品回国专线的用户。"
+  },
+  "cheapwindowsvps": {
+    "foundedYear": 2013,
+    "headquarters": "美国 · 纽约州 (Velocity Servers Inc. 旗下专攻 Windows VPS 子品牌)",
+    "vendorType": "western_veteran",
+    "riskLevel": "steady",
+    "reputationScore": 4.5,
+    "asnOrInfra": "全美多城（洛杉矶/纽约/芝加哥/达拉斯/亚特兰大）及欧洲节点大内存 Windows/Linux NVMe",
+    "refundPolicy": "与 ServerHost 共享母公司售后标准，年付大促款续费同价",
+    "supportStyle": "7×24 英文工单，RDP 远程桌面开箱即连",
+    "tagline": "专门解决“便宜正统大内存 Windows 远程桌面 VPS”痛点的 13 年北美老牌。",
+    "background": "大多数海外廉价主机商的 1G~2G 小鸡根本带不动 Windows 系统甚至禁止私装 Windows，而 Velocity Servers 旗下的 CheapWindowsVPS 自 2013 年起专门提供 4GB~16GB 大内存、开箱预装激活可用 Windows Server 远程桌面（RDP）与 Linux NVMe 的高性价比方案。",
+    "blackHistory": [
+      "【早期超售与网络普通争议】早些年低价机械盘时代曾被部分用户吐槽远程桌面略卡，全面升级纯 NVMe SSD 后流畅度大幅改善；国际 BGP 网络直连中国大陆敲 RDP 会有延迟感，建议配合代理中转连接 RDP 丝滑无比。"
+    ],
+    "pros": [
+      "开箱自带 Windows Server 远程桌面，无需自己苦逼 DD 系统折腾驱动",
+      "4GB~8GB 大内存 + NVMe + 不限流量黑五折后性价比突出，母公司运营 17 年稳健"
+    ],
+    "cons": [
+      "国内裸连美国 RDP 桌面会有延迟卡顿，强烈建议挂上代理节点再连远程桌面"
+    ],
+    "communityQuotes": [
+      {
+        "source": "LET",
+        "sentiment": "positive",
+        "authorTag": "Forex / Bot Trader",
+        "comment": "Solid budget Windows RDP box for running MT4/MT5 trading terminals and 24/7 browser tasks."
+      }
+    ],
+    "bestFor": "需要 24 小时挂 Windows 软件、外汇 MT4/MT5、跨境浏览器远程桌面或电商ERP的用户。",
+    "avoidIf": "只想花十刀买 Linux 轻量代理小鸡的用户（同门师兄 ServerHost 更便宜）。"
+  },
+  "skrime": {
+    "foundedYear": 2023,
+    "headquarters": "德国正规注册团队 · 托管于荷兰 SkyLink 数据中心",
+    "vendorType": "western_veteran",
+    "riskLevel": "steady",
+    "reputationScore": 4.6,
+    "asnOrInfra": "AS215365 荷兰埃赫尔斯霍芬 SkyLink 机房（紧邻荷德边境亚琛）EPYC Zen3 + 10G 不限流",
+    "refundPolicy": "预充值弹性扣费模式（注意充值额外赠送的 25% 活动赠金不支持提现退款）",
+    "supportStyle": "自研清爽德英双语面板，响应迅速且罕见支持支付宝",
+    "tagline": "欧洲罕见直接支持“支付宝 Alipay”的荷兰 EPYC 10Gbps 万兆不限流量宝藏云！",
+    "background": "SKRIME 主机托管在荷德边境的荷兰 SkyLink 数据中心（物理位置紧挨德国骨干网枢纽），全线采用 AMD EPYC 7763 / 7543 Zen3 处理器与企业级 RAID-1 NVMe，支持按每核 CPU、每 GB 内存自由拖动滑块 DIY 配置，且 10Gbps 共享端口完全不限制月流量。",
+    "blackHistory": [
+      "【年轻德系预付费模式提示】采用先往账户充值余额再扣费的预付机制，本身无负面黑历史；黑五期间旧日常 9 折码失效，直接享受面板内置的终身 75 折 + 充值白送 25% 余额双重优惠。"
+    ],
+    "pros": [
+      "欧洲本土商家里极少数原生支持「支付宝 Alipay」付款的清流！",
+      "10Gbps 大端口真正不设月流量上限（Unmetered），还带 IPv4 DDoS 防护",
+      "黑五 75 折终身同价 + 充值再送 25% 余额（相当于折上再打 8 折）"
+    ],
+    "cons": [
+      "硬盘默认起步较小（支持在自由配置器里按 €0.03~€0.04/GB 极低价自行拉大）"
+    ],
+    "communityQuotes": [
+      {
+        "source": "LET",
+        "sentiment": "positive",
+        "authorTag": "NL Unmetered User",
+        "comment": "EPYC Milan + RAID1 NVMe + unmetered 10G port + +25% top-up credit makes 4GB RAM under €5/mo effective."
+      }
+    ],
+    "bestFor": "只有支付宝/PayPal、想低成本入手欧洲荷兰 10Gbps 真不限流量 EPYC 主机的国内玩家。",
+    "avoidIf": "追求直连中国低延迟三网专线的用户。"
+  },
+  "cometvps": {
+    "foundedYear": 2018,
+    "headquarters": "美国 · 得克萨斯州 (母公司为 2008 年成立的北美知名机房 Nexeon Technologies)",
+    "vendorType": "western_veteran",
+    "riskLevel": "steady",
+    "reputationScore": 4.6,
+    "asnOrInfra": "母公司 Nexeon 全美自营机柜（芝加哥 / 达拉斯 / 丹佛 / 西雅图 / 纽约）",
+    "refundPolicy": "黑五特价秒杀与百刀年付物理独服原则上按促销条款无理由不退，硬件故障享机房级兜底",
+    "supportStyle": "Nexeon 专业机房团队驻场运维，portal.cometvps.com 现代化工单支持",
+    "tagline": "背靠 18 年美国机房老厂 Nexeon，以 $12.99/年 NVMe KVM 与惊世骇俗的“$99.99/年 物理独服”引爆全网！",
+    "background": "CometVPS 并非草台班子，其母公司是 2008 年创立于美国得州的资深基础设施与机房运营商 Nexeon Technologies。经过底层架构全面重构后重返 LET，直接扔出 `$12.99/年` 四城可选 NVMe KVM、`$19.99/年` 大盘鸡以及折合每月仅 `$8.33`（`$99.99/年`）的整台独立物理服务器王炸，成为本站点击量最高的黑五黑马之一。",
+    "blackHistory": [
+      "【品牌曾沉寂数年后全面重构回归】CometVPS 早年曾运营过一段时间后转入后台整合，2025~2026 年由母公司 Nexeon 全新改版重推；百刀年付的入门物理独服采用的是低功耗 Atom Avoton C2758 老架构 CPU（重独立物理隔离与省电，单核不强，追求性能请选 E3 或 Ryzen 独服）。"
+    ],
+    "pros": [
+      "背后是 2008 年成立的 Nexeon 实体机房母公司，安全系数远超个人 ONEMAN 新商",
+      "$12.99/年 纯 NVMe KVM + 回帖送双倍流量 + 订单抽奖升配，性价比炸裂",
+      "$99.99/年 拥有一整台带 IPMI 的物理独立服务器，在硬件涨价年堪称奇迹"
+    ],
+    "cons": [
+      "全美机房均为标准国际 BGP，不支持支付宝（支持 PayPal 与国际信用卡）"
+    ],
+    "communityQuotes": [
+      {
+        "source": "LET",
+        "sentiment": "positive",
+        "authorTag": "Dedi Enthusiast",
+        "comment": "Backed by Nexeon so you know the hardware isnt going anywhere. Under $100/year for an actual dedicated server with IPMI!"
+      }
+    ],
+    "bestFor": "想百元内买美国纯 NVMe 传家宝，或用一台 VPS 的钱体验整台独立物理服务器（IPMI 独享硬件）的玩家。",
+    "avoidIf": "只有支付宝或期待三网回国 CN2 专线的用户。"
+  },
+  "fiberstate": {
+    "foundedYear": 2020,
+    "headquarters": "美国 · 犹他州盐湖城 (FiberState 自建 Tier-3 数据中心与 400G 跨美波分骨干)",
+    "vendorType": "western_veteran",
+    "riskLevel": "tier_s",
+    "reputationScore": 4.8,
+    "asnOrInfra": "AS26042 盐湖城自建主力机房 + 洛杉矶/芝加哥/纽约 400G 私网直通（上游含 PCCW + TATA）",
+    "refundPolicy": "物理裸金属独服按月付结算，Instant Deploy 机型 5 分钟自动上架",
+    "supportStyle": "自建机房原厂级 24/7 NOC 工程师驻场支持，自带完整 DCIM/IPMI 远程重装面板",
+    "tagline": "美国盐湖城/洛杉矶自建机房硬核独服厂，5 分钟极速交付裸金属 $24.95/月起，万兆送 660TB 流量！",
+    "background": "FiberState 是北美近年口碑炸裂的实体自建机房服务商（AS26042），在犹他州盐湖城拥有自有产权现代化数据中心，并拉通了洛杉矶、芝加哥、纽约 400Gbps 自有光纤骨干，专门引入了对亚太极友好的 PCCW 与 TATA 上游及 Google/Cloudflare PNI 直连，专攻高性价比 Ryzen 9950X / 5700G 与 Xeon 物理裸金属服务器。",
+    "blackHistory": [
+      "【限量神券手慢无 + 定制机排队】几乎零差评硬核机房；唯一注意的是黑五 `$24.95/月` 的立减码（`FSBF26_E3`）名额极少，抢完恢复 `$49.95/月` 常规特惠价，且非 Instant Deploy 的定制改配独服大促期需排队上架。"
+    ],
+    "pros": [
+      "真材实料自建机房原厂直售，Instant Deploy 物理独服付款 5 分钟自动装好系统交机",
+      "上游直签 PCCW 与 TATA，美西洛杉矶与盐湖城到亚太延迟和单线程吞吐远优于普通北美机房",
+      "Ryzen 9 9950X 万兆独服留言直接白送翻倍至惊人的 660TB/月 流量！"
+    ],
+    "cons": [
+      "仅售卖独立物理服务器（Bare Metal），无几刀一年的廉价虚拟小鸡，不支持支付宝"
+    ],
+    "communityQuotes": [
+      {
+        "source": "LET",
+        "sentiment": "positive",
+        "authorTag": "Bare Metal Pro",
+        "comment": "FiberState owns their facility and network in SLC. Instant deploy actually deployed my Ryzen box in 4 minutes!"
+      }
+    ],
+    "bestFor": "需要高性价比北美独立物理服务器（虚拟化开小鸡、大吞吐业务、游戏母鸡、PT 刷流）的硬核玩家与中小团队。",
+    "avoidIf": "只需要几美元轻量个人代理 VPS 的用户。"
+  },
+  "dartnode": {
+    "foundedYear": 2023,
+    "headquarters": "美国 · 得克萨斯州休斯顿 (母公司 Snaju Inc. 航空仿真技术背景)",
+    "vendorType": "western_veteran",
+    "riskLevel": "steady",
+    "reputationScore": 4.5,
+    "asnOrInfra": "AS399646 休斯顿自营机柜 + 犹他盆地新数据中心",
+    "refundPolicy": "常驻促销款终身锁价，注意犹他州新机房预售款（Pre-Order）交付期较长需看清日期",
+    "supportStyle": "美式极客社区文化（黑五全程 72 小时 Twitch 直播开奖互动），自研简洁云面板",
+    "tagline": "自带航空技术母公司背景的得州极客厂，$10/年 KVM 与“一次性买断升配永不加月租”的物理小独服极具创意。",
+    "background": "DartNode 隶属于得克萨斯州休斯顿软件与仿真工程公司 Snaju Inc.，拥有自营 AS399646 网络。玩法非常有诚意：除了 `$10/年`（加 `$2/年` 拿独立 IPv4）的 1Gbps 不限流入门 KVM，其物理服务器（含 `$29/月` 真机 Dell Core i7 Mini 独服）支持结账时**一次性付费买断升级硬盘与内存，后续续费月租永远不涨**！",
+    "blackHistory": [
+      "【大促期物理机装机排队慢】黑五订单爆发期以及新机房（如犹他盆地预售独服明确写明 2 月 1 日前交付）物理机手动上架会有明显排队周期，急性子买即开即用请选 VPS-1；另外官网开了严格防刷安全盾，亚洲代理 IP 访问偶弹安全校验。"
+    ],
+    "pros": [
+      "$12/年（含 IPv4 + IPv6）拿 1G 内存 + 1Gbps 不限流量 KVM，终身续费锁价不限购",
+      "独服支持一次性买断硬件升级（One-time upgrade），长期持有成本极低"
+    ],
+    "cons": [
+      "预售与定制类物理独服交付等待期长，买前务必看清是现货还是 Pre-Order"
+    ],
+    "communityQuotes": [
+      {
+        "source": "LET",
+        "sentiment": "positive",
+        "authorTag": "HomeLab Builder",
+        "comment": "One-time hardware upgrades that never increase your renewal bill + $12/yr IPv4 unmetered VPS is super fair."
+      }
+    ],
+    "bestFor": "想买 $12/年 北美不限流量传家小鸡，或打算长期自持物理独服享受一次性买断加硬盘福利的玩家。",
+    "avoidIf": "购买物理独服要求当天立刻上架交付且不能接受排队期的急性子用户。"
+  },
+  "gullo": {
+    "foundedYear": 2017,
+    "headquarters": "美国 · 马萨诸塞州注册家族企业 (Gullo's Hosting LLC · 9 年老店)",
+    "vendorType": "niche_offshore",
+    "riskLevel": "steady",
+    "reputationScore": 4.5,
+    "asnOrInfra": "全球 11~32 机房分销与托管（新加坡 / 德国 / 芬兰 / 荷兰 / 法国 / 波兰 / 保加利亚 / 美加全境）",
+    "refundPolicy": "明确标注「NO Support, NO Refunds（超低价特惠无退款、不包代维）」，丑话说在最前面",
+    "supportStyle": "Cam Gullo 家族团队亲自打理 9 年，LET 极客老熟人",
+    "tagline": "LET“超低端 NAT 玩具鸡鼻祖”，$2.80/年 玩一年新加坡/欧洲等 11 国节点，全球探针收集狂魔最爱！",
+    "background": "Gullo's Hosting 由 Cam Gullo 在美国马萨诸塞州注册并稳健运营自 2017 年，是整个低端 VPS 圈（LowEndSpirit / LET）无人不知的 NAT 小鸡老字号。一杯蜜雪冰城的钱（`$2.80/年`）就能拿下一台带 20 个转发端口 + `/80 IPv6` 的小鸡，甚至还有 `$34.2/年` 一次发齐全球 10 个国家节点的“探针全家桶”。",
+    "blackHistory": [
+      "【严苛的“三无”极客契约：无退款、无保姆工单、严禁滥用】老板把话写得极明白：一年两三美金还要扣掉 PayPal 手续费，所以不提供手把手新手教学也不支持退款（面板坏了当然会修）。另外最便宜的 128M/256M 款是 OpenVZ 7 共享内核虚拟化（想要完整内核跑 Docker 请选新款 VirtFusion KVM NAT 或独立 IPv4 KVM）。"
+    ],
+    "pros": [
+      "稳稳开了 9 年从不跑路的真·奶茶价玩具神车，$2.80/年 就能点亮新加坡、芬兰、波兰等十几个国家探针",
+      "新款已上线 VirtFusion KVM NAT（支持 HTTPS 域名免端口反代转发）与 32 机房独立 IPv4 KVM"
+    ],
+    "cons": [
+      "NAT 款共享 IPv4（仅 20 个指定端口可用）且内存极小（128M~384M），绝对不适合没玩过 NAT 端口映射的纯小白"
+    ],
+    "communityQuotes": [
+      {
+        "source": "LET",
+        "sentiment": "positive",
+        "authorTag": "LowEnd Geek",
+        "comment": "Cam has kept my $2-$3/yr NAT boxes alive since 2018. Best uptime monitor and WireGuard hobby fleet on earth."
+      }
+    ],
+    "bestFor": "哪吒探针全球点灯党、Uptime Kuma 异地监控、IPv6 实验与熟悉 Alpine/NAT 映射的 Linux 极客。",
+    "avoidIf": "搞不懂什么是 NAT 共享 IP 端口映射、想要一键装宝塔面板的新手（请选常规独立 IPv4 2G+ 套餐）。"
+  },
+  "ikoula": {
+    "foundedYear": 1998,
+    "headquarters": "法国 · 布洛涅-比扬古 / 兰斯 (Ikoula Net SAS · 28 年法国自建机房元老)",
+    "vendorType": "global_cloud",
+    "riskLevel": "tier_s",
+    "reputationScore": 4.6,
+    "asnOrInfra": "AS21409 法国兰斯 (Reims) 与埃普 (Eppes) 自有产权 ISO 27001 绿色数据中心",
+    "refundPolicy": "欧洲老牌大厂标准商务流程，Black Week 6 折为首单所选周期一次性折扣（建议选季付/年付锁价）",
+    "supportStyle": "法语/英语 24/7 官方企业工单，自有数据中心驻场换盘",
+    "tagline": "比 OVH 还早一年的 1998 年法国 28 年自建机房活化石，整台 1Gbps 不限流量物理独服仅 €15.60/月！",
+    "background": "Ikoula 创立于 1998 年法国，是欧洲互联网拓荒时代的元老级云计算与独立服务器企业，在法国本土拥有两座 100% 自建绿色能源数据中心。每年黑五推出的 6 折物理独服（€15.60/月 拿 16G + 2×1TB SATA 独服、€31.20/月 拿 64G + 1TB NVMe 独服，且全系 1Gbps 真正不限流量）是欧洲 PT 刷流界公认的硬货。",
+    "blackHistory": [
+      "【后台界面偏法式古典 + 首单人工防盗刷验证】几乎零经营风险，槽点主要是老客户中心（Extranet）界面略显复古年代感，新注册大额订单偶尔需要邮件确认账单身份以同时豁免 20% 法国增值税（VAT）。"
+    ],
+    "pros": [
+      "28 年法国自建机房正规大厂，€15.60/月 用买 VPS 的钱直接包下一整台双盘不限流量物理独立服务器",
+      "1Gbps 端口真正不限月流量，欧洲 PT 保种刷流与独立存储性价比极高"
+    ],
+    "cons": [
+      "黑五 6 折为首期折扣（到期恢复原价，所以长期用建议结账直接拉长周期），不支持支付宝（支持 PayPal/信用卡）"
+    ],
+    "communityQuotes": [
+      {
+        "source": "HostLoc",
+        "sentiment": "positive",
+        "authorTag": "欧线 PT 老刷子",
+        "comment": "法国刷流三剑客 OVH、Online、Ikoula，15 欧一个月的双盘独服组个 RAID0 刷大包回本飞快。"
+      }
+    ],
+    "bestFor": "欧洲 PT 刷流保种、独立物理服务器折腾虚拟化（PVE/ESXi）及欧洲本地存储业务。",
+    "avoidIf": "追求终身循环折扣或需要直连中国大陆低延迟的用户。"
+  },
+  "berohost": {
+    "foundedYear": 2016,
+    "headquarters": "德国 · 杜塞尔多夫/法兰克福 (BERO HOST · 10 年德国本土预付费主机商)",
+    "vendorType": "western_veteran",
+    "riskLevel": "steady",
+    "reputationScore": 4.6,
+    "asnOrInfra": "德国法兰克福 Interwerk / 核心机房 + Path/Combahton 高防清洗 + 最新 EPYC Turin 9275F DDR5",
+    "refundPolicy": "采用德国玩家最爱的「Prepaid 预付费制度（不续费到期自动销毁，绝无德国讨债合同坑！）」",
+    "supportStyle": "自研德/英双语面板，工单严谨",
+    "tagline": "成立十周年的德国预付费良心厂，率先用上全新 EPYC Turin 9275F + DDR5 且免绑德国长合同！",
+    "background": "BERO HOST 自 2016 年在德国稳健运营至今恰逢十周年。相比 Netcup 等强制绑长合同的传统德商，BERO HOST 主打零心理负担的「Prepaid（预付费到期即停）」机制，且硬件跟进极快——2026 黑五直接用上了最新一代 AMD EPYC Turin 9275F 处理器与 DDR5 ECC 内存。",
+    "blackHistory": [
+      "【面板默认德语倾向】网站与部分邮件通知默认偏德语（右上角可切换英文），本身十年运营口碑干净稳健。"
+    ],
+    "pros": [
+      "预付费机制不绑死合同，不想用了不充值即可自然销毁，彻底告别德国催收信焦虑",
+      "首发新一代 AMD EPYC Turin 9275F + DDR5 + NVMe，自带德国高防清洗"
+    ],
+    "cons": [
+      "不支持支付宝（支持 PayPal、信用卡、加密货币），部分系统邮件仍夹杂德语"
+    ],
+    "communityQuotes": [
+      {
+        "source": "LET",
+        "sentiment": "positive",
+        "authorTag": "DE Rootserver Fan",
+        "comment": "10 years in business, true prepaid billing with zero German contract headaches, and brand-new EPYC Turin CPUs!"
+      }
+    ],
+    "bestFor": "喜欢德国法兰克福顶级新硬件（EPYC Turin DDR5）但不想被德国长合约捆绑的用户。",
+    "avoidIf": "完全看不懂英文/德文且只用人民币直付的新手。"
+  },
+  "airnode": {
+    "foundedYear": 2023,
+    "headquarters": "荷兰本土注册团队 (AirNode · 阿姆斯特丹自有硬件)",
+    "vendorType": "western_veteran",
+    "riskLevel": "steady",
+    "reputationScore": 4.6,
+    "asnOrInfra": "荷兰阿姆斯特丹 Equinix / Digital Realty AMS 自有超微服务器与企业级 NVMe",
+    "refundPolicy": "月付仅 €1.99 起试错门槛极低，支持工单正常售后",
+    "supportStyle": "WHMCS + VirtFusion 现代化虚拟化面板，老板在 LET 有问必答",
+    "tagline": "荷兰阿姆斯特丹自有硬件小而美精品商，黑五终身 4 折 €1.99/月 拿 2C2G ECC + NVMe！",
+    "background": "AirNode 由荷兰本地系统工程师团队运营，拒绝租用二手老洋垃圾，在阿姆斯特丹部署自有超微（Supermicro）节点与 VirtFusion 控制面板。2026 黑五放出极具诚意的全场终身 4 折循环码，€1.99/月 即可拿下 2核2G ECC + 30G NVMe。",
+    "blackHistory": [
+      "【体量精干的新锐精品定位】暂无不良黑历史，因主打良心低超售，每次大促特价名额放出后消耗较快。"
+    ],
+    "pros": [
+      "终身 4 折锁价后 €1.99/月 就能买到阿姆斯特丹自有硬件 2G 内存 NVMe，支持按月付无压力",
+      "VirtFusion 面板干净极速，原生双栈 IPv4 + /64 IPv6 纯净度表现不错"
+    ],
+    "cons": [
+      "仅荷兰阿姆斯特丹单一机房，无中国大陆直连优化"
+    ],
+    "communityQuotes": [
+      {
+        "source": "LET",
+        "sentiment": "positive",
+        "authorTag": "AMS Tester",
+        "comment": "Clean IP, snappy VirtFusion panel, and €1.99/mo recurring for 2GB NVMe in Amsterdam is a steal."
+      }
+    ],
+    "bestFor": "寻找 €2/月 档高纯净度荷兰阿姆斯特丹月付建站、反代或欧洲落地机的玩家。",
+    "avoidIf": "追求直连国内低延迟专线的用户。"
+  },
+  "dotdotnetworks": {
+    "foundedYear": 2021,
+    "headquarters": "澳大利亚 / 美国华人机房工程团队 (Dotdotnetworks)",
+    "vendorType": "cn_optimized",
+    "riskLevel": "steady",
+    "reputationScore": 4.6,
+    "asnOrInfra": "AS10337 美西洛杉矶自营机柜（双程 CN2 GIA + 9929 + CMIN2 三网顶级精品与 BGP 大带宽）",
+    "refundPolicy": "新开短期未超额支持按官网 TOS 售后沟通",
+    "supportStyle": "中英文工单，本身拥有自营 AS 号与洛杉矶机房一手资源",
+    "tagline": "拥有自营 AS10337 的洛杉矶一手资源商，EPYC 6核4G 双程 CN2 GIA + CMIN2 堆料凶猛！",
+    "background": "Dotdotnetworks 是一家真正持有自营自治域（AS10337）并在美西洛杉矶运营自有机柜的网络服务商，给不少下游供货的同时也直售高配三网精品（China Premium：电信双程 CN2 GIA + 联通 9929 + 移动双程 CMIN2）与大流量美西 BGP 机器。",
+    "blackHistory": [
+      "【特价优惠码区分度高】不同线路组（US BGP vs China Optimization vs Premium GIA）对应不同折扣码，买前需对准带 GIA/9929/CMIN2 的产品组下单，避免误买普通国际组。"
+    ],
+    "pros": [
+      "洛杉矶一手 AS 机柜资源，EPYC 给核给内存极其大方（如 6核4G 精品网才 $12/月 档）",
+      "晚高峰三网双程精品路由硬核，支持支付宝与 PayPal"
+    ],
+    "cons": [
+      "官网 WHMCS 界面较为朴素，大促爆款库存偏紧"
+    ],
+    "communityQuotes": [
+      {
+        "source": "NodeSeek",
+        "sentiment": "positive",
+        "authorTag": "美西合租车长",
+        "comment": "DDN 的洛杉矶三网精品给到 6 核 4G EPYC 跑分和晚高峰油管二十万+都很顶，一手自营 AS 确实稳。"
+      }
+    ],
+    "bestFor": "追求美西洛杉矶高核心大内存 EPYC + 满血双程 CN2 GIA/CMIN2 回国专线的进阶用户。",
+    "avoidIf": "预算仅十刀一年的纯超低端入门用户。"
+  },
+  "datawave": {
+    "foundedYear": 2024,
+    "headquarters": "亚太华人网络团队 (DataWave.sh)",
+    "vendorType": "cn_optimized",
+    "riskLevel": "steady",
+    "reputationScore": 4.5,
+    "asnOrInfra": "日本东京 2Gbps 大口 / 原生IP · 香港/台湾/新加坡 · 美西洛杉矶三网精品 (GIA/9929/CMIN2)",
+    "refundPolicy": "促销特价款（及官方明确提示如台湾定位波动款）不支持无理由退款，买前请看清商品页红字提示",
+    "supportStyle": "全自研现代中文控制台 datawave.sh/console + TG 群响应快",
+    "tagline": "百元级日本 2Gbps 大端口秒杀（¥108/年）与美西三网精品兼备的新锐高性价比专线商。",
+    "background": "DataWave 凭借清爽的自研中文云面板与极具冲击力的定价（如 ¥108/年 拿香港/日本/新加坡 2Gbps 大端口国际落地、¥368/年 拿洛杉矶三网去回程精品 GIA/9929/CMIN2）在 2026 黑五吸引了极高人气。",
+    "blackHistory": [
+      "【台湾节点流媒体定位偶有漂移提示】官方在黑五公告中非常坦诚地提前红字告知：当前部分台湾 Standard 便宜段会出现流媒体定位不准情况且不以此作为退款理由（要稳日本原生请选 JP Pro 款），买前看清标注完全可避坑。"
+    ],
+    "pros": [
+      "¥108/年 就能玩转日本/香港/新加坡 2Gbps 超大端口双栈落地，价格击穿地板",
+      "洛杉矶 Premium 系列三网精品直连性价比极高，人民币支付宝秒开"
+    ],
+    "cons": [
+      "品牌创立时间尚短（2024），低价 Standard 系列为纯国际线（不含电信直连保证）"
+    ],
+    "communityQuotes": [
+      {
+        "source": "NodeSeek",
+        "sentiment": "positive",
+        "authorTag": "日本落地玩家",
+        "comment": "108 块一年给 2Gbps 大口日本双栈拿来接专线落地猛如虎，美西 368 三网精品也很香。"
+      }
+    ],
+    "bestFor": "寻找百元人民币年付亚太 2Gbps 落地机或高性价比洛杉矶三网精品专线的用户。",
+    "avoidIf": "对台湾便宜国际段有 100% 严苛原生定位要求却不看购买须知的用户。"
+  },
+  "noslacloud": {
+    "foundedYear": 2024,
+    "headquarters": "家人云关联品牌 (NoSLA Cloud · 与 BitsFlow 同系)",
+    "vendorType": "cn_optimized",
+    "riskLevel": "caution",
+    "reputationScore": 3.1,
+    "asnOrInfra": "美西洛杉矶 / 法兰克福 / 圣何塞 / 东京优化节点（高风险提示：无 SLA + 协议暗坑）",
+    "refundPolicy": "⚠️ 风险提示：无 SLA 保障且 TOS 含较多单方面裁决条款，社区多人反馈限流/限速/封号风险",
+    "supportStyle": "Blesta 面板；协议限制极严（禁测速/禁拼车/单方裁决）",
+    "tagline": "⚠️【重要警告】家人云系（与 BitsFlow 同系）：TOS 暗坑多且全靠商家单方面裁决，多人反馈限流限速封号，慎买！",
+    "background": "NoSLA Cloud 为“家人云”系（BitsFlowCloud 同系）品牌，除明确无 SLA 保障外，其服务协议中还暗藏较多严苛且模糊的限制条款（禁止测速、拼车、切机、超阈值切路由甚至单方面限速停机/封号）。经收集社区长期反馈，限流限速与封号并非个别案例，本站已降低推广频率并对全系产品加挂重要风险警告。",
+    "blackHistory": [
+      "【⚠️ TOS 协议暗坑与单方面裁决】协议中大量条款完全由商家单方面裁决，同时存在入向流量超阈值强制切普通线、耗尽流量限速至 1KB/s 等严苛限制。",
+      "【⚠️ 社区多人反馈限流 / 限速 / 封号】并非个别案例，部分用户反映在日常使用中即被限速、限流甚至封号，维权及退款困难。",
+      "【本站立场声明】已降低推广频率并强制全系标注重要风险警告；切勿将生产业务、主力节点或重要数据托管于此。"
+    ],
+    "pros": [
+      "纸面年付门槛较低，支持人民币支付",
+      "覆盖洛杉矶、法兰克福等多节点（但务必先评估下方协议与无 SLA 风险）"
+    ],
+    "cons": [
+      "⚠️ 协议暗坑极多且完全由商家单方面裁决，社区多位用户反馈限流、限速与封号",
+      "⚠️ 明确无 SLA 保障，部分套餐超流量限速至 1KB/s 且禁止常规测速脚本",
+      "高风险争议品牌，不适合任何看重售后与稳定性的用户"
+    ],
+    "communityQuotes": [
+      {
+        "source": "NodeSeek",
+        "sentiment": "warning",
+        "authorTag": "长期用户提醒",
+        "comment": "NoSLA 和 BitsFlow 都是家人云系，条款暗坑很多全凭商家裁决，限流限速封号案例不少，买之前一定要看清协议。"
+      }
+    ],
+    "bestFor": "仅限完全知晓协议暗坑与封号风险、纯当作一次性玩具测试的用户。",
+    "avoidIf": "任何追求稳定使用、正常售后保障、或反感商家单方面限流封号的用户。"
+  },
+  "wapac": {
+    "foundedYear": 2023,
+    "headquarters": "海外华人极客团队 (WAP.AC)",
+    "vendorType": "niche_offshore",
+    "riskLevel": "caution",
+    "reputationScore": 4.2,
+    "asnOrInfra": "台湾 / 日本 / 香港 / 美国 / 朝鲜概念整活等 $1/月 ($6~$12/年) 超低价 LXC / KVM 节点",
+    "refundPolicy": "一美元玩具鸡原则上无退款保证",
+    "supportStyle": "TG 万人民间吹水群极其热闹，极客玩具氛围浓厚",
+    "tagline": "中文圈著名的“$1/月 快乐玩具厂”，几美金一年玩遍台湾/香港/日本 LXC 与 IPv6 小鸡！",
+    "background": "WAP.AC 以“万物皆可 $1/月 甚至 $6/年”在 NodeSeek 和 TG 圈子拥有超高知名度。主打把台湾、香港、日本和美国的入门 KVM 或 LXC 容器压到几块钱人民币一个月，是学生党、探针党和备用机爱好者的快乐老家。",
+    "blackHistory": [
+      "【标准“快乐灵车/玩具车”属性】一分钱一分货：几美金一年的亚太机邻居多、偶有母鸡被打绕路、迁机房或 LXC 容器限制（LXC 无法自行更换内核，装 Docker 需看宿主机特性），圈内共识是“几块钱买不了吃亏买不了上当，图一乐和当备用超值”。"
+    ],
+    "pros": [
+      "价格低到离谱（一杯可乐钱用一个月甚至大半年），支持支付宝与 USDT",
+      "亚太台湾、香港、日本节点齐全，拿来挂探针、跑轻量代理或 TG Bot 极香"
+    ],
+    "cons": [
+      "部分超低价款为 LXC 容器虚拟化（非完整 KVM），且高峰期共享带宽波动较大"
+    ],
+    "communityQuotes": [
+      {
+        "source": "NodeSeek",
+        "sentiment": "neutral",
+        "authorTag": "一刀快乐党",
+        "comment": "1 刀一个月还要啥自行车，只要它还开机就是血赚，挂哪吒探针和备用节点美滋滋。"
+      }
+    ],
+    "bestFor": "预算几十块钱人民币/年、想收集亚太玩具节点、挂探针或折腾轻量容器的极客。",
+    "avoidIf": "拿 $1/月 机器当全家唯一主力梯子或跑严肃商业网站的用户。"
+  },
+  "bytevirt": {
+    "foundedYear": 2023,
+    "headquarters": "海外华人工程师团队 (ByteVirt)",
+    "vendorType": "cn_optimized",
+    "riskLevel": "steady",
+    "reputationScore": 4.5,
+    "asnOrInfra": "台湾台北 HiNet/BGP · 日本东京 · 新加坡 · 洛杉矶 · 土耳其等高性价比 LXC / KVM / NAT",
+    "refundPolicy": "常规支持新开异常工单处理，超低价年付特惠款按 TOS 执行",
+    "supportStyle": "老板技术扎实、公告严谨克制，被玩家誉为“低价玩具圈里的正规军”",
+    "tagline": "低价小鸡圈里少有的严谨实力派，$6~$15/年 把新加坡、日本、台湾原生解锁小鸡做得稳稳当当。",
+    "background": "ByteVirt 同样主打 $5~$20/年 的高性价比 LXC、NAT 与全虚拟化 KVM，但相比一般草台玩具商，ByteVirt 的母鸡负载控制、网络连通率与故障恢复速度明显高出一个档次，其台湾、日本、新加坡 Lite 系列常年一放货就被抢空。",
+    "blackHistory": [
+      "【热门亚太年付常年缺货 + 区分 LXC 与 KVM】口碑挺稳，没出过恶性事故；买前只需看清套餐前缀是 LXC（容器，省内存便宜）还是 KVM（完整虚拟化），以及 Lite 系列属于国际路由（适合配中转解锁）。"
+    ],
+    "pros": [
+      "在百元内超低价亚太落地机里稳定性与老板靠谱程度名列前茅",
+      "台湾、新加坡、日本及冷门汇率区（如土耳其）解锁表现优秀，支持支付宝"
+    ],
+    "cons": [
+      "十刀左右亚太爆款经常处于 Out of Stock 缺货状态，需要看缘分蹲补货"
+    ],
+    "communityQuotes": [
+      {
+        "source": "NodeSeek",
+        "sentiment": "positive",
+        "authorTag": "亚太小鸡收藏家",
+        "comment": "同样是十几刀一年的小鸡，ByteVirt 的母鸡从来不乱超售炸机，在线率比很多贵三倍的都稳。"
+      }
+    ],
+    "bestFor": "需要低成本、高在线率的日本/新加坡/台湾流媒体解锁落地机或备用节点的玩家。",
+    "avoidIf": "要求内陆电信不套中转直连跑满 4K 的用户。"
+  },
+  "luxvps": {
+    "foundedYear": 2023,
+    "headquarters": "欧洲德国/卢森堡运营团队 (LuxVPS)",
+    "vendorType": "western_veteran",
+    "riskLevel": "steady",
+    "reputationScore": 4.5,
+    "asnOrInfra": "德国高防数据中心 Xeon Gold / Ryzen + RAID-1 NVMe + 3.2Tbps DDoS 清洗",
+    "refundPolicy": "明确提供「48 小时无理由退款政策」，且预售补货单从实际开机那一刻才开始算账期！",
+    "supportStyle": "标准 WHMCS 工单支持，规则透明友好",
+    "tagline": "€3.82/月 拿下 4GB 内存 + RAID-1 NVMe + 3.2T 高防 + 4 备份槽，还带 48h 退款保障的欧洲亲民商。",
+    "background": "LuxVPS 是 LowEndBox 常驻推荐的欧洲高性价比 KVM 服务商，主打在德国核心机房以 €3~€5/月 的低门槛提供 4GB~6GB 大内存、RAID-1 NVMe 阵列、3.2Tbps 高防以及多达 4 个免费备份槽位。",
+    "blackHistory": [
+      "【大促爆单时偶转同日预部署】黑五高峰期若当前母鸡满载会转为 Pre-order 待新节点同日/次日自动上架，但官方承诺账单从正式开机才起算，不想等发工单秒全额退。"
+    ],
+    "pros": [
+      "€3.82~€4.50/月 给足 4GB 内存 + 3.2T 高防 + 4 备份位，支持 48 小时退款兜底",
+      "月付零压力，支持 PayPal、信用卡、Apple Pay 与加密货币"
+    ],
+    "cons": [
+      "黑五 85 折码适用于前 3 个月（第 4 个月恢复 €4.50/月 常规低价），无大陆回国优化"
+    ],
+    "communityQuotes": [
+      {
+        "source": "LET",
+        "sentiment": "positive",
+        "authorTag": "EU Budget User",
+        "comment": "48h refund policy and billing starts only on deployment. 4GB NVMe + 4 backup slots for ~€4 is great."
+      }
+    ],
+    "bestFor": "预算三十元人民币/月以内、需要德国高防大内存与多备份槽位的建站及 Docker 玩家。",
+    "avoidIf": "追求直连国内低延迟或终身固定年付十几刀的用户。"
+  },
+  "netdynamics": {
+    "foundedYear": 2005,
+    "headquarters": "美国 · 新墨西哥州阿尔伯克基 (NetDynamics LLC · 注册号 6446485 · 21 年老厂)",
+    "vendorType": "western_veteran",
+    "riskLevel": "tier_s",
+    "reputationScore": 4.6,
+    "asnOrInfra": "加拿大蒙特利尔 (Leaseweb DC) & 美国犹他州奥格登 (Gorillaservers DC) 独立存储服务器",
+    "refundPolicy": "独立物理服务器按订单周期交付，买前请查阅官网带宽合理使用条款（FUP）",
+    "supportStyle": "24/7 真人工程师工单 + 独立 IPMI 远程控制卡直通",
+    "tagline": "2005 年成立的美国 21 年存储独服专精老厂，24TB~105TB 巨无霸物理独服仅 $42/月起！",
+    "background": "NetDynamics LLC 是正宗成立于 2005 年的美国新墨西哥州注册老牌企业（至今 21 年），专门为海量冷备份、视频归档与私有云用户提供插满 4~12 块企业级机械盘的物理独立存储服务器，平均每 TB 独享物理盘月成本不到 $1.75。",
+    "blackHistory": [
+      "【老派 Clientexec 面板 + 1G 不限流含 FUP】21 年老店信誉极稳；需留意后台用的是传统 Clientexec 账单系统（UI 较古早），且蒙特利尔 1Gbps Unmetered 款附有合理使用条款（FUP，不能 24 小时恶意发包跑死交换机）。"
+    ],
+    "pros": [
+      "21 年美国正规 LLC 老字号，$42/月 独享 20 核 40 线程 + 32G 内存 + 12 块盘共 24TB 物理独服 + IPMI",
+      "犹他州节点入站流量完全免费不计费，异地海量备份拉取极其划算"
+    ],
+    "cons": [
+      "仅售卖大盘物理独立服务器（无几刀小 VPS），不支持支付宝（支持 PayPal/信用卡/加密货币）"
+    ],
+    "communityQuotes": [
+      {
+        "source": "LET",
+        "sentiment": "positive",
+        "authorTag": "ZFS Backup Admin",
+        "comment": "12x 2TB drives with full IPMI in Leaseweb Montreal for $42/mo — built a rock-solid ZFS RAIDZ2 vault."
+      }
+    ],
+    "bestFor": "需要 24TB~105TB 海量物理硬盘自组 ZFS/Unraid 阵列、企业异地灾备或大盘 PT 存储的进阶用户。",
+    "avoidIf": "只需要几十 GB 小容量代理 VPS 的普通个人用户。"
+  },
+  "interserver": {
+    "foundedYear": 1999,
+    "headquarters": "美国 · 新泽西州塞考克斯 (InterServer Inc. · 27 年自建机房元老)",
+    "vendorType": "western_veteran",
+    "riskLevel": "tier_s",
+    "reputationScore": 4.6,
+    "asnOrInfra": "AS19318 新泽西自建核心数据中心 + 洛杉矶 / 达拉斯机房",
+    "refundPolicy": "月付不绑长约，首月优惠券试水成本仅几美金，信誉横跨四分之一个世纪",
+    "supportStyle": "24/7 美国本土驻场工程师电话与工单支持",
+    "tagline": "创立于 1999 年的美国 27 年活化石，自建新泽西机房 + “价格锁定终身不涨”承诺著称。",
+    "background": "InterServer 创立于互联网泡沫前的 1999 年，在新泽西州拥有自建数据中心并稳健运营长达 27 年。其 VPS 按“Slice（切片）”弹性购买，支持 KVM 与大盘存储切片，并带有罕见的 Price Lock Guarantee（承诺只要不取消，续费永不涨价）。",
+    "blackHistory": [
+      "【面板复古怀旧风 + 风控偶拦虚拟卡】27 年老厂毫无跑路黑历史，唯一槽点是后台 DirectAdmin/自研管理后台界面像停留在 2010 年代，且新户首月 $0.01 羊毛券风控极严（常规 5 折/月付则很稳）。"
+    ],
+    "pros": [
+      "27 年美国实体自建机房老字号，安全感拉满，切片式扩容灵活",
+      "大盘存储型 Slice 每 TB 价格低廉，支持 PayPal 与主流信用卡"
+    ],
+    "cons": [
+      "后台 UI 比较古典，普通国际路由直连国内一般"
+    ],
+    "communityQuotes": [
+      {
+        "source": "LET",
+        "sentiment": "positive",
+        "authorTag": "20-Year Vet",
+        "comment": "InterServer has literally been online since 1999. Boringly reliable NJ and LA slices."
+      }
+    ],
+    "bestFor": "看重二十年以上老厂绝对安全感的美东/美西建站与大盘备份用户。",
+    "avoidIf": "追求花哨现代 UI 面板或国内三网精品专线的用户。"
+  },
+  "sharktech": {
+    "foundedYear": 2003,
+    "headquarters": "美国 · 内华达州拉斯维加斯 (Sharktech Inc. · 俗称“鲨鱼机房”)",
+    "vendorType": "western_veteran",
+    "riskLevel": "tier_s",
+    "reputationScore": 4.6,
+    "asnOrInfra": "AS46844 洛杉矶 / 丹佛 / 芝加哥 / 阿姆斯特丹自营 60Gbps~1Tbps 高防数据中心",
+    "refundPolicy": "美式规范商业机房流程，年付半价特惠款按 TOS 执行",
+    "supportStyle": "23 年自营高防机房 NOC 团队 7×24 值守",
+    "tagline": "创立于 2003 年的“美国鲨鱼机房”鼻祖，全系免费自带 60Gbps 硬防清洗，抗打建站老字号。",
+    "background": "Sharktech（因 Logo 是一条鲨鱼，国内老站长亲切称为“鲨鱼机房”）早在 2003 年就开创了北美 DDoS 高防托管先河。在洛杉矶、丹佛、芝加哥和荷兰阿姆斯特丹拥有自营高防清洗网络，近年推出的高配 NVMe 云 VPS 年付直接打 5 折且自带 60Gbps 免费硬防。",
+    "blackHistory": [
+      "【早年普通线路回国一般】以前曾短暂卖过 CN2 带宽后回归高防国际 BGP 主业，电信晚高峰直连不如纯精品专线，但套 Cloudflare 或做高防源站稳如磐石。"
+    ],
+    "pros": [
+      "23 年高防机房老祖宗，每台小鸡免费自带 60Gbps DDoS 硬防，同行打不死",
+      "支持支付宝、PayPal、加密货币付款，年付 5 折后高配大内存性价比不错"
+    ],
+    "cons": [
+      "非回国精品专线，主要卖点是高防抗攻击与机房自营稳健度"
+    ],
+    "communityQuotes": [
+      {
+        "source": "HostLoc",
+        "sentiment": "positive",
+        "authorTag": "老牌论坛站长",
+        "comment": "十年前做站被攻击就搬去鲨鱼机房，二十多年老店硬防实力没得黑。"
+      }
+    ],
+    "bestFor": "容易遭同行 DDoS 攻击的外贸站、论坛社区源站与高防业务后端。",
+    "avoidIf": "零防御需求、单纯想买低延迟回国看视频梯子的用户。"
+  },
+  "hncloud": {
+    "foundedYear": 2015,
+    "headquarters": "中国香港持牌实体企业 (华纳云 HNCloud · APNIC & ARIN 会员)",
+    "vendorType": "cn_optimized",
+    "riskLevel": "tier_s",
+    "reputationScore": 4.7,
+    "asnOrInfra": "AS140298 香港自营机柜 (CN2 GIA 三网直连) · 日本东京 · 新加坡 · 美西洛杉矶 CN2 高防",
+    "refundPolicy": "香港正规企业化运营，支持新购合规售后保障与续费同价锁定",
+    "supportStyle": "7×24 全中文企业级在线客服与工单，支持开具正规商业账单",
+    "tagline": "香港本土 11 年正规持牌 IDC，主打免备案香港/日本 CN2 精品建站云与高防物理独服。",
+    "background": "华纳云（HNCloud）隶属于香港联合通讯国际有限公司，成立于 2015 年，是香港本地老牌持牌机房运营商。在香港 TKO 将军澳等地拥有自营机柜与双程 CN2 + BGP 精品带宽，非常适合追求企业级稳定不折腾的香港免备案建站与跨境 ERP 部署。",
+    "blackHistory": [
+      "【需关注“首年新人价”还是“续费同价”标签】传统企业云促销常见套路：部分超低秒杀款是新用户首单价，而双 11 / 黑五主推爆款则会明确标注「同周期续费同价」——下单时认准带“续费同价”标识的买最省心。"
+    ],
+    "pros": [
+      "11 年香港实体正规军，免实名（海外通道）/免备案即可享受媲美大厂的香港 CN2 极低延迟",
+      "支持支付宝、PayPal，企业建站与外贸系统长期托管省心可靠"
+    ],
+    "cons": [
+      "香港精品 CN2 带宽金贵，入门云默认端口多为 5M~20M 独享不限流量（建站极稳但非 G 口）"
+    ],
+    "communityQuotes": [
+      {
+        "source": "HostLoc",
+        "sentiment": "positive",
+        "authorTag": "公司运维采购",
+        "comment": "给客户做香港免备案官网放华纳云三年没掉过链子，选续费同价款比套路云续费背刺良心多了。"
+      }
+    ],
+    "bestFor": "企业/个人免备案香港及日本高速建站、远程办公 ERP 与香港物理高防独服需求。",
+    "avoidIf": "追求几块钱一月 G 口大流量狂刷视频的个人代理玩家。"
+  },
+  "jtti": {
+    "foundedYear": 2021,
+    "headquarters": "新加坡注册企业团队 (Jtti.cc)",
+    "vendorType": "cn_optimized",
+    "riskLevel": "steady",
+    "reputationScore": 4.5,
+    "asnOrInfra": "新加坡 CN2 GIA · 香港 CN2 GIA · 日本东京 CN2 · 美西洛杉矶 CN2 精品建站云与独服",
+    "refundPolicy": "支持活动标明的续费同价政策与中文客服售后对接",
+    "supportStyle": "7×24 中文在线客服与工单，免备案即开即用",
+    "tagline": "新加坡主体企业云，主打“香港/新加坡/日本/美国全线纯 CN2 GIA 不限流量”免备案建站云。",
+    "background": "Jtti 总部注册于新加坡，定位与华纳云类似，专注于亚太（新加坡、香港、东京）与美西的电信 CN2 GIA 三网直连企业云服务器及高防物理机，全系采用不限月流量模式，黑五/年中大促常给到 2~3 折且支持续费同价。",
+    "blackHistory": [
+      "【企业建站小端口不限流设计】无跑路或清退劣迹；主要注意点与同类港新企业云一致：入门款端口为 2M~10M CN2 GIA 独享不限流量，非常适合跑网站、接口和轻量办公，买前看清带宽大小即可。"
+    ],
+    "pros": [
+      "稀缺的新加坡与香港双程 CN2 GIA 三网直连低延迟，不限月流量不怕被刷超额费",
+      "黑五年付低至二三十美金起且续费同价，支付宝/PayPal 齐全"
+    ],
+    "cons": [
+      "峰值带宽按 M 计费（2M~20M），不适合跑大带宽下载或 8K 流媒体"
+    ],
+    "communityQuotes": [
+      {
+        "source": "实测反馈",
+        "sentiment": "positive",
+        "authorTag": "跨境SaaS部署",
+        "comment": "新加坡 CN2 直连国内才 50~60ms，拿来跑企业后台和轻量 API 稳得很。"
+      }
+    ],
+    "bestFor": "东南亚/香港免备案企业官网、跨境 API 接口与低延迟轻量远程桌面。",
+    "avoidIf": "需要 500M~1Gbps 大带宽飙车测速的个人流媒体玩家。"
+  },
+  "clouds666": {
+    "foundedYear": 2020,
+    "headquarters": "国人资深专线团队运营 6 年 (六六云 666Clouds)",
+    "vendorType": "cn_optimized",
+    "riskLevel": "steady",
+    "reputationScore": 4.7,
+    "asnOrInfra": "美国双ISP真家宽 (9929/4837/CN2) · 英国双ISP · 日本软银 · 韩国原生 IP · 香港 CMI",
+    "refundPolicy": "支持新开 24~48 小时内无滥用低流量按规则工单退款，口碑扎实",
+    "supportStyle": "TG 通知群与中文工单干净利落，老板选品眼光极准",
+    "tagline": "稳扎稳打 6 年的国人精品小而美老店，美英双 ISP 住宅 IP、韩国原生与日本软银口碑常青。",
+    "background": "六六云（666Clouds）成立于 2020 年，是国内买机圈口碑非常稳健的六年老牌专线商。不乱铺杂牌垃圾线，每一条线都打在痛点上：美西 AT&T/Cogent 双 ISP 搭 9929/CN2、英国双 ISP 原生、韩国首尔真原生 IP（解锁韩区全流媒体与游戏）以及日本东京软银大口。",
+    "blackHistory": [
+      "【几乎零黑点，唯独库存保守】六年运营从未出过恶性风波；小槽点是老板从不盲目超售扩母鸡，热门美西双 ISP 年付款与韩国原生款经常卖完要等下一批补货。"
+    ],
+    "pros": [
+      "6 年老店信誉过硬，韩国原生 IP、美英双 ISP 与日本软银全都是实测能打的精品段",
+      "支持支付宝付款，常驻月付/年付循环优惠码，售后不扯皮"
+    ],
+    "cons": [
+      "纯粹精品小店规模，不卖十几刀一年的白菜大盘玩具机"
+    ],
+    "communityQuotes": [
+      {
+        "source": "NodeSeek",
+        "sentiment": "positive",
+        "authorTag": "六年老订户",
+        "comment": "六六云和狗云、edgeNAT 算是国人商家里最让人放心的几家老店了，美西双 ISP 和软银一直很稳。"
+      }
+    ],
+    "bestFor": "需要稳妥省心的美英双 ISP 跨境/AI 节点、韩国原生解锁或日本软银直连的国内用户。",
+    "avoidIf": "只找 $10/年 超低价普通国际 BGP 机器的用户。"
+  },
+  "hostyun": {
+    "foundedYear": 2008,
+    "headquarters": "国人高性价比鼻祖团队运营 18 年 (HostYun 主机云 · 原 HostShare 血统)",
+    "vendorType": "cn_optimized",
+    "riskLevel": "tier_s",
+    "reputationScore": 4.7,
+    "asnOrInfra": "香港 CMI/BGP/EQ · 日本东京 IIJ/软银/SB · 韩国 KT/HDD · 美西洛杉矶 CN2 GIA/9929/4837",
+    "refundPolicy": "主打月付 ¥15~¥25 超低门槛试水，老牌规则透明，无跑路可能",
+    "supportStyle": "论坛老熟人团队直率务实，“垃圾佬高性价比专线超市”定位明确",
+    "tagline": "创立自 2008 年的国人主机界 18 年活化石，月付十几块钱就能尝鲜香港/日本/韩国/美西三网优化！",
+    "background": "HostYun（原名主机分享组织 HostShare，创立于 2008 年！）是中国民间高性价比 VPS 圈真正的活化石元老。十八年来坚持“低利润、低月付门槛、不强推高风险三年付”，十几到二十几元人民币/月就能买到洛杉矶 CN2 GIA/9929、日本混合软银/IIJ、香港大带宽与韩国直连。",
+    "blackHistory": [
+      "【自嘲“垃圾配置白菜价”定位】老板自己在公告里都调侃走亲民合租性价比路线（部分便宜母鸡采用 RAID 阵列 SSD/机械盘混合或动态共享大口），不承诺大企业级天价 SLA，但整整 18 年从不跑路、随时月付上下车就是最大的底气。"
+    ],
+    "pros": [
+      "18 年国人老字号奇迹，绝无跑路风险，且坚持低价月付（十几块钱一月随便玩）",
+      "线路花样极多（港/日/韩/美西优化线全覆盖），支付宝扫码即用"
+    ],
+    "cons": [
+      "注册需完成基础实名/防滥用验证，低价套餐单机内存与硬盘配额偏小巧"
+    ],
+    "communityQuotes": [
+      {
+        "source": "HostLoc",
+        "sentiment": "positive",
+        "authorTag": "十八年老坛友",
+        "comment": "流水的新灵车，铁打的 HostYun！二十块钱一个月玩日本 IIJ 和美西 GIA，随时上下车从不割韭菜。"
+      }
+    ],
+    "bestFor": "喜欢按月付十几二十元低成本体验港/日/韩/美西各种回国优化线路的实用主义玩家。",
+    "avoidIf": "抗拒国内面板常规认证，或需要大企业高规格独享算力的客户。"
+  },
+  "yecaoyun": {
+    "foundedYear": 2012,
+    "headquarters": "中国香港注册 14 年老牌 (野草云 YecaoYun · LucidaCloud Limited)",
+    "vendorType": "cn_optimized",
+    "riskLevel": "tier_s",
+    "reputationScore": 4.6,
+    "asnOrInfra": "AS139340 香港自营机柜 BGP 直连/优质回程 & 美国洛杉矶节点",
+    "refundPolicy": "支持新购 3 天内无理由退款保障（满足 TOS 条款），14 年老店极稳",
+    "supportStyle": "中文工单规范耐心，香港本土机柜直管",
+    "tagline": "稳健运营 14 年的香港老字号“野草云”，百元级年付就能拿下靠谱香港直连 VPS 与物理独服。",
+    "background": "野草云（YecaoYun）成立于 2012 年，隶属于香港 LucidaCloud Limited（APNIC 会员 AS139340）。十四年来深耕香港数据中心，把香港直连建站与轻量办公 VPS 年付打到了 ¥88~¥199/年 的亲民价位，连香港独立物理服务器促销时也仅需 ¥199~¥299/月。",
+    "blackHistory": [
+      "【区分“优质 BGP 直连”与“国际轻量带宽”】14 年老店信誉极好；选机时注意区分小带宽不限流直连款与大带宽限制流量款，建站选优质直连 BGP 延迟最低。"
+    ],
+    "pros": [
+      "14 年香港持牌老店稳如泰山，支持 3 天退款保障与支付宝/微信/PayPal",
+      "香港年付 VPS 与香港百元物理独服性价比在老牌港商里数一数二"
+    ],
+    "cons": [
+      "百元香港直连款带宽上限偏温和（30M~100M 共享），主攻稳定建站与日常轻量使用"
+    ],
+    "communityQuotes": [
+      {
+        "source": "HostLoc",
+        "sentiment": "positive",
+        "authorTag": "香港小站长",
+        "comment": "野草云都开十四年了，一百多块钱一年的香港机放个企业小站或者挂微信号稳稳当当。"
+      }
+    ],
+    "bestFor": "低预算香港免备案建站、挂机远程办公及高性价比香港入门物理独服用户。",
+    "avoidIf": "追求香港千兆/万兆口大流量暴力拉取影音的玩家。"
+  },
+  "yinnet": {
+    "foundedYear": 2023,
+    "headquarters": "中国台湾团队背景 (荫云 Yin-Net)",
+    "vendorType": "cn_optimized",
+    "riskLevel": "steady",
+    "reputationScore": 4.6,
+    "asnOrInfra": "台湾/韩国/日本/越南/泰国/英国/德国/美国等 12 国稀缺“真双 ISP 住宅属性”节点",
+    "refundPolicy": "按官网服务条款提供工单售后保障，黑五开放罕见全场 5 折终身循环码",
+    "supportStyle": "繁体/简体中文客服沟通顺畅，专精亚洲与欧美住宅双 ISP IP 池",
+    "tagline": "台湾背景“多国双 ISP 住宅原生专家”，罕见集齐韩/台/越/日/美等 12 国双 ISP 且黑五全场 5 折！",
+    "background": "荫云（Yin-Net）由台湾网络团队打造，专攻市面上最难找的亚太及欧美本土双 ISP 住宅原生 IPv4（涵盖台湾、韩国、越南、日本、美国、英国等十余国），IP 干净度与当地本土流媒体/电商解锁率极高，2026 黑五放出史低全场 5 折终身循环码 `YINNETBF26`。",
+    "blackHistory": [
+      "【部分亚洲家宽为国际路由需配中转】越南、韩国、台湾等部分纯净双 ISP 节点主要保证当地本土住宅 IP 属性与解锁，直连中国大陆部分省份晚高峰一般，建议搭配香港/日本直连机做前置链式代理效果起飞。"
+    ],
+    "pros": [
+      "12 国双 ISP 住宅原生 IP 覆盖极广（连稀缺的越南、韩国、台湾双 ISP 都有）",
+      "黑五 5 折终身续费同价后直接腰斩行业均价，支持支付宝付款"
+    ],
+    "cons": [
+      "5 折神券通常限制每账户限购台数，且纯国际路由款建议配合中转使用"
+    ],
+    "communityQuotes": [
+      {
+        "source": "NodeSeek",
+        "sentiment": "positive",
+        "authorTag": "多地区解锁党",
+        "comment": "荫云今年黑五直接五折循环太狠了，折下来几刀一个月拿台湾和韩国双 ISP 原生，解锁党狂喜。"
+      }
+    ],
+    "bestFor": "台湾、韩国、越南、日本、欧美原生双 ISP 住宅环境（跨境电商 / TikTok / 本土流媒体 / AI）用户。",
+    "avoidIf": "完全不需要原生双 ISP 属性、只求普通机房大流量的用户。"
+  },
+  "pqhosting": {
+    "foundedYear": 2019,
+    "headquarters": "摩尔多瓦 / 欧洲跨国机房集团 (现品牌升级更名为 THE.Hosting · 原 PQ.Hosting)",
+    "vendorType": "niche_offshore",
+    "riskLevel": "steady",
+    "reputationScore": 4.5,
+    "asnOrInfra": "AS44477 全球夸张的 45+ 个国家自有机柜与 10Gbps 万兆端口（含大量全球冷门小国原生段！）",
+    "refundPolicy": "按订单规则执行，常年在节假日放出全站 45+ 国通用大额折扣码",
+    "supportStyle": "24/7 多语言在线客服与工单，全系清一色 NVMe + 10Gbps 大口",
+    "tagline": "冷门小国收集天花板（原 PQ.Hosting，现名 THE.Hosting），一套面板开遍全球 45+ 国家万兆 NVMe！",
+    "background": "THE.Hosting（即老玩家熟知的 PQ.Hosting，创立于 2019 年，由 Ivan Neculiti 创立并拥有自营 AS44477）最大的护城河是在冰岛、土耳其、阿根廷、巴西、哈萨克斯坦、摩尔多瓦、塞尔维亚、希腊、以色列以及欧美全境超过 **45 个国家** 部署了自有机柜与 10Gbps 端口 NVMe 服务器！",
+    "blackHistory": [
+      "【品牌改名过渡期 + 广播宣告归属地偶需等库同步】2024~2025 年由 PQ.Hosting 正式更名为 THE.Hosting；由于其在 45 国均使用自有 AS44477 宣告（Geofeed 本地化），极少数刚开的新国家网段偶需等待 Google/Netflix 更新 IP 库定位，提工单他们会协助更新 Geofeed。"
+    ],
+    "pros": [
+      "全球冷门国家覆盖王（土耳其/冰岛/东欧/拉美低价区全有），全系 10Gbps 端口不限或大流量",
+      "支持支付宝、信用卡、PayPal 与全币种加密货币付款"
+    ],
+    "cons": [
+      "正价月付不算最便宜（一定要等黑五/节假日 5~7 折码入手），冷门国到国内物理延迟高"
+    ],
+    "communityQuotes": [
+      {
+        "source": "HostLoc",
+        "sentiment": "positive",
+        "authorTag": "低价区订阅玩家",
+        "comment": "找土耳其、乌克兰、冰岛、塞尔维亚这些偏门国家大带宽 VPS，除了 PQ（THE.Hosting）还真没第二家这么全的。"
+      }
+    ],
+    "bestFor": "需要全球 45+ 冷门国家/低价汇率区 IP、跨国 SEO 站群或欧洲 10Gbps 大口业务的特殊需求玩家。",
+    "avoidIf": "只需要普通美西洛杉矶十刀年付小鸡的大众用户。"
+  },
+  "softshellweb": {
+    "foundedYear": 2019,
+    "headquarters": "英国英格兰正规注册公司 (SoftShellHosting Ltd · 公司号 11837824)",
+    "vendorType": "western_veteran",
+    "riskLevel": "tier_s",
+    "reputationScore": 4.7,
+    "asnOrInfra": "台湾台北原生双栈 · 荷兰阿姆斯特丹 · 美西盐湖城 Ryzen 9950X / 圣何塞 / 洛杉矶 10Gbps",
+    "refundPolicy": "支持常规新单 7 天退款保障（特价 LXC 闪购除外），7 年英国公司极稳",
+    "supportStyle": "英式礼貌工单响应快，LET 回帖送双倍流量从不缺席",
+    "tagline": "运营 7 年的英国正规老店，以“$29.95/年 台湾台北原生双栈小钢炮”与荷兰/盐湖城 9950X 封神。",
+    "background": "SoftShellWeb 隶属于 2019 年在英国注册的 SoftShellHosting Ltd。在中文圈最出圈的代表作莫过于罕见把昂贵的**中国台湾台北原生双栈 KVM（1Gbps 大端口）**做到了年付 `$29.95/年`（LET 留言还免费翻倍流量！），同时拥有盐湖城/阿姆斯特丹 Ryzen 9 9950X 与 `$9.95/年` 洛杉矶万兆 IPv6 玩具款。",
+    "blackHistory": [
+      "【台湾款为国际路由非直连 HiNet 家宽】几乎零负面记录；唯一需提前知晓的是 `$29.95/年` 台北节点走的是台湾国际 BGP（对港日新极快，大陆部分省份直连会绕港/日，搭配香港小鸡拉它解锁台湾动画疯/台区 Netflix 堪称绝杀！）。"
+    ],
+    "pros": [
+      "7 年英国正规公司背书，$29.95/年 买台湾台北 1Gbps 原生双栈 KVM 全网难逢敌手",
+      "支持支付宝（Alipay）、PayPal、信用卡与加密货币，LET 晒单免费翻倍月流量"
+    ],
+    "cons": [
+      "台湾节点大陆直连视运营商偶绕港日（配合港区前置中转体验满分）"
+    ],
+    "communityQuotes": [
+      {
+        "source": "NodeSeek",
+        "sentiment": "positive",
+        "authorTag": "台区解锁玩家",
+        "comment": "正规英国老商家的台北原生鸡一年才二十九刀还支持支付宝，回帖翻倍完流量完全够全家看台区奈飞和动画疯！"
+      }
+    ],
+    "bestFor": "台湾台北原生流媒体/AI 解锁、美西盐湖城/荷兰 Ryzen 9950X 年付传家及 $9.95 纯 IPv6 极客玩家。",
+    "avoidIf": "误以为 $29/年 能买到几百块一个月直连大陆台湾中华电信专线的用户。"
+  },
+  "deluxhost": {
+    "foundedYear": 2024,
+    "headquarters": "欧洲意大利/荷兰技术团队 (DeluxHost.net)",
+    "vendorType": "western_veteran",
+    "riskLevel": "steady",
+    "reputationScore": 4.5,
+    "asnOrInfra": "荷兰阿姆斯特丹 / 德国高防机房 Xeon Gold & Ryzen + 10Gbps 大口",
+    "refundPolicy": "超低价 €6~€9/年 黑五秒杀款原则上无理由不退",
+    "supportStyle": "欧洲年轻技术团队在 LET 极度活跃，闪购互动气氛拉满",
+    "tagline": "2026 欧洲黑五“卷王新贵”，€6~€9/年 甩卖荷兰阿姆斯特丹 10Gbps 万兆口双栈 KVM！",
+    "background": "DeluxHost 在今年欧洲低端年付市场掀起了一阵旋风：别人卖 $15/年 的配置，它直接放出 €6~€12/年 的荷兰阿姆斯特丹万兆端口（10Gbps Shared）NVMe KVM X-Series 秒杀，成为海外低价捡漏党的新宠。",
+    "blackHistory": [
+      "【超低价秒杀车预期管理】属于成立时间较短的欧洲激进低价黑马，几欧元一年的特价母鸡邻居密度较高，适合当欧洲万兆备用梯、探针或轻量玩具，核心重资产业务仍建议放十年老厂。"
+    ],
+    "pros": [
+      "价格极致凶残，几欧元玩一整年荷兰阿姆斯特丹 10Gbps 万兆口 KVM",
+      "支持 PayPal、信用卡与加密货币，续费锁定黑五白菜价"
+    ],
+    "cons": [
+      "成立年限较新（2024），秒杀款不支持无理由退款，国内直连延迟偏高"
+    ],
+    "communityQuotes": [
+      {
+        "source": "LET",
+        "sentiment": "positive",
+        "authorTag": "Flash Sale Hunter",
+        "comment": "6 EUR a year for an Amsterdam KVM on 10Gbps port — literally cheaper than a cup of coffee."
+      }
+    ],
+    "bestFor": "喜欢收集 €6~€10/年 欧洲万兆超低价备用节点与折腾 Docker/反代的玩家。",
+    "avoidIf": "存放不可丢失核心商业数据库的用户。"
+  },
+  "tudcloud": {
+    "foundedYear": 2023,
+    "headquarters": "海外华人专线团队 (TudCloud)",
+    "vendorType": "cn_optimized",
+    "riskLevel": "steady",
+    "reputationScore": 4.6,
+    "asnOrInfra": "美西西雅图 (斯巴达同源 Cera 20G高防 + 4837 / 9929+CMIN2) · 香港 CN2+BGP",
+    "refundPolicy": "支持新开短期合规工单处理，支付宝付款便捷",
+    "supportStyle": "中文工单响应快，主打斯巴达平替高防直连与香港建站线",
+    "tagline": "主打“美西西雅图免费 20G 高防 + 4837/9929 回国”与香港 CN2 不限流的高性价比专线商。",
+    "background": "TudCloud 精准切入美西西雅图 Cera 高防 + 三网回程优化（提供 AS4837 与 Ryzen 9950X 9929+CMIN2 两档）以及香港 CN2+BGP 不限流量建站云，黑五 7 折后让买不到或嫌原版斯巴达贵的站长有了亲民替代方案。",
+    "blackHistory": [
+      "【年轻渠道精品品牌】属于整合西雅图优质高防上游与香港直连机房的新生代品牌，暂无不良事故，建议重要建站开启异地定时备份。"
+    ],
+    "pros": [
+      "西雅图自带 20Gbps 免费 DDoS 防护 + 4837 或 9929/CMIN2 高频 Ryzen 9950X 直连",
+      "香港 CN2 不限流量建站款年付折后仅 $42 起，支持支付宝"
+    ],
+    "cons": [
+      "香港入门款为建站向固定小带宽不限流量，买前需区分西雅图大流量与香港建站款"
+    ],
+    "communityQuotes": [
+      {
+        "source": "NodeSeek",
+        "sentiment": "positive",
+        "authorTag": "免备案建站用户",
+        "comment": "西雅图高防 9929 拿来当斯巴达平替放小站很稳，黑五七折下来划算不少。"
+      }
+    ],
+    "bestFor": "需要美西高防回国直连建站或低门槛香港 CN2 不限流建站的个人站长。",
+    "avoidIf": "追求自建超大型物理机房十年大厂背书的企业客户。"
+  },
+  "enderhost": {
+    "foundedYear": 2023,
+    "headquarters": "美国东岸年轻技术团队 (EnderHost)",
+    "vendorType": "western_veteran",
+    "riskLevel": "steady",
+    "reputationScore": 4.5,
+    "asnOrInfra": "美东纽约机房 + 率先升级 PCIe 5.0 级三星 9100 PRO NVMe 固态阵列",
+    "refundPolicy": "支持月付/年付常规工单售后，$9.79/年 入门价极低",
+    "supportStyle": "Discord 与英文工单响应快，源自游戏服高性能托管背景",
+    "tagline": "把最新旗舰“三星 9100 PRO NVMe”塞进 $9.79/年 纽约 KVM 的硬件发烧新星！",
+    "background": "EnderHost 起步于对单核延迟与磁盘读写极其挑剔的 Minecraft / 游戏服务器托管领域，因此对底层 NVMe 速度有执念——2026 黑五直接免费将纽约 KVM 升级至旗舰级三星 9100 PRO NVMe，并把年付入门价压到了 `$9.79/年`。",
+    "blackHistory": [
+      "【单机房美东定位】目前主力特惠集中在美东纽约机房，对欧洲与美东连接极快，但直连中国大陆物理延迟在 210ms+，更适合建站套 CF 或英文业务。"
+    ],
+    "pros": [
+      "$9.79/年 就能用上顶配三星 9100 PRO NVMe，磁盘顺序与随机 IO 极其狂暴",
+      "黑五 64 折终身循环锁价，支持 PayPal 与国际信用卡"
+    ],
+    "cons": [
+      "美东纽约物理距离国内较远（无回国专线），不支持支付宝"
+    ],
+    "communityQuotes": [
+      {
+        "source": "LET",
+        "sentiment": "positive",
+        "authorTag": "YABS Benchmark Geek",
+        "comment": "Samsung 9100 PRO NVMe on a sub-$10/yr NYC VPS?! The fio disk speeds are ridiculous."
+      }
+    ],
+    "bestFor": "英文独立站、Discord/TG 机器人、AI API 转发（纽约连 OpenAI 极近！）与十刀传家党。",
+    "avoidIf": "追求直连国内 140ms 低延迟的用户。"
+  },
+  "cstserver": {
+    "foundedYear": 2021,
+    "headquarters": "STARDATA GLOBAL LTD（核心团队 2010 年起深耕香港/美西云计算与高防机房）",
+    "vendorType": "cn_optimized",
+    "riskLevel": "steady",
+    "reputationScore": 4.6,
+    "asnOrInfra": "香港 / 美国硅谷（圣何塞）/ 洛杉矶自营与合营机柜，提供 China Premium（CN2 GIA / CUII 9929 / CMI）及 10~20Gbps+ 基础 DDoS 防护",
+    "refundPolicy": "常规产品遵循官方 TOS 售后规范；特价 4 折秒杀款与定制裸金属/站群独服建议先测官方测试 IP 后入手",
+    "supportStyle": "WHMCS 中英双语工单响应迅速，后台自带免费 VNC、一键重装与电源控制，支持支付宝、微信与 USDT",
+    "tagline": "香港/硅谷/洛杉矶三网精品云与 $17.9/月 裸金属独服性价比悍将！常驻 4 折码 CSTOU4 与 7 折循环码 CSTSERVER。",
+    "background": "CSTserver（`cstserver.com`）隶属于 STARDATA GLOBAL LTD，在 NodeSeek 与各大中文主机测评圈拥有很高出镜率。产品线横跨入门级 SSD 云服务器（VPS）、无虚拟化损耗的 E5 裸金属服务器（Bare Metal）以及多 C 段 254 IP 站群物理独服，核心节点聚焦中国香港、美国硅谷（圣何塞）与洛杉矶三大回国枢纽，并长期放出 4 折神券 `CSTOU4` 与 7 折全场码 `CSTSERVER`。",
+    "blackHistory": [
+      "【低价云邻居效应与限流规则】几美元档位的促销云服务器由于价格极卷，高峰期偶有邻居跑满磁盘 IO 或占带宽的情况，且限流款超额会停机/限速；核心生产或重负载业务更推荐直上他家 `$17.9/月` 起的独占裸金属独服。",
+      "【线路分档需认准 China Premium】旗下同时售卖“全球优化（国际 BGP）”与“大陆优化精品（China Premium / CN2 GIA）”两条线，下单前务必核对线路标识并用香港 `154.44.24.129`、硅谷 `142.4.106.153`、洛杉矶 `154.12.35.2` 实测本地延迟。"
+    ],
+    "pros": [
+      "香港（全国均延 48~64ms）与硅谷/洛杉矶大陆优化线路直连表现扎实，默认自带 10Gbps~20Gbps DDoS 基础防御",
+      "4 折码 `CSTOU4` 把云服务器压至 `$2.49/月` 起、E5-2620 12核16G 30M 优化不限流裸金属独服压至 `$17.9/月` 起",
+      "支持支付宝、微信支付、USDT 加密货币与信用卡，WHMCS 面板成熟易用"
+    ],
+    "cons": [
+      "超低价入门 VPS 存在一定合租超售波动，重要业务数据需养成异地自动备份习惯",
+      "香港大陆优化小鸡带宽峰值偏实用建站取向，跑大吞吐下载建议选美西大带宽或独服线"
+    ],
+    "communityQuotes": [
+      {
+        "source": "NodeSeek",
+        "sentiment": "positive",
+        "authorTag": "裸金属建站老用户",
+        "comment": "CSTserver 用 CSTOU4 四折码十来刀一个月就能拿一台香港或洛杉矶 E5 裸金属独服，30M 优化不限流量放十几个站稳得很。"
+      },
+      {
+        "source": "实测反馈",
+        "sentiment": "neutral",
+        "authorTag": "主机测评玩家",
+        "comment": "香港 China Premium 三网直连延迟 50ms 出头，电信移动很香；买之前记得看清是大陆优化还是国际全球线。"
+      }
+    ],
+    "bestFor": "需要香港/美西 CN2+9929 免备案建站、跨境电商多 IP 站群，或想用 VPS 预算拿下物理裸金属独服的站长与老玩家。",
+    "avoidIf": "不看套餐说明盲买国际线却期望晚高峰直连秒开的新手。"
+  },
+  "joysol": {
+    "foundedYear": 2024,
+    "headquarters": "海外华人精品线路云团队 (JoySol · joysol.net)",
+    "vendorType": "cn_optimized",
+    "riskLevel": "steady",
+    "reputationScore": 4.3,
+    "asnOrInfra": "美国洛杉矶精品 A 机房 KVM 架构，融合电信 CN2 / 移动 CMIN2 / 联通 AS9929 三网精品回程 + 20Gbps 基础 DDoS 防护",
+    "refundPolicy": "主打月付低门槛体验（¥34.99/月），支持年付 8.3 折优惠；新锐精品小厂建议优先按月付灵活上车",
+    "supportStyle": "中文工单与社群支持响应快，支持支付宝等便捷人民币结算",
+    "tagline": "把洛杉矶三网精品回程（CN2/CMIN2/9929）、美国原生 IP 与 30Mbps 不限流量打包进 ¥34.99/月 的稀缺小钢炮！",
+    "background": "JoySol（`joysol.net`）切入了一个非常精准的痛点：市面上美西三网精品线普遍按流量死扣（500GB~1TB 封顶），而 JoySol 洛杉矶精品 A 机房直接给到 Intel Xeon Platinum 8269CY 4核 4G/8G + 30Mbps 峰值**不限流量** + 美国原生 IPv4 与 20Gbps 防护，在免备案中文建站与远程开发圈子里经常处于补货即秒紧俏状态。",
+    "blackHistory": [
+      "【品牌较年轻且单批库存极少】作为近年新锐国人精品线商家，单次放货往往只有个位数（甚至剩余 1 台），建议优先月付上车并做好常规异地备份。"
+    ],
+    "pros": [
+      "罕见同时集齐「CN2 + CMIN2 + 9929 三网精品回程」与「30Mbps 不限流量」，告别流量焦虑",
+      "标配美国原生 IPv4（测试 IP `206.119.72.11`）且自带 20Gbps 防御，¥34.99/月就能拿到 4核铂金 8269CY + 4GB 内存"
+    ],
+    "cons": [
+      "峰值端口锁在 30Mbps（重稳定不限流而非 G 口突发测速），重度云编译建议加到 8GB 内存档",
+      "成立年限较短，不建议一次性盲囤超长周期"
+    ],
+    "communityQuotes": [
+      {
+        "source": "实测反馈",
+        "sentiment": "positive",
+        "authorTag": "美西建站折腾党",
+        "comment": "三十多块钱一个月给 4C4G 原生 IP 加三网回程还不限流量，挂海外业务和反代小站省去算流量的烦恼。"
+      }
+    ],
+    "bestFor": "厌倦美西精品线精打细算扣流量、需要稳定回国回程 + 原生 IP 跑建站或全天候挂机任务的玩家。",
+    "avoidIf": "追求 1Gbps~10Gbps 暴力拉满测速截图的带宽党。"
+  },
+  "shandun": {
+    "foundedYear": 2024,
+    "headquarters": "闪盾云国人专线团队 (ShanDun · shandun.net)",
+    "vendorType": "cn_optimized",
+    "riskLevel": "steady",
+    "reputationScore": 4.2,
+    "asnOrInfra": "魔方财务架构，主打德国法兰克福三网各自精品直连（原 AS9929 升级三网精品回程）500Mbps 大口节点",
+    "refundPolicy": "3 刀/月爆款机型常年秒空等补货；小众精品新商强烈建议坚持月付原则",
+    "supportStyle": "中文工单与 TG 频道补货通知为主，支持支付宝便捷付款",
+    "tagline": "3 刀/月拿下德国 500Mbps 三网各自精品回程的话题王！一放货即秒空的欧洲优化黑马。",
+    "background": "闪盾（`shandun.net`）凭借极具冲击力的「德国 `$3/月` · 500Mbps 带宽 · 500GB 流量」精品回国机型在圈内一战成名。近期更传出该德国爆款从单一 AS9929 进一步切入电信/联通/移动三网各自精品回程，让早期上车玩家直呼捡漏，每次补货几乎都是分钟级秒空。",
+    "blackHistory": [
+      "【常年缺货秒空 & 小厂上游变动敏感】爆款机型长期处于断货待补状态；此外国人小体量专线商受上游跨境链路调优影响较大，路由偶有动态切换，切忌高溢价收二手年付，官方月付 3 刀玩玩最稳妥。"
+    ],
+    "pros": [
+      "`$3/月` 给到欧洲德国方向三网各自精品优化回程 + 500Mbps 大带宽，同价位几乎无对手",
+      "兼顾欧洲干净落地环境与大陆晚高峰直连丝滑度，月付试错成本极低"
+    ],
+    "cons": [
+      "热门 3 刀德国神车常态化缺货，需提前注册账号蹲守补货",
+      "新锐小厂抗风险沉淀尚浅，重要业务请勿单点依赖"
+    ],
+    "communityQuotes": [
+      {
+        "source": "NodeSeek",
+        "sentiment": "positive",
+        "authorTag": "德鸡收藏玩家",
+        "comment": "闪盾这台 3 刀德国从 9929 切到三网各自精品之后晚高峰真的猛，可惜现在一放货就秒没。"
+      }
+    ],
+    "bestFor": "想低成本体验欧洲德国三网精品回国大带宽、愿意蹲点抢月付补货的进阶玩家。",
+    "avoidIf": "急需立刻现货开通且要求 SLA 合同保障的企业生产环境。"
+  },
+  "pomelohost": {
+    "foundedYear": 2023,
+    "headquarters": "美国佛罗里达州博卡拉顿 (PomeloHost · Boca Raton, FL)",
+    "vendorType": "western_veteran",
+    "riskLevel": "steady",
+    "reputationScore": 4.5,
+    "asnOrInfra": "美东南佛罗里达机房，全系搭载 4.0GHz 高频 AMD EPYC + 企业级 RAID10 NVMe 阵列 + VirtFusion 面板",
+    "refundPolicy": "罕见提供长达 30 天退款保障（30-Day Money-Back Guarantee），售后底气十足",
+    "supportStyle": "标准北美英文工单响应及时，标配免费每周异地自动备份（Free Weekly Offsite Backups）",
+    "tagline": "大内存白菜王！佛罗里达 4.0GHz EPYC 8GB 内存仅 $5/月、16GB 内存 + 200G NVMe + 16TB 流量仅 $8/月！",
+    "background": "PomeloHost（`pomelohost.com`）扎根美国佛罗里达州博卡拉顿，在 2026 年内存条因 AI 算力潮全线涨价的背景下逆势杀出重围：基于 4.0GHz 高主频 AMD EPYC 与企业级 RAID10 NVMe，把 8GB RAM 压到 `$15/季`（折 `$5/月`）、16GB RAM + 200GB NVMe + 16TB 流量压到 `$24/季`（折 `$8/月`），还附赠每周异地备份与 30 天退款承诺。",
+    "blackHistory": [
+      "【美东南机房直连亚洲延迟偏高】佛罗里达对北美东岸与拉美极快，但直连中国大陆物理延迟在 220ms 左右，国内建站建议前置 Cloudflare CDN。"
+    ],
+    "pros": [
+      "8GB EPYC NVMe 折 `$5/月`、16GB + 200G NVMe 折 `$8/月`，大内存性价比横扫同级外商",
+      "免费赠送每周异地自动备份（Offsite Backups）并提供 30 天退款保障，跑 Docker/n8n/数据库极安心"
+    ],
+    "cons": [
+      "大内存特价档按季付结算（`$15/季` 与 `$24/季`），常规月付需用 `LEB40` 享首期 6 折",
+      "仅支持 PayPal 与国际信用卡，暂未接入支付宝"
+    ],
+    "communityQuotes": [
+      {
+        "source": "LET",
+        "sentiment": "positive",
+        "authorTag": "Self-Hosted Homelabber",
+        "comment": "16GB RAM + 200GB RAID10 NVMe on 4GHz EPYC for $8/mo equivalent with offsite backups included — absolute steal in 2026."
+      }
+    ],
+    "bestFor": "自建 n8n / Docker 全家桶、数据库、海外独立站集群与拉美/美东低延迟业务。",
+    "avoidIf": "追求直连中国大陆低延迟回国专线的用户。"
+  },
+  "rackgenius": {
+    "foundedYear": 2021,
+    "headquarters": "美国密歇根州自营团队 (RackGenius · Grand Rapids / Detroit, MI)",
+    "vendorType": "western_veteran",
+    "riskLevel": "steady",
+    "reputationScore": 4.5,
+    "asnOrInfra": "美国密歇根州大急流城 / 底特律机房，配备 ECC 纠错内存、纯 SSD 阵列、10Gbps 万兆上联与 VirtFusion 面板",
+    "refundPolicy": "月付终身循环锁价（优惠码 `RGLET35M26`），零长周期套牢压力",
+    "supportStyle": "北美本土工程师英文工单维护，面板自带免费自动备份功能",
+    "tagline": "密歇根冷门黄金节点！10Gbps 万兆端口 + 4GB ECC 内存月付终身仅 $4.38/月！",
+    "background": "RackGenius（`rackgenius.com`）专注美国中北部密歇根州（Grand Rapids / Detroit）数据中心基础设施，远离洛杉矶与纽约被刷烂的拥挤机房 IP 段。2026 黑五网一期间推出 `RGLET35M26` 终身循环 65 折码，2 核 + 4GB ECC 内存 + 50GB SSD + 3TB @ 10Gbps 万兆口仅 `$4.38/月` 且赠送免费备份。",
+    "blackHistory": [
+      "【单区域机房覆盖】专注密歇根区域深耕，暂无亚太或欧洲多机房布局，适合北美本土与干净美区 IP 场景。"
+    ],
+    "pros": [
+      "密歇根冷门机房原生美区 IP 纯净度远胜热门廉价机房，自带 10Gbps 万兆突发端口",
+      "`$4.38/月` 终身循环拿下 4GB ECC 内存 + VirtFusion 现代化面板 + 免费备份，按月付进退自如"
+    ],
+    "cons": [
+      "美国中北部直连国内无优化路由，建议搭配中转或 Cloudflare 使用",
+      "特价库存批次有限，需在结账页手动填入 `RGLET35M26` 触发折扣"
+    ],
+    "communityQuotes": [
+      {
+        "source": "LET",
+        "sentiment": "positive",
+        "authorTag": "Midwest VPS User",
+        "comment": "Rock solid Michigan network on 10Gbps ports with VirtFusion and free backups included. Clean IPs too."
+      }
+    ],
+    "bestFor": "需要冷门干净美国本土 IP、10Gbps 大端口跑北美/加拿大连接或讨厌年付锁死的月付党。",
+    "avoidIf": "只接受支付宝人民币付款或要求美西 CN2 直连的用户。"
+  },
+  "hostsailor": {
+    "foundedYear": 2014,
+    "headquarters": "阿联酋迪拜注册 · 12 年跨国老牌主机商 (HostSailor · hostsailor.com)",
+    "vendorType": "western_veteran",
+    "riskLevel": "steady",
+    "reputationScore": 4.5,
+    "asnOrInfra": "荷兰阿姆斯特丹与罗马尼亚布加勒斯特自有硬件机柜，全新上线 AMD EPYC 9534 (Zen 4) + RAID10 NVMe + 免费 DDoS 防护",
+    "refundPolicy": "12 年老牌规范运营，支持半年度/年度大促特惠，提供 24/7 在线客服与工单支持",
+    "supportStyle": "官网 7×24 LiveChat 实时在线客服 + WHMCS/SolusVM 多语种工单，支持支付宝、PayPal、信用卡与加密货币",
+    "tagline": "2014 年运营至今的 12 年欧洲老牌！黑五网一 3 折码 BFCM 把荷兰 EPYC 9534 NVMe 压至 $17.96/年！",
+    "background": "HostSailor（`hostsailor.com`）成立于 2014 年，是 LowEndTalk 与 LowEndBox 社区稳健运营超过 12 年的熟面孔，以荷兰与罗马尼亚自营硬件节点及宽松友好的抗投诉网络环境著称。2026 黑五/网络星期一（BFCM）直接将最新一代 64 核服务器级 AMD EPYC 9534 + RAID10 NVMe 阵列打出 3 折（-70%）重拳，半年付仅 `$8.98`、年付仅 `$17.96`。",
+    "blackHistory": [
+      "【BFCM 3 折码属于首期一次性骨折】需要注意黑五网一 3 折码 `BFCM` 为首期一次性折扣（One-Time 70% Off，12 月 2 日截止），建议直接选年付 `$17.96` 吃满一整年红利，到期前按需决定去留。"
+    ],
+    "pros": [
+      "2014 年成立的 12 年老牌正规军，荷兰阿姆斯特丹节点自带免费 DDoS 防护与双栈 IPv4 + /64 IPv6",
+      "全新升级旗舰级 AMD EPYC 9534 + RAID10 NVMe + 1GB 内存 + 1GB VSwap，年付首年仅 `$17.96`",
+      "支付方式极其全面，支持支付宝、PayPal、信用卡与主流加密货币"
+    ],
+    "cons": [
+      "`BFCM` 三折码为首期折扣而非终身循环（适合一年一换的羊毛党或低成本跑一年项目）",
+      "欧洲荷兰国际线直连国内延迟约 220ms，建站建议套用 CDN"
+    ],
+    "communityQuotes": [
+      {
+        "source": "LET",
+        "sentiment": "positive",
+        "authorTag": "10-Year LET Veteran",
+        "comment": "HostSailor has been around forever since 2014. EPYC 9534 NVMe in Amsterdam for ~$18 first year is great value."
+      }
+    ],
+    "bestFor": "需要欧洲阿姆斯特丹稳健老牌底座、看重 12 年不跑路信誉与 EPYC 9534 强劲算力的建站与海外项目玩家。",
+    "avoidIf": "只考虑终身续费同价传家宝、不愿一年后迁移机器的用户。"
+  },
+  "nnb-ltd": {
+    "foundedYear": 2025,
+    "headquarters": "个人/小作坊团队 · 关联域名 nnb.ltd (NewNB Cloud) / nbdnet.com (NoBrand Cloud) / cornseed.tech",
+    "vendorType": "cn_optimized",
+    "riskLevel": "caution",
+    "cautionKind": "high_risk",
+    "reputationScore": 1.2,
+    "asnOrInfra": "东京 TY #1 STD (¥15/月起) · 上海沪日专线 / 沪港 SH #1 (¥25/月起) · 移动入口共享转发",
+    "refundPolicy": "强制先充值再开机器；遇不出机/IP被墙等故障退款只能退到平台余额（不可原路提现），甚至拒退",
+    "supportStyle": "工单经常石沉大海无反应，无企业级 SLA 兜底，主要靠 TG 群与邮箱单向通知",
+    "tagline": "【重度避坑】充值后机器创建不出来且工单装死、IPv4 可能直接被墙、退款只能退到余额无法提现！",
+    "background": "NewNB Cloud（官网 `nnb.ltd`）系原 NoBrand Cloud（老站 `nbdnet.com` / `cloud.nbdnet.com`，技术域名关联 `cornseed.tech`）推出的新站点，主打“按小时计费、秒级开通”的日本东京节点（¥15/月起）及上海⇄东京沪日专线、沪港专线（¥25/月起）。虽宣传低延迟不走拥塞公网，但在 NodeSeek 等社区因线路频繁瘫痪、新老站切割与售后拒退引发大量维权吐槽。",
+    "blackHistory": [
+      "【充值不出机 + 工单无反应 + 退款锁死余额】真实买家实测曝光：充值 ¥20 后连服务器实例都没创建出来，发工单完全没反应（被买家直斥“纯属诈骗公司”）；更坑的是开出来的 IPv4 极可能直接被墙，且所谓退款只能退到平台账户余额、无法原路提现，充进去的钱直接被锁死！",
+      "【IPv4 地址池污染严重，开机即可能被墙】分配的公网 IPv4 缺乏干净池保障，极易分到已被 GFW 阻断的残次 IP；叠加强制预充值制度，用户既用不了机器也拿不回现金。",
+      "【老站锁续费 · 换新域名 nnb.ltd 重开争议】老站 `nbdnet.com` 被改为仅限老机器续费，同时另起新域名 `nnb.ltd`（NewNB Cloud）重新招募充值，属于圈内典型的新老盘切割换壳套路，历史包袱隔离明显。",
+      "【移动入口沦为全网 DDoS 靶子，瘫痪成“电热器”】多名实测买家曝光其沪日/沪港低价专线底层依赖国内普通移动入口，毫无抗攻击与合规冗余，三天两头被大流量 DDoS 打瘫或遭运营商封堵断流，SSH 频繁断连、延迟飙升至 800ms+。",
+      "【大面积断网拒退与停机仍扣盘费】线路瘫痪找老板退现时曾以“行业惯例、款项已入账”强硬拒绝；且哪怕把故障机停机，系统仍按小时持续扣磁盘费，欠费停机满 7 天直接不可逆销毁数据。"
+    ],
+    "pros": [
+      "网页前端与控制面板包装得较为现代，容易让未查黑历史的新手放松警惕",
+      "标称单核 0.5G 按小时计费起步门槛低（¥15~¥25/月），实则暗藏预充值锁死陷阱"
+    ],
+    "cons": [
+      "实测存在充值后机器根本创建不出来、提交工单毫无反应的高危失联现象",
+      "分配的 IPv4 可能直接被墙不可用，且退款只能退到余额、无法原路提现退钱",
+      "个人小作坊跨境入口极易被打瘫或拔线，新老域名（nbdnet.com → nnb.ltd）频繁更迭"
+    ],
+    "communityQuotes": [
+      {
+        "source": "实测反馈",
+        "sentiment": "warning",
+        "authorTag": "推友真实充值踩雷",
+        "comment": "我充了 20，机器都没创建出来，工单也没反应，纯属诈骗公司！而且他家 IPv4 可能被墙，退款只能退到余额根本退不出来。"
+      },
+      {
+        "source": "NodeSeek",
+        "sentiment": "warning",
+        "authorTag": "沪日专线踩坑买家",
+        "comment": "手贱入了这家小作坊沪日专线，入口用的移动线路三天两头被打，移动直接不让用彻底瘫痪成电热器，找老板退款理直气壮说行业惯例不给退！"
+      },
+      {
+        "source": "NodeSeek",
+        "sentiment": "warning",
+        "authorTag": "老 MJJ 防坑提醒",
+        "comment": "老站只让续费又开个 nnb.ltd 新站继续卖专线，这种个人 IPLC 灵车千万别大额充值，随时做好交学费心理准备。"
+      }
+    ],
+    "bestFor": "强烈不建议任何用户充值尝试（已有真实买家充值 ¥20 机器创建不出来且工单无反应）。",
+    "avoidIf": "所有买机用户——凡遇到强制先充值、IPv4 易被墙且退款只能退站内余额的小作坊请一律拉黑远离！"
+  },
+  "virmach": {
+    "foundedYear": 2014,
+    "headquarters": "美国 · 曾用域名 virmach.com (昔日黑五价格屠夫 · 现高危半失联僵尸状态)",
+    "vendorType": "western_veteran",
+    "riskLevel": "caution",
+    "cautionKind": "zombie",
+    "reputationScore": 1.8,
+    "asnOrInfra": "原托管于 ColoCrossing /东京/阿姆斯特丹等机房（大批母鸡失修或迁移烂尾）",
+    "refundPolicy": "工单长期无人回复，退款形同虚设，发起 PayPal 争议会直接封号删全部机器",
+    "supportStyle": "核心客服与运维早已流失，工单动辄数月无人应答，近乎全自动僵尸扣款系统",
+    "tagline": "【僵尸半失联预警】官网居然还能收钱下单，但工单无人管、坏机无人修，千万别送钱！",
+    "background": "VirMach 曾在 2016–2020 年凭黑五 $3~$10/年 闪购风靡整个 HostLoc 与 LET。然而自日本节点迁移烂尾与核心团队离职后，这家公司陷入了诡异的“植物人/僵尸状态”：账单系统依然活着自动收钱，但售后支持已实质性瘫痪。",
+    "blackHistory": [
+      "【最危险的“活死人”陷阱：能收钱却没人管】比彻底打不开网站的跑路商更坑新手的地方在于——VirMach 官网至今仍能打开付款！很多不知情的新手搜到多年前的老测评付款后，遇到卡开通、IP 被墙或母鸡离线，发工单石沉大海。",
+      "【日本与换架构世纪大迁徙烂尾】当年承诺迁移至自有 Ryzen/NVMe 架构导致成千上万台老机器断网数月，官方公告彻底停更。",
+      "【严苛 CPU 限速与封号机制】后台装有极其暴力的自动监控脚本，稍微跑个测速或编译触发阈值即自动停机且无人给你解封。"
+    ],
+    "pros": [
+      "历史祖传老小鸡若侥幸没坏还能苟延残喘挂个探针",
+      "曾推动过海外超低价 KVM 普及的时代眼泪"
+    ],
+    "cons": [
+      "工单系统实质性失联，机器一旦离线或卡单等于直接报废",
+      "切勿绑定自动续费扣款（记得到 PayPal 后台取消自动付款授权！）"
+    ],
+    "communityQuotes": [
+      {
+        "source": "HostLoc",
+        "sentiment": "warning",
+        "authorTag": "老蝗虫血泪劝退",
+        "comment": "现在的 VirMach 就是一台没有驾驶员的自动收款机，官网能付钱但绝对没人管你死活，新人千万别看老帖子去买！"
+      }
+    ],
+    "bestFor": "没有任何人适合现在新购（老用户请尽快备份并检查关闭 PayPal 自动代扣）。",
+    "avoidIf": "所有打算新购 VPS 的用户——想买十刀美西老牌请直接选 RackNerd 或 DediRock。"
+  },
+  "pacificrack": {
+    "foundedYear": 2019,
+    "headquarters": "美国 · 洛杉矶 (原 QuadraNet 子品牌 pacificrack.com · 2024年3月正式跑路)",
+    "vendorType": "western_veteran",
+    "riskLevel": "caution",
+    "cautionKind": "deadpool",
+    "reputationScore": 1.1,
+    "asnOrInfra": "原洛杉矶 QuadraNet (QN) 机房（已于 2024 年 3 月 4 日彻底拔线停机）",
+    "refundPolicy": "仅留 48 小时逃生窗口直接关站倒闭，所有未到期年付/三年付分文未退",
+    "supportStyle": "已彻底闭站注销",
+    "tagline": "【已跑路闭站】“狗都不用 PR”成真：提前大甩卖年付后仅留 48 小时通知直接关门卷款。",
+    "background": "PacificRack（简称 PR）曾打着“美国老牌大机房 QuadraNet 官方亲儿子”金字招牌大肆向中国市场倾销 $5~$12/年 超低价洛杉矶 VPS。结果先是母鸡超售到连敲 `ls` 命令都卡死，最终于 2024 年 3 月 2 日突发邮件宣布 3 月 4 日永久关闭全部服务器与网站。",
+    "blackHistory": [
+      "【48 小时极限关站，拒绝任何退费】2024 年 3 月 2 日发通知、3 月 4 日直接关机清盘，周末很多用户甚至还没看到邮件，网站数据便已灰飞烟灭，未到期账单零退款。",
+      "【“机房亲儿子”迷信破灭】打破了“背靠大机房就绝对不会跑路”的幻想——子公司独立核算一旦亏损照样断臂弃车。"
+    ],
+    "pros": [
+      "已彻底停运，仅作为主机圈“远离超售灵车年付”的历史警示标本",
+      "当年让无数新手学会了 PayPal 180 天争议维权流程"
+    ],
+    "cons": [
+      "已永久倒闭关站，原域名切勿轻信访问以防二手域名钓鱼",
+      "倒闭前疯狂邮件轰炸推销三年付收割最后一波韭菜"
+    ],
+    "communityQuotes": [
+      {
+        "source": "HostLoc",
+        "sentiment": "warning",
+        "authorTag": "MJJ 历史档案馆",
+        "comment": "当年全坛都在刷“狗都不用 PR”，结果还是有人贪五刀一年上车，最后只给两天搬家直接拔网线，载入史册。"
+      }
+    ],
+    "bestFor": "反面教材存档查阅（已停运不可购买）。",
+    "avoidIf": "如遇任何打着 PR 复活旗号的仿冒站点请立刻拉黑。"
+  },
+  "dedipath": {
+    "foundedYear": 2017,
+    "headquarters": "美国 · 新泽西/洛杉矶 (原 dedipath.com · 2023年8月突发宣布倒闭)",
+    "vendorType": "western_veteran",
+    "riskLevel": "caution",
+    "cautionKind": "deadpool",
+    "reputationScore": 1.5,
+    "asnOrInfra": "原洛杉矶 / 圣何塞 / 拉斯维加斯 / 纽约 / 达拉斯多机房（已于 2023 年 8 月底全面清盘下线）",
+    "refundPolicy": "倒闭前未主动退还预付年费，仅靠部分用户自行向 PayPal/银行发起拒付挽损",
+    "supportStyle": "已停止运营（LET 史称“DediPool 惨案”）",
+    "tagline": "【已倒闭停运】曾运营 6 年的美系大户突发崩盘，连累大批年付散户与下游国人分销商。",
+    "background": "DediPath 曾是运营长达 6 年、支持支付宝与中文客服的正规美国多机房 VPS 及高防独服商，还是不少国人小商家的上游供应商。然而 2023 年 7 月 31 日突然宣布停止一切业务并于 8 月 31 日彻底关机，震动了整个 LET 与中文主机圈。",
+    "blackHistory": [
+      "【倒闭前夕仍在搞夏日大促收年付】最令玩家愤怒的是在宣布关停前几周仍在发送大额促销邮件吸引年付订单，资金链断裂毫无预警。",
+      "【火烧连营波及下游分销】多家租用 DediPath 洛杉矶高防母鸡的下游国人小厂被迫连夜迁机或跟着一起崩盘跑路。"
+    ],
+    "pros": [
+      "相比当场拔线的恶商，至少提前留了约 30 天时间让老客户把网站数据拷走",
+      "用血的教训证明“开了五六年的低价商家同样可能因硬件能源涨价倒闭”"
+    ],
+    "cons": [
+      "已彻底倒闭清算，大批超 180 天争议期的年付/三年付资金无法追回",
+      "原域名已失效，切勿访问同名山寨链接"
+    ],
+    "communityQuotes": [
+      {
+        "source": "LET",
+        "sentiment": "warning",
+        "authorTag": "DediPool Survivor",
+        "comment": "Six years in business and still went DeadPool overnight right after summer sales. Always keep off-site backups!"
+      }
+    ],
+    "bestFor": "历史避坑档案查阅（已倒闭停运）。",
+    "avoidIf": "切勿轻信任何声称继承 DediPath 账户余额的不明邮件。"
+  },
+  "alpharacks": {
+    "foundedYear": 2014,
+    "headquarters": "美国 · 洛杉矶 (原 alpharacks.com · 2019年卷款拔线鼻祖)",
+    "vendorType": "western_veteran",
+    "riskLevel": "caution",
+    "cautionKind": "deadpool",
+    "reputationScore": 1,
+    "asnOrInfra": "原洛杉矶 QN 机房超售 OpenVZ / KVM（已因欠费被机房强制断电清算）",
+    "refundPolicy": "零退款直接失联跑路（经典 Exit Scam）",
+    "supportStyle": "已彻底消亡（曾先后吞并收购多家小灵车后一锅端）",
+    "tagline": "【已跑路鼻祖】曾吞并多家低价品牌疯狂卖 $3~$6/年 传家宝，最终欠费被机房直接拔电。",
+    "background": "AlphaRacks 是海外廉价 VPS 史上最臭名昭著的崩盘案例之一。后期疯狂收购 Woothosting 等边缘品牌并推出违反物理定律的 $3/年、三年付 $10 促销，最终于 2019 年夏天因无力支付上游机房账单直接断网蒸发。",
+    "blackHistory": [
+      "【收割三年付后瞬间断电】发邮件甩锅“缺乏灾难恢复资金”后直接关站，零备份窗口、零退款，成为全行业衡量“灵车跑路前兆”的标准模板。"
+    ],
+    "pros": [
+      "反面教材价值极高：凡是临近跑路必搞“三年付骨折价 + 买一送一”",
+      "促使后续玩家养成了绝不买小厂多年付的铁律"
+    ],
+    "cons": [
+      "恶意超售至死、零迁移窗口跑路，已彻底钉在主机界耻辱柱",
+      "注意名字与正规保加利亚 13 年名厂 AlphaVPS 完全无关，勿混淆"
+    ],
+    "communityQuotes": [
+      {
+        "source": "LET",
+        "sentiment": "warning",
+        "authorTag": "LET Historian",
+        "comment": "The textbook definition of an unsustainable $4/yr Ponzi spiral ending in an abrupt plug-pull."
+      }
+    ],
+    "bestFor": "主机圈防骗反面教材（已倒闭）。",
+    "avoidIf": "看到任何新兴小商家模仿当年 AlphaRacks 卖 $3~$5/年 无限叠加年付时请立刻警觉！"
+  },
+  "coalcloud": {
+    "foundedYear": 2020,
+    "headquarters": "国内个人/小团队运营 (碳云 CoalCloud · 俗称“流浪碳云”)",
+    "vendorType": "cn_optimized",
+    "riskLevel": "caution",
+    "cautionKind": "zombie",
+    "reputationScore": 2.2,
+    "asnOrInfra": "国内广移/深移 NAT · 香港 CMI · 亚太实验性 IPv6/中转节点（多次迁移变动）",
+    "refundPolicy": "清退或改配置周期漫长，退款与折算争议贴在 NodeSeek 屡见不鲜",
+    "supportStyle": "曾多次解散官方交流群、工单处理极慢，老板常发长篇小作文回应争议",
+    "tagline": "【高争议半躺平】圈内戏称“流浪碳云”，多次解散群、节点长期失修或清退拖延，慎碰年付！",
+    "background": "碳云（CoalCloud）曾凭借超低价国内移动大带宽 NAT 与 IPv6 流量鸡在 NodeSeek 与 Loc 火极一时。但近年来因上游频繁清退、DDoS 攻击不断、处理故障消极拖沓以及多次删群风波，口碑急剧滑坡。",
+    "blackHistory": [
+      "【“流浪碳云”与删群破防名场面】每逢上游拔线或大批用户催修，官方 TG 群曾多次直接禁言或原地解散，老板发小作文感叹亏钱不易，留下一堆年付买家面面相觑。",
+      "【部分机器长期断网形同虚设】多个批次便宜年付机（如部分移动或海外 IPv4 款）故障后一拖数周甚至数月不修，退费折算流程极度磨人。"
+    ],
+    "pros": [
+      "曾经开创过极低价广移 IPv6 玩具玩法，公司主体名义上尚未彻底注销",
+      "极个别幸存月付节点在没坏的时候带宽给得大"
+    ],
+    "cons": [
+      "稳定性极不可控，售后响应与故障修复周期毫无保障",
+      "千万不要接盘二手“传家宝”或购买任何季付/年付预售款"
+    ],
+    "communityQuotes": [
+      {
+        "source": "NodeSeek",
+        "sentiment": "warning",
+        "authorTag": "碳云老受害者",
+        "comment": "没直接宣布跑路但机器坏几个月不修、群说散就散，跟跑路也没差多少了，奉劝新人别碰预售和年付。"
+      }
+    ],
+    "bestFor": "老用户自查排雷（不建议任何新用户入手）。",
+    "avoidIf": "追求正常工单售后、稳定在线率与契约保障的所有普通买家。"
+  },
+  "paoluyun": {
+    "foundedYear": 2024,
+    "headquarters": "匿名个人 Oneman (原名“跑路云” · 后改名 Tuan云 · 已彻底跑路)",
+    "vendorType": "cn_optimized",
+    "riskLevel": "caution",
+    "cautionKind": "deadpool",
+    "reputationScore": 1,
+    "asnOrInfra": "临时租用二手母鸡切分超售低价 LXC / KVM（已删库跑路）",
+    "refundPolicy": "卷走预售款直接关站销号",
+    "supportStyle": "群内对骂后直接删号跑路",
+    "tagline": "【已跑路笑柄】店名真叫“跑路云（Tuan云）”，清空用户数据+群里对撕后真跑路了！",
+    "background": "NodeSeek 2024–2025 年度最具黑色幽默的真实跑路案例：一位个人卖家开店直接起名“跑路云”玩梗吸引眼球（后改名 Tuan云），靠十几块钱预售吸引大批玩梗 MJJ 冲塔，最终完美兑现店名承诺卷款消失。",
+    "blackHistory": [
+      "【误把宿主机 DD 清空全员数据 + 倒打一耙】运营期间连基本 Linux 运维都不熟，操作失误直接把客户机器数据全格，随后私自篡改预售延期公告并在群里与维权买家对骂，发完“万字长文”后彻底跑路失联。"
+    ],
+    "pros": [
+      "名字起得极其诚实——真的叫跑路云，也真的光速跑路了",
+      "给全社区上了一堂生动的“别给未成年/业余 Oneman 送钱”公开课"
+    ],
+    "cons": [
+      "毫无技术底蕴与商业道德的纯收割快闪局",
+      "支付宝/微信/U 收款一跑了之，小额维权成本极高"
+    ],
+    "communityQuotes": [
+      {
+        "source": "NodeSeek",
+        "sentiment": "warning",
+        "authorTag": "吃瓜群众代表",
+        "comment": "人家名字都明明白白告诉你叫跑路云了你们还要冲年付，这波属实是愿者上钩年度大戏。"
+      }
+    ],
+    "bestFor": "吃瓜考古与新人防坑警示（已彻底跑路）。",
+    "avoidIf": "今后凡看到用“灵车/跑路/倒闭”自嘲玩梗且无任何资质的新开小店，一律拉黑勿碰！"
+  },
+  "hostsolutions": {
+    "foundedYear": 2014,
+    "headquarters": "罗马尼亚 (原 hostsolutions.ro · 老板 Marius / cociu · 欠债断网停摆)",
+    "vendorType": "niche_offshore",
+    "riskLevel": "caution",
+    "cautionKind": "deadpool",
+    "reputationScore": 1.4,
+    "asnOrInfra": "原罗马尼亚奥拉迪亚抗投诉大盘存储母鸡（因拖欠上游巨额电费与带宽被法院查封断网）",
+    "refundPolicy": "账单库曾被黑客删光，后期预售期货机器无力交付彻底烂尾",
+    "supportStyle": "已停摆失联",
+    "tagline": "【已停摆烂尾】昔日“罗马尼亚抗投诉大盘王”，历经被黑客删库+欠上游巨债起诉后崩盘。",
+    "background": "HostSolutions.ro 曾是中文圈刷 PT 和做抗版权影视站无人不知的罗马尼亚大盘鸡霸主（动辄 €15~€25/年 卖 1TB~2TB 大硬盘）。但因长期寅吃卯粮卖“期货三年付”，先后遭遇 WHMCS 数据库被黑客勒索清空、拖欠上游电信商巨款被断网起诉，最终彻底停摆。",
+    "blackHistory": [
+      "【卖“期货 VPS”拆东墙补西墙】机器还没采购上架就先卖三年付收钱抵债，部分买家付完钱等了整整半年都没开出机器。",
+      "【WHMCS 财务库被黑客一锅端】安全防护极其草台，整个客户账单与实名地址库曾遭入侵清空。"
+    ],
+    "pros": [
+      "曾短暂辉煌过抗 DMCA 大盘时代（现已被 BuyVM、AlexHost、AlphaVPS 等正规军完全替代）",
+      "警示玩家远离“付款后等几周才开机”的期货预售车"
+    ],
+    "cons": [
+      "已彻底停摆烂尾，预售订单血本无归",
+      "网络长期丢包爆炸且毫无数据安全保障"
+    ],
+    "communityQuotes": [
+      {
+        "source": "HostLoc",
+        "sentiment": "warning",
+        "authorTag": "罗鸡老难民",
+        "comment": "cociu 老哥演了三年续命连续剧，先是被黑客删库又是欠电费打官司，期货大盘鸡千万别碰！"
+      }
+    ],
+    "bestFor": "历史避坑查询（买正规抗投诉请移步 AlexHost / BuyVM，买大盘请看 ServaRICA / Hetzner）。",
+    "avoidIf": "一切需要数据安全与按时交付的用户。"
+  },
+  "hytron": {
+    "foundedYear": 2022,
+    "headquarters": "中国香港注册小众机房分销 (Hytron 海创 · hytron.io)",
+    "vendorType": "cn_optimized",
+    "riskLevel": "caution",
+    "cautionKind": "high_risk",
+    "reputationScore": 2.4,
+    "asnOrInfra": "香港低价国际 BGP / 曾接入 Cloudflare Magic Transit 清洗节点",
+    "refundPolicy": "超低价特惠款不支持无理由退款，网络策略变动频繁",
+    "supportStyle": "TG 社群风波不断，故障期抗压表现一般",
+    "tagline": "【高危灵车代表】当年“香港 1 刀机”惹来全网 DDoS 狂轰滥炸，三天两头断网演“复活赛”。",
+    "background": "Hytron（海创）曾因推出 $1/月 甚至几美元年付的香港大流量落地小鸡引发全网黄牛与机场主疯抢。但正因为价格太低招揽了大量高危业务，其香港网段沦为同行 DDoS 轰炸重灾区，多次全线瘫痪失联。",
+    "blackHistory": [
+      "【“开机即挨打”与仰卧起坐式断网】在 HostLoc 与 NodeSeek 上，“Hytron 又死了吗”曾是日常日经贴；被打怕后强制绕道清洗导致香港本地延迟暴涨甚至仅剩港内通联。",
+      "【黄牛炒作重灾区】早期低价绝版款被黄牛炒出溢价，接盘侠买到手没几天就遭遇拔线或改路由缩水。"
+    ],
+    "pros": [
+      "没挨打的时候香港落地解锁流媒体价格确实便宜",
+      "适合完全不在乎随时断网几天的纯备用吃灰探针"
+    ],
+    "cons": [
+      "极易遭受连坐式 DDoS 攻击导致长时间断流拔线",
+      "切勿加价从二手黄牛手里收所谓“海创传家宝”"
+    ],
+    "communityQuotes": [
+      {
+        "source": "NodeSeek",
+        "sentiment": "warning",
+        "authorTag": "港区落地踩雷党",
+        "comment": "一刀海创不是在挨打就是在挨打的路上，买来天天看探针仰卧起坐，正经用哪怕多花十块钱买大厂也别折磨自己。"
+      }
+    ],
+    "bestFor": "纯粹挂探针看乐子的极客玩具党。",
+    "avoidIf": "需要稳定香港建站、日常主力办公代理或高价收二手绝版鸡的用户。"
+  },
+  "salmoncloud": {
+    "foundedYear": 2024,
+    "headquarters": "海外匿名新创团队 (SalmonCloud 三文鱼云 · 2025年光速跑路)",
+    "vendorType": "western_veteran",
+    "riskLevel": "caution",
+    "cautionKind": "deadpool",
+    "reputationScore": 1.2,
+    "asnOrInfra": "租用美西/亚太廉价母鸡超售高配年付（已关停失联）",
+    "refundPolicy": "突发关站失联，仅 PayPal 争议期内用户追回部分款项",
+    "supportStyle": "删帖退坛失联",
+    "tagline": "【已跑路闭站】2025 年典型“高配白菜年付收割局”，存活不足一年便光速卷款进 DeadPool。",
+    "background": "SalmonCloud 在 2024–2025 年间以极具诱惑力的高核大内存年付特惠在 LET 与国内社群刷屏引流，结果不出老玩家所料，在促销收拢资金后不久即出现母鸡大面积离线、官网关闭与客服彻底消失。",
+    "blackHistory": [
+      "【标准短命年付杀猪盘】成立不到一年即推超低价年付/多年付，现金流耗尽或收割达标后直接拉闸跑路，再次验证“新商家绝不买年付”铁律。"
+    ],
+    "pros": [
+      "部分用 PayPal 付款的买家凭 180 天争议保护成功拿回退款",
+      "作为识别新开匿名外商跑路前兆的鲜活案例"
+    ],
+    "cons": [
+      "加密货币与支付宝直付买家彻底无法追回资金",
+      "无预警停机导致用户未备份数据全部遗失"
+    ],
+    "communityQuotes": [
+      {
+        "source": "LET",
+        "sentiment": "warning",
+        "authorTag": "DeadPool Watcher",
+        "comment": "Brand new host pushing crazy annual specs and deadpooling months later. Pay with PayPal or stay away!"
+      }
+    ],
+    "bestFor": "避坑黑名单存档查阅（已跑路）。",
+    "avoidIf": "遇到成立不满 1 年却狂推“三年付骨折价 + 仅收加密货币/支付宝”的新商家请直接关掉页面。"
+  },
+  "limewave": {
+    "foundedYear": 2019,
+    "headquarters": "加拿大/北美小众团队 (LimeWave · 突发清退停运)",
+    "vendorType": "western_veteran",
+    "riskLevel": "caution",
+    "cautionKind": "deadpool",
+    "reputationScore": 1.7,
+    "asnOrInfra": "原北美多伦多/美西廉价 KVM 节点（已清退关停）",
+    "refundPolicy": "突发停业通知，年付长约用户折损明显",
+    "supportStyle": "已停止运营",
+    "tagline": "【已停运闭站】曾被当成北美稳妥低价商，却毫无预兆突然宣布关门清退。",
+    "background": "LimeWave 曾因北美原生 IP 与十几美金一年的亲民定价在 MJJ 圈积累了一批用户，许多人以为北美本土商比国人 Oneman 稳，结果同样逃不过突发停业关门的结局。",
+    "blackHistory": [
+      "【打破“洋和尚不跑路”滤镜】突然挂出停业公告要求短期内迁走数据，不少刚续费年付的用户措手不及。"
+    ],
+    "pros": [
+      "关停前至少发了一封停服通知而非半夜静默删库",
+      "提醒玩家哪怕欧美小厂也别盲目囤三年付"
+    ],
+    "cons": [
+      "业务已彻底关停下线，长周期预付款追讨困难",
+      "证明廉价低毛利小厂在硬件与 IPv4 涨价潮下极度脆弱"
+    ],
+    "communityQuotes": [
+      {
+        "source": "NodeSeek",
+        "sentiment": "warning",
+        "authorTag": "美加老用户",
+        "comment": "以为老外开的便宜小厂能传家，结果说关门就关门，好在平时开了 rclone 自动备份没丢数据。"
+      }
+    ],
+    "bestFor": "历史停运档案核查。",
+    "avoidIf": "已停运不可购买。"
+  },
+  "natseek": {
+    "foundedYear": 2024,
+    "headquarters": "匿名个人卖家 (NatSeek · 开业数月即光速跑路)",
+    "vendorType": "niche_offshore",
+    "riskLevel": "caution",
+    "cautionKind": "deadpool",
+    "reputationScore": 1.1,
+    "asnOrInfra": "共享 IPv4 超低价 LXC / NAT 容器小鸡（已彻底失联）",
+    "refundPolicy": "零退款直接关站跑路",
+    "supportStyle": "已失联",
+    "tagline": "【已光速跑路】几块钱 LXC/NAT 快闪灵车典型：开业吹上天，几个月后直接拔线失联。",
+    "background": "NatSeek 主打几块钱人民币/几美金一年的超低价 LXC NAT 共享 IP 小鸡，专门蹭搞机论坛热度引流，结果开业没撑过几个月便直接面板 502、群禁言失联跑路。",
+    "blackHistory": [
+      "【一租母鸡就开卖、一亏本就拔线】租几台月付独服装个虚拟化面板就开始卖“年付 NAT”，发现卖一台亏一台或挨打被封后立刻弃机跑路。"
+    ],
+    "pros": [
+      "单价极低使得多数受害者损失在几十元一杯奶茶钱以内",
+      "成为 NodeSeek 曝光板块“远离野生 NAT 新店”经典教材"
+    ],
+    "cons": [
+      "生命周期以周/月计算，毫无信誉可言",
+      "共享 IP 极脏且邻居滥用极易导致整机连坐被封"
+    ],
+    "communityQuotes": [
+      {
+        "source": "NodeSeek",
+        "sentiment": "warning",
+        "authorTag": "NAT 踩坑合集编委",
+        "comment": "买 NAT 只认 Gullo、ByteVirt 这种开了好几年的老熟人，新冒出来的野生 NAT 店十个有九个活不过半年！"
+      }
+    ],
+    "bestFor": "黑名单排雷存档（已跑路）。",
+    "avoidIf": "想玩便宜 NAT 玩具请认准运营多年的老店，切勿碰刚注册几天的新马甲。"
+  },
+  "starvm": {
+    "foundedYear": 2023,
+    "headquarters": "国人微型个人 IDC (StarVM 星空云)",
+    "vendorType": "niche_offshore",
+    "riskLevel": "caution",
+    "cautionKind": "high_risk",
+    "reputationScore": 2.2,
+    "asnOrInfra": "廉价分销美国/亚太 LXC 与共享带宽 KVM 节点",
+    "refundPolicy": "几元特价玩具基本不退现，条款随时可能随上游变动",
+    "supportStyle": "个人兼职式运维，高峰故障恢复慢",
+    "tagline": "【超售灵车预警】主打“1 元机/白菜鸡”噱头的微型小店，IO 与 CPU 严限，随时做好失联准备。",
+    "background": "StarVM（星空云）常以“1 元/月”或几块钱白菜价 LXC/KVM 小鸡在社群吸引羊毛党，属于典型的无自营机房、纯靠租用下游廉价母鸡切分超售的微型 Oneman 店铺。",
+    "blackHistory": [
+      "【超售与性能瓶颈】磁盘读写 IO 与单核性能受母鸡邻居严重拖累，网络波动频繁，圈内公认仅能当“随时可能暴毙的一次性练习机”。"
+    ],
+    "pros": [
+      "几块钱试错门槛极低，坏了不心疼",
+      "支持国内扫码小额支付"
+    ],
+    "cons": [
+      "严重超售导致高峰期卡顿，抗 DDoS 与抗清退能力几乎为零",
+      "绝不可买年付，更不可存放任何个人隐私密钥或重要代码"
+    ],
+    "communityQuotes": [
+      {
+        "source": "NodeSeek",
+        "sentiment": "warning",
+        "authorTag": "垃圾佬防坑指南",
+        "comment": "一块钱几块钱的灵车就是买来练手敲两个命令完事，千万别当真，更别充余额买年付！"
+      }
+    ],
+    "bestFor": "花两三块钱临时测试一条 Linux 脚本就扔的纯玩具场景。",
+    "avoidIf": "任何需要长期稳定在线的科学上网、建站、挂机或生产任务。"
+  },
+  "chickencloud": {
+    "foundedYear": 2022,
+    "headquarters": "国人小众专线/NAT 团队 (鸡仔云 ChickenCloud)",
+    "vendorType": "cn_optimized",
+    "riskLevel": "caution",
+    "cautionKind": "high_risk",
+    "reputationScore": 2.5,
+    "asnOrInfra": "国内入口中转 / 广港 IEPL 专线 NAT 及轻量小鸡",
+    "refundPolicy": "遇上游政策调整或线路清退时多仅支持折算内部余额，难退现金",
+    "supportStyle": "TG 群公告通知为主，人工工单较慢",
+    "tagline": "【专线清退高发】主打低价国内 NAT 与专线小鸡，敏感期极易断流、换入口或突发改套餐。",
+    "background": "鸡仔云主打国内大带宽 NAT 前置与低价跨境专线小鸡。虽然价格卷，但国内入口与跨境专线属于监管和运营商清查的最高危地带，产品生命周期与连通稳定性高度不确定。",
+    "blackHistory": [
+      "【上游严查与突发拔线清退风险】历史上国内入口 NAT 与低价 IEPL 多次因运营商跨省清理、通报或被攻击而长时间断流、强制更换 IP 段或缩改配置规则。"
+    ],
+    "pros": [
+      "线路正常存活期间，国内入口中转延迟确实比公网直连低",
+      "月付几十元尝试门槛比包独享专线低"
+    ],
+    "cons": [
+      "政策与上游清退风险极高，一遇严查或敏感期极易失联停摆",
+      "严禁囤积半年付/年付，且要求实名认证需评估个人隐私边界"
+    ],
+    "communityQuotes": [
+      {
+        "source": "NodeSeek",
+        "sentiment": "warning",
+        "authorTag": "中转老司机",
+        "comment": "玩国内 NAT 和小作坊专线永远记住六个字：只月付、别年付！上游一拔线神仙也救不了。"
+      }
+    ],
+    "bestFor": "完全理解国内入口清退风险、严格坚持按月付折腾转发的老手。",
+    "avoidIf": "想省心用一年不折腾的新手（省心用专线建议直接选成熟 IEPL 大机场）。"
+  },
+  "hostwinds": {
+    "foundedYear": 2010,
+    "headquarters": "美国 · 西雅图/达拉斯 (Hostwinds LLC · 正规老厂但沦为“续费刺客”)",
+    "vendorType": "western_veteran",
+    "riskLevel": "caution",
+    "cautionKind": "caveat",
+    "reputationScore": 2.7,
+    "asnOrInfra": "AS54290 西雅图 / 达拉斯 / 阿姆斯特丹自营机房",
+    "refundPolicy": "退款窗口极短（72 小时内且条件严苛），默认强制开启自动续费代扣！",
+    "supportStyle": "24/7 英文客服在线，但账单退费扯皮极难",
+    "tagline": "【续费暴涨刺客】早年靠支付宝免费换 IP 走红，如今首期低价、到期原价暴涨自动扣费坑惨新手！",
+    "background": "Hostwinds 成立于 2010 年，公司本身正规不会跑路，早年曾被无数过时中文博客吹成“新手首选”。但如今在 HostLoc 与 NodeSeek 几乎人人喊打——核心原因就是美式传统主机商最恶心的“首期骨折价、续费翻倍杀熟”加默认自动扣款。",
+    "blackHistory": [
+      "【默认开启自动扣款 + 续费翻倍背刺】首月看似三四美金，下个月自动从你绑定的支付宝免密/PayPal/信用卡里按接近翻倍的正价扣款！很多新手忘记关 Auto-Renew 被反薅几十美金且申诉不退。",
+      "【晚高峰回国路由拉胯】西雅图与达拉斯普通国际线路如今晚高峰对国内三网丢包严重，性价比被同价位精品线按在地上摩擦。"
+    ],
+    "pros": [
+      "16 年美国正规大公司不会跑路，欧美本地外贸访问尚可",
+      "美国账户下仍保留付费/规则内换 IP 功能"
+    ],
+    "cons": [
+      "严重的价格刺客：非循环折扣，续费正价极贵且默认自动扣费",
+      "网上大量老旧软文纯粹为了骗高额 AFF 返佣，切勿轻信旧教程盲目下单"
+    ],
+    "communityQuotes": [
+      {
+        "source": "HostLoc",
+        "sentiment": "warning",
+        "authorTag": "防软文科普君",
+        "comment": "现在还写文章吹 Hostwinds 的百分百是黑心吃高返利的过时采集站！续费贵上天，线路烂成渣。"
+      }
+    ],
+    "bestFor": "仅限看清续费原价且纯粹面向北美本地访客的传统业务。",
+    "avoidIf": "看百度/知乎陈年软文找过来的国内科学上网与高性价比建站新手（快跑！）。"
+  },
+  "bluehost-vps": {
+    "foundedYear": 2003,
+    "headquarters": "美国 (Newfold Digital / 原臭名昭著的 EIG 集团旗下 Bluehost · HostPapa · HostGator 系)",
+    "vendorType": "global_cloud",
+    "riskLevel": "caution",
+    "cautionKind": "high_risk",
+    "reputationScore": 2.3,
+    "asnOrInfra": "北美传统虚拟主机与高溢价低配托管集群",
+    "refundPolicy": "号称 30 天退款但扣除高额附加项，取消自动续费需找客服层层挽留套路极深",
+    "supportStyle": "外包销售型客服，疯狂推销高价 SSL/备份插件包",
+    "tagline": "【高返佣智商税】靠给测评站天价佣金霸榜英文搜索，VPS 低配天价且续费翻三倍的“EIG 巨坑”！",
+    "background": "如果你在 Google 搜英文“Best VPS Hosting”，排前三的往往是 Bluehost、HostGator、HostPapa 等传统虚拟空间商。原因只有一个：它们给推广者一单高达 $65~$150 美金的巨额佣金！在真正懂行的 LET 与 HostLoc 玩家眼里，买 EIG（现 Newfold Digital）集团旗下的 VPS 纯属交智商税。",
+    "blackHistory": [
+      "【EIG 收购毁灭魔咒】凡被该集团收购的老牌主机商无一例外遭遇运维裁员、超售加剧与工单外包化。",
+      "【首年诱导签约 + 次年天价自动扣刷】结账默认勾选一堆昂贵无用插件，且首期必须一次付 1~3 年才给广告低价，到期按天价原价提前半个月强行扣刷信用卡！"
+    ],
+    "pros": [
+      "上市公司体量庞大不会卷款失踪",
+      "cPanel 面板对完全不懂命令行、只点鼠标装个静态展示页的传统老外尚算直观"
+    ],
+    "cons": [
+      "同配置价格是 Hetzner / Netcup / Vultr / RackNerd 的 3~6 倍以上",
+      "退订销户极其繁琐，续费账单堪称信用卡刺客"
+    ],
+    "communityQuotes": [
+      {
+        "source": "LET",
+        "sentiment": "warning",
+        "authorTag": "Anti-EIG Veteran",
+        "comment": "Friends dont let friends buy EIG / Newfold hosting. Every \"Top 10 Hosting\" blog praising them is paid $100+ per signup."
+      }
+    ],
+    "bestFor": "几乎不推荐任何懂一点点技术的用户购买其 VPS 产品线。",
+    "avoidIf": "追求真实硬件性能、透明月付续费与高性价比的所有开发者和站长。"
+  },
+  "boomerhost": {
+    "foundedYear": 2022,
+    "headquarters": "美国 · 得克萨斯州休斯顿小微个人商 (Boomer.host)",
+    "vendorType": "niche_offshore",
+    "riskLevel": "caution",
+    "cautionKind": "zombie",
+    "reputationScore": 2,
+    "asnOrInfra": "美国休斯顿老旧服务器 OpenVZ 7 共享内核节点",
+    "refundPolicy": "几美金年付无退款保障，工单响应极度迟缓",
+    "supportStyle": "半放养状态，几近失联",
+    "tagline": "【老旧灵车预警】几美元年付 OpenVZ 休斯顿玩具鸡，内核受限、工单半死不活，随时可能停摆。",
+    "background": "Boomer.host 曾靠 $4~$7/年 的休斯顿原生 IP 小鸡在羊毛群刷过一波存在感，但采用落后的 OpenVZ 共享内核虚拟化，无法升级内核、跑新版 Docker 兼容性极差，且运维处于半放养边缘。",
+    "blackHistory": [
+      "【OpenVZ 架构阉割 + 长期失修】母鸡邻居折腾极易导致整台宿主机卡死，工单经常十天半个月没人理，属于随时可能彻底关站的边缘灵车。"
+    ],
+    "pros": [
+      "曾经几美元就能买到一个休斯顿冷门地区 IPv4",
+      "仅剩考古与挂轻量静态探针余热"
+    ],
+    "cons": [
+      "OpenVZ 虚拟化严重限制现代容器与网络加速模块",
+      "半失联无人维护状态，新购风险极高"
+    ],
+    "communityQuotes": [
+      {
+        "source": "HostLoc",
+        "sentiment": "warning",
+        "authorTag": "休斯顿车友",
+        "comment": "OVZ 老古董加上老板基本不管事，放着吃灰都嫌占探针格子，新人别去踩坑。"
+      }
+    ],
+    "bestFor": "无（想买得州便宜正规 KVM 请看 DartNode 或 RackNerd 达拉斯）。",
+    "avoidIf": "需要完整 KVM 虚拟化跑 Docker/BBR 与正常售后的所有用户。"
+  },
+  "enzonix": {
+    "foundedYear": 2023,
+    "headquarters": "美国小型团队 (Enzonix)",
+    "vendorType": "western_veteran",
+    "riskLevel": "caution",
+    "cautionKind": "high_risk",
+    "reputationScore": 2.3,
+    "asnOrInfra": "北美与欧洲租用分销节点（曾多次调整清退促销机器）",
+    "refundPolicy": "存在单方面清退特价机、仅折算微薄残值或禁续费的不良记录",
+    "supportStyle": "英文工单，遇成本倒挂时对特价老用户缺乏契约保护",
+    "tagline": "【中途清退前科】黑五刚卖完特价年付不久便单方面收回机器或禁续费，“传家宝变季抛”。",
+    "background": "Enzonix 曾在黑五与大促期间推出极低价 NAT 与存储 KVM 吸引大批玩家抢购，但促销热度刚过不久，便以节点重组或成本调整为由强制清退部分特价套餐、不允许原价续费，引发社区强烈不满。",
+    "blackHistory": [
+      "【大促引流完就反悔清退】低价把客户骗上车赚足眼球后，转头砍掉低价产品线强制下车，缺乏老牌主机商应有的锁价契约精神。"
+    ],
+    "pros": [
+      "清退时至少退回了少量按比例残值而非直接关站跑路",
+      "警示买家警惕“靠亏本噱头引流后反悔”的新晋外商"
+    ],
+    "cons": [
+      "特价套餐随时面临被单方面终止或涨价清退",
+      "绝不能高价在二手市场接盘他家的所谓促销神车"
+    ],
+    "communityQuotes": [
+      {
+        "source": "NodeSeek",
+        "sentiment": "warning",
+        "authorTag": "黑五被清退买家",
+        "comment": "黑五抢的时候吹终身同价，没用几个月就发邮件收回不让续了，折腾一通纯浪费生命。"
+      }
+    ],
+    "bestFor": "避坑档案参考（不建议作为长期建站依托）。",
+    "avoidIf": "期望一次部署稳定运行数年的建站与自建服务用户。"
+  },
+  "woothosting": {
+    "foundedYear": 2014,
+    "headquarters": "美国 (原 woothosting.com · 疯狂“买一送一”后卖身崩盘)",
+    "vendorType": "western_veteran",
+    "riskLevel": "caution",
+    "cautionKind": "deadpool",
+    "reputationScore": 1.3,
+    "asnOrInfra": "原洛杉矶 QN / 迈阿密超售节点（已被清算关停）",
+    "refundPolicy": "转手后原特价多年付客户遭大面积停机与涨价清退",
+    "supportStyle": "已消亡",
+    "tagline": "【已消亡反面教材】靠“买一年送一年、买一台送一台”疯狂套现后卖身，老用户惨遭清洗。",
+    "background": "WootHosting 当年与 AlphaRacks 并称美西两大超售鬼才，最爱搞“双倍内存 + 买一送一 + 三年付白菜价”，收割完最后一波现金流后转手甩卖给下家，导致原低价用户机器大批离线清退。",
+    "blackHistory": [
+      "【“买一送一”必有妖】服务器硬件和电费是刚性成本，凡是搞买一台白送一台长期年付的小商家，99% 是在做跑路或卖身前的账面冲量。"
+    ],
+    "pros": [
+      "历史防坑样本：看到离谱“买一送一三年付”立刻捂紧钱包",
+      "已退出历史舞台不再祸害新人"
+    ],
+    "cons": [
+      "超售到极致、转手违约清退，口碑彻底破产",
+      "原域名切勿访问"
+    ],
+    "communityQuotes": [
+      {
+        "source": "HostLoc",
+        "sentiment": "warning",
+        "authorTag": "十年老 MJJ",
+        "comment": "当年 AlphaRacks、WootHosting、HiFormance 美西灵车三兄弟，教会了整整一代人什么叫三年付火葬场。"
+      }
+    ],
+    "bestFor": "主机圈编年史避坑查阅（已停运）。",
+    "avoidIf": "遇到类似营销套路的新马甲商家请直接绕行。"
+  },
+  "sukeyun": {
+    "foundedYear": 2019,
+    "headquarters": "国内商业主体运营 (速科云 Sukeyun · 原快云系衍生争议商)",
+    "vendorType": "cn_optimized",
+    "riskLevel": "caution",
+    "cautionKind": "high_risk",
+    "reputationScore": 2.5,
+    "asnOrInfra": "香港 CN2/BGP · 日本东京 · 美西洛杉矶分销节点",
+    "refundPolicy": "退款扣除手续费与门槛较多，活动特价款基本不支持退现",
+    "supportStyle": "国内工单需实名认证，遇晚高峰拥堵投诉回复较官方模板化",
+    "tagline": "【超售拥堵争议】宣传香港/日本 CN2 低价直连，但大促母鸡超售明显、晚高峰丢包吐槽多。",
+    "background": "速科云主打几十元月付/百元级年付的香港、日本与美国“CN2 优化建站/轻量云”。虽然持有国内公司牌照未跑路，但在 HostLoc 等论坛长期因母鸡超售、晚高峰带宽缩水与强制实名限制受到老手劝退。",
+    "blackHistory": [
+      "【宣传预期与晚高峰实测落差大】低价促销批次在晚间黄金时段频繁出现高丢包与磁盘 IO 卡顿，且买前强制国内实名但退款条件严苛。"
+    ],
+    "pros": [
+      "有国内工商实体登记，直接关门卷款概率低于匿名个人 Oneman",
+      "支付宝微信支付对纯国内传统用户门槛低"
+    ],
+    "cons": [
+      "严重超售导致性价比与实际体验远不如搬瓦工/DMIT/绿云或正规香港老厂",
+      "强制国内实名 + 退款限制多，不适合注重隐私的海外代理用途"
+    ],
+    "communityQuotes": [
+      {
+        "source": "HostLoc",
+        "sentiment": "warning",
+        "authorTag": "建站踩坑站长",
+        "comment": "贪便宜买过香港特价年付，晚上高峰期连后台都转半天圈，正经做站还是加点钱上正统大牌吧。"
+      }
+    ],
+    "bestFor": "无特殊推荐理由（同价位香港建站优先看野草云/华纳云，科学上网看精品专线商）。",
+    "avoidIf": "追求晚高峰稳定不丢包、免实名隐私保护与爽快售后的用户。"
+  },
+  "madcityservers": {
+    "foundedYear": 2023,
+    "headquarters": "美国中西部小众主机商 (MadCityServers · 2025-2026 节点蒸发失联)",
+    "vendorType": "western_veteran",
+    "riskLevel": "caution",
+    "cautionKind": "deadpool",
+    "reputationScore": 1.5,
+    "asnOrInfra": "原美国芝加哥/中西部廉价 VPS 节点（大面积掉线蒸发）",
+    "refundPolicy": "失联状态无法正常工单退款，仅能通过支付机构拒付维权",
+    "supportStyle": "论坛代表消失、工单彻底断联",
+    "tagline": "【已失联翻车】2025–2026 年 LET 曝光翻车外商，宿主机无预警蒸发、客服人间蒸发。",
+    "background": "MadCityServers 曾在 LET 推出廉价美国中西部 KVM 套餐，随后在 2025–2026 年间连续爆发宿主机无故离线、控制面板报错与官方账号彻底装死消失，被正式归入 LET DeadPool 名单。",
+    "blackHistory": [
+      "【毫无征兆的静默蒸发】不发停业邮件、不回工单，直接放任服务器与面板挂掉直到域名过期，属于最恶劣的冷暴力跑路。"
+    ],
+    "pros": [
+      "再次证明“用信用卡/PayPal 付款留好拒付后路”的重要性",
+      "给贪图冷门新外商低价年付的玩家敲响警钟"
+    ],
+    "cons": [
+      "静默失联导致没做异地自动备份的用户数据全损",
+      "已彻底翻车不可触碰"
+    ],
+    "communityQuotes": [
+      {
+        "source": "LET",
+        "sentiment": "warning",
+        "authorTag": "LET DeadPool Thread",
+        "comment": "Nodes down for weeks, tickets ignored, rep vanished from LET. Classic silent deadpool — file your PayPal disputes now."
+      }
+    ],
+    "bestFor": "海外跑路商黑名单核查（已失联）。",
+    "avoidIf": "切勿访问残余页面或尝试付款。"
+  },
+  "trustname-vps": {
+    "foundedYear": 2022,
+    "headquarters": "海外隐私域名与云衍生商 (Trustname Cloud · 突发关停拒退风波)",
+    "vendorType": "niche_offshore",
+    "riskLevel": "caution",
+    "cautionKind": "deadpool",
+    "reputationScore": 1.4,
+    "asnOrInfra": "原欧洲隐私向云主机产品线（突发强行关停）",
+    "refundPolicy": "云业务突发下线期间锁死退款通道引发集体维权",
+    "supportStyle": "云主机工单关闭失联",
+    "tagline": "【恶性关停风波】打着“隐私免实名长效云”旗号卖长约，却突然砍掉云业务让预付用户干瞪眼。",
+    "background": "Trustname 借着隐私保护噱头推销低价多年期/终身向云服务吸纳大批加密货币与预付款用户，随后突然强行关停云主机业务且拒绝原路退现，在 LET 掀起巨量讨伐帖。",
+    "blackHistory": [
+      "【加密货币无追索权收割】利用隐私玩家偏爱门罗币/USDT 付款、无法像信用卡一样发起强制拒付（Chargeback）的弱点，关停业务后有恃无恐。"
+    ],
+    "pros": [
+      "深刻揭示了“凡是吹终身云（Lifetime VPS）99% 撑不过两年”的客观规律",
+      "提醒隐私买家：新商家切勿用不可逆加密货币付长周期账单"
+    ],
+    "cons": [
+      "云业务已关停违约，虚拟币付款用户维权无门",
+      "严重透支“隐私主机”赛道信任度"
+    ],
+    "communityQuotes": [
+      {
+        "source": "LET",
+        "sentiment": "warning",
+        "authorTag": "Crypto Buyer Lesson",
+        "comment": "Never pay crypto for annual or \"lifetime\" plans on unproven hosts — zero chargeback protection when they pull the plug."
+      }
+    ],
+    "bestFor": "避坑档案查询（买正牌老资历隐私抗投诉请看 15 年 BuyVM 或 13 年 AlexHost）。",
+    "avoidIf": "任何轻信“一次性买断终身免费用 VPS”营销话术的用户。"
+  }
+}

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">QQG.NET network Q mark</title>
+  <desc id="desc">An original geometric Q built from a routing ring, tail, and three network nodes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="8" y1="6" x2="56" y2="59" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B86FF"/>
+      <stop offset=".52" stop-color="#1764E8"/>
+      <stop offset="1" stop-color="#0B42B5"/>
+    </linearGradient>
+    <linearGradient id="node" x1="43" y1="11" x2="56" y2="28" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A6F0FF"/>
+      <stop offset="1" stop-color="#55D6FF"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="58" height="58" rx="17" fill="url(#bg)"/>
+  <path d="M43.8 44.2 52 52.4" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round"/>
+  <circle cx="29.5" cy="29.5" r="14" fill="none" stroke="#fff" stroke-width="6.5"/>
+  <path d="M42.2 14.3c5.8 1 10 5.2 11 11" fill="none" stroke="url(#node)" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="42.1" cy="14.2" r="2.7" fill="#B7F4FF"/>
+  <circle cx="53.3" cy="25.7" r="2.7" fill="#69DDFF"/>
+</svg>
