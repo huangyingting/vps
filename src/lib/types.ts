@@ -32,9 +32,15 @@ export interface BonusGuide {
 }
 
 export interface ServiceSupportItem {
-  status: 'ok' | 'warn' | 'no' | string;
+  id?: string;
+  name?: string;
+  status: 'ok' | 'warn' | 'no' | 'blocked' | 'unknown' | string;
   note?: string;
+  reasonZh?: string;
+  reasonEn?: string;
 }
+
+export type ServiceSupportValue = ServiceSupportItem[] | Record<string, ServiceSupportItem | string> | null;
 
 export interface Deal {
   id: number;
@@ -83,7 +89,7 @@ export interface Deal {
   clickCount?: number;
   updatedAt?: string;
   createdAt?: string;
-  serviceSupport?: Record<string, ServiceSupportItem | string> | null;
+  serviceSupport?: ServiceSupportValue;
   serviceSupportVerified?: boolean;
 }
 

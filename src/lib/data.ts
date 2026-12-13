@@ -397,6 +397,8 @@ export const PAYMENT_LABELS: Record<string, { zh: string; en: string }> = {
 export const VENDOR_TYPE_LABELS: Record<string, { zh: string; en: string }> = {
   cn_optimized: { zh: '三网优化 / 专线厂商', en: 'CN-Optimized IDC' },
   western_veteran: { zh: '欧美老牌 / 本土 IDC', en: 'Western Veteran IDC' },
+  global_cloud: { zh: '全球一线大厂 / 欧洲云商', en: 'Global Tier-1 Cloud' },
+  niche_offshore: { zh: '特色小众 / 离岸抗投诉', en: 'Niche / Offshore IDC' },
   budget_host: { zh: '高性价比年付 / 闪购厂商', en: 'Budget / Flash Host' },
   isp_residential: { zh: '家宽 / 双 ISP 特色厂商', en: 'Residential / Dual-ISP' },
   cloud_giant: { zh: '一线云厂商 / 欧洲大厂', en: 'Tier-1 Cloud / EU Giant' },
@@ -405,6 +407,7 @@ export const VENDOR_TYPE_LABELS: Record<string, { zh: string; en: string }> = {
 
 export const RISK_BADGE_LABELS: Record<string, { zh: string; en: string; cls: string }> = {
   tier_s: { zh: 'S 级口碑 · 稳健推荐', en: 'Tier-S · Trusted', cls: 'is-tier-s' },
+  steady: { zh: '口碑稳健 · 靠谱推荐', en: 'Steady · Reliable', cls: 'is-tier-a' },
   tier_a: { zh: 'A 级口碑 · 靠谱老厂', en: 'Tier-A · Reliable', cls: 'is-tier-a' },
   tier_b: { zh: 'B 级口碑 · 常规观察', en: 'Tier-B · Standard', cls: 'is-tier-b' },
   caution: { zh: '避坑预警 · 谨慎下单', en: 'Caution · High Risk', cls: 'is-caution' },

@@ -22,7 +22,14 @@ export function RankingsClient() {
   const [board, setBoard] = useState<BoardKey>('reputation');
 
   const topProviders = useMemo(() => {
-    const list = [...rankingsData.providers];
+    const list = [...rankingsData.providers] as Array<
+      (typeof rankingsData.providers)[number] & {
+        inStockDeals?: number;
+        totalDeals?: number;
+        avgBenchScore?: number | null;
+        scores?: { overall?: number; cn_route?: number; value?: number; native_ip?: number; veteran?: number };
+      }
+    >;
     if (board === 'caution') {
       return list
         .filter((p) => p.riskLevel === 'caution')
@@ -31,25 +38,32 @@ export function RankingsClient() {
     if (board === 'cn_opt') {
       return list
         .filter((p) => p.vendorType === 'cn_optimized' || p.vendorType === 'isp_residential')
-        .sort((a, b) => (b.compositeScore || b.reputationScore || 0) - (a.compositeScore || a.reputationScore || 0));
+        .sort((a, b) => (b.scores?.cn_route ?? b.scores?.overall ?? b.reputationScore ?? 0) - (a.scores?.cn_route ?? a.scores?.overall ?? a.reputationScore ?? 0));
     }
     return list
       .filter((p) => p.riskLevel !== 'caution')
-      .sort((a, b) => (b.compositeScore || b.reputationScore || 0) - (a.compositeScore || a.reputationScore || 0));
+      .sort((a, b) => (b.scores?.overall ?? b.compositeScore ?? b.reputationScore ?? 0) - (a.scores?.overall ?? a.compositeScore ?? a.reputationScore ?? 0));
   }, [board]);
 
   const topDeals = useMemo(() => {
-    const inStock = rankingsData.deals.filter((d) => d.stockStatus !== 'out_of_stock');
+    const inStock = (rankingsData.deals as Array<
+      (typeof rankingsData.deals)[number] & {
+        benchScore?: number | null;
+        annualizedCny?: number | null;
+        threeIspAvgMs?: number | null;
+        scores?: { hot?: number; speed?: number; budget?: number };
+      }
+    >).filter((d) => d.stockStatus !== 'out_of_stock');
     if (board === 'low_latency') {
       return inStock
-        .filter((d) => typeof d.probeScore === 'number' && d.probeScore > 0)
-        .sort((a, b) => (b.probeScore || 0) - (a.probeScore || 0))
+        .filter((d) => typeof (d.benchScore ?? d.probeScore) === 'number' && (d.benchScore ?? d.probeScore ?? 0) > 0)
+        .sort((a, b) => ((b.benchScore ?? b.probeScore) || 0) - ((a.benchScore ?? a.probeScore) || 0))
         .slice(0, 40);
     }
     return inStock
       .sort((a, b) => {
-        const aCny = a.annualPriceCny || getAnnualCny(a);
-        const bCny = b.annualPriceCny || getAnnualCny(b);
+        const aCny = a.annualizedCny || a.annualPriceCny || getAnnualCny(a);
+        const bCny = b.annualizedCny || b.annualPriceCny || getAnnualCny(b);
         const aVal = (a.recommendScore || 4) * 30 - Math.min(40, aCny / 12);
         const bVal = (b.recommendScore || 4) * 30 - Math.min(40, bCny / 12);
         return bVal - aVal;
@@ -152,11 +166,11 @@ export function RankingsClient() {
                       {typeof p.reputationScore === 'number' ? p.reputationScore.toFixed(1) : '4.2'}
                     </td>
                     <td style={{ padding: '11px 12px' }} className="tabular">
-                      {p.inStockCount ?? p.dealCount ?? 0} 款
+                      {p.inStockDeals ?? p.inStockCount ?? p.totalDeals ?? p.dealCount ?? 0} 款
                     </td>
                     <td style={{ padding: '11px 12px' }} className="tabular">
-                      {typeof p.probeScore === 'number' ? (
-                        <span style={{ fontWeight: 750 }}>{Math.round(p.probeScore)} 分</span>
+                      {typeof (p.avgBenchScore ?? p.probeScore) === 'number' ? (
+                        <span style={{ fontWeight: 750 }}>{Math.round((p.avgBenchScore ?? p.probeScore)!)} 分</span>
                       ) : (
                         <span style={{ color: 'var(--muted)' }}>—</span>
                       )}
@@ -216,13 +230,16 @@ export function RankingsClient() {
                         <span style={{ fontSize: 11, color: 'var(--muted)' }}>{formatCycle(d.billingCycle, isEn)}</span>
                       </div>
                       <div style={{ fontSize: 11, color: 'var(--muted)' }}>
-                        ≈¥{Math.round(d.annualPriceCny || getAnnualCny(d))}/年
+                        ≈¥{Math.round(d.annualizedCny || d.annualPriceCny || getAnnualCny(d))}/年
                       </div>
                     </td>
                     <td style={{ padding: '11px 12px' }} className="tabular">
                       <div style={{ fontWeight: 750 }}>★ {(d.recommendScore || 4.5).toFixed(1)}</div>
-                      {typeof d.probeScore === 'number' && (
-                        <div style={{ fontSize: 11.5, color: 'var(--accent)' }}>探针 {Math.round(d.probeScore)}分</div>
+                      {typeof (d.benchScore ?? d.probeScore) === 'number' && (
+                        <div style={{ fontSize: 11.5, color: 'var(--accent)' }}>
+                          探针 {Math.round((d.benchScore ?? d.probeScore)!)}分
+                          {typeof d.threeIspAvgMs === 'number' ? ` · ${Math.round(d.threeIspAvgMs)}ms` : ''}
+                        </div>
                       )}
                     </td>
                   </tr>

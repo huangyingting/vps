@@ -130,6 +130,8 @@ export function CatalogApp() {
         } else {
           setActiveTab(tab);
         }
+      } else {
+        setActiveTab('vps');
       }
       const prov = params.get('provider');
       if (prov) {
@@ -153,9 +155,13 @@ export function CatalogApp() {
     if (tab === 'vps' && section === 'providers') setSection('all');
     if (typeof window !== 'undefined') {
       const url = new URL(window.location.href);
-      url.searchParams.set('tab', tab);
+      if (tab === 'vps') {
+        url.searchParams.delete('tab');
+      } else {
+        url.searchParams.set('tab', tab);
+      }
       url.searchParams.delete('provider');
-      window.history.replaceState({}, '', url.toString());
+      window.history.pushState({}, '', url.toString());
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
   };

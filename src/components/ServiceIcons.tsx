@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import type { ServiceSupportItem } from '@/lib/types';
+import type { ServiceSupportItem, ServiceSupportValue } from '@/lib/types';
 
 const SERVICES = [
   { key: 'claude', label: 'Claude', short: 'Cl', color: '#D97757' },
@@ -14,15 +14,32 @@ const SERVICES = [
   { key: 'tiktok', label: 'TikTok', short: 'TT', color: '#111827' },
 ];
 
-function parseStatus(val: ServiceSupportItem | string | undefined): { status: 'ok' | 'warn' | 'no'; note: string } {
+function lookupService(support: ServiceSupportValue | undefined, key: string): ServiceSupportItem | string | undefined {
+  if (!support) return undefined;
+  if (Array.isArray(support)) {
+    return support.find((item) => item && item.id === key);
+  }
+  return support[key];
+}
+
+function parseStatus(
+  val: ServiceSupportItem | string | undefined,
+  isEn: boolean
+): { status: 'ok' | 'warn' | 'no'; note: string } {
   if (!val) return { status: 'warn', note: '' };
   if (typeof val === 'string') {
     if (val === 'ok' || val === 'yes' || val === 'supported') return { status: 'ok', note: '' };
     if (val === 'no' || val === 'blocked' || val === 'unsupported') return { status: 'no', note: '' };
     return { status: 'warn', note: '' };
   }
-  const st = val.status === 'ok' || val.status === 'supported' ? 'ok' : val.status === 'no' || val.status === 'blocked' ? 'no' : 'warn';
-  return { status: st, note: val.note || '' };
+  const st =
+    val.status === 'ok' || val.status === 'supported'
+      ? 'ok'
+      : val.status === 'no' || val.status === 'blocked' || val.status === 'unsupported'
+        ? 'no'
+        : 'warn';
+  const note = (isEn ? val.reasonEn || val.reasonZh : val.reasonZh || val.reasonEn) || val.note || '';
+  return { status: st, note };
 }
 
 function ServiceGlyph({ serviceKey, color }: { serviceKey: string; color: string }) {
@@ -89,11 +106,11 @@ export function ServiceIcons({
   isEn = false,
   compact = false,
 }: {
-  support?: Record<string, ServiceSupportItem | string> | null;
+  support?: ServiceSupportValue;
   isEn?: boolean;
   compact?: boolean;
 }) {
-  if (!support || Object.keys(support).length === 0) return null;
+  if (!support || (Array.isArray(support) ? support.length === 0 : Object.keys(support).length === 0)) return null;
 
   return (
     <div
@@ -102,7 +119,7 @@ export function ServiceIcons({
     >
       {!compact && <span className="deal-svc-card-label">{isEn ? 'Apps' : '适用'}</span>}
       {SERVICES.map((svc) => {
-        const { status, note } = parseStatus(support[svc.key]);
+        const { status, note } = parseStatus(lookupService(support, svc.key), isEn);
         const statusText =
           status === 'ok'
             ? isEn

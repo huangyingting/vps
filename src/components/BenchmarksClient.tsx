@@ -219,19 +219,32 @@ export function BenchmarksClient() {
                     <MetricCell metric={b.cm} />
                   </td>
                   <td style={{ padding: '11px 12px', fontSize: 12 }}>
-                    {b.intel ? (
-                      <div>
-                        <div style={{ display: 'flex', alignItems: 'center', gap: 4, fontWeight: 650 }}>
-                          <ShieldCheck size={12} style={{ color: 'var(--accent)' }} />
-                          <span>{b.intel.isResidential ? '家宽/ISP' : b.intel.isNative ? '原生 IP' : '机房 IP'}</span>
-                        </div>
-                        {typeof b.intel.riskScore === 'number' && (
-                          <div style={{ fontSize: 11, color: 'var(--muted)' }} className="tabular">
-                            风险 {b.intel.riskScore}%
+                    {b.intel ? (() => {
+                      const purity = (b.intel as { purity?: { isNative?: boolean; riskScore?: number; riskLevel?: string }; ipType?: string; isResidential?: boolean; isNative?: boolean; riskScore?: number }).purity;
+                      const ipType = ((b.intel as { ipType?: string }).ipType || '').toLowerCase();
+                      const isResi = Boolean(b.intel.isResidential) || ipType === 'residential' || ipType === 'isp';
+                      const isNative = Boolean(purity?.isNative ?? b.intel.isNative);
+                      const riskScore = typeof purity?.riskScore === 'number' ? purity.riskScore : b.intel.riskScore;
+                      return (
+                        <div>
+                          <div style={{ display: 'flex', alignItems: 'center', gap: 4, fontWeight: 650 }}>
+                            <ShieldCheck size={12} style={{ color: 'var(--accent)' }} />
+                            <span>
+                              {isResi
+                                ? isEn ? 'Residential / ISP' : '家宽 / ISP'
+                                : isNative
+                                  ? isEn ? 'Native IP' : '原生 IP'
+                                  : isEn ? 'Broadcast / DC' : '广播 / 机房'}
+                            </span>
                           </div>
-                        )}
-                      </div>
-                    ) : (
+                          {typeof riskScore === 'number' && (
+                            <div style={{ fontSize: 11, color: riskScore <= 15 ? '#059669' : riskScore <= 45 ? '#d97706' : '#dc2626' }} className="tabular">
+                              {isEn ? `Risk ${riskScore}%` : `风险 ${riskScore}%`}
+                            </div>
+                          )}
+                        </div>
+                      );
+                    })() : (
                       <span style={{ color: 'var(--muted)' }}>—</span>
                     )}
                   </td>
