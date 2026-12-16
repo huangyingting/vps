@@ -162,11 +162,11 @@ export function getDealOutboundUrl(deal: Pick<Deal, 'affUrl' | 'providerAffUrl' 
     prov?.affUrl ||
     prov?.websiteUrl ||
     '';
-  return url || 'https://huangyingting.github.io/vps/';
+  return url || 'https://vps.genisisiq.com/';
 }
 
 export function getProviderOutboundUrl(provider: Pick<Provider, 'affUrl' | 'websiteUrl'>): string {
-  return provider.affUrl || provider.websiteUrl || 'https://huangyingting.github.io/vps/';
+  return provider.affUrl || provider.websiteUrl || 'https://vps.genisisiq.com/';
 }
 
 export const REGION_LABELS: Record<string, { zh: string; en: string; macro: 'us' | 'apac' | 'eu' | 'other' }> = {

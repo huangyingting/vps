@@ -23,8 +23,10 @@ npm run dev
 
 ## Static Build (GitHub Pages)
 
+Production URL: https://vps.genisisiq.com/
+
 ```bash
-NEXT_PUBLIC_BASE_PATH=/vps npm run build
+npm run build
 ```
 
 Static output is emitted to `./out`.
